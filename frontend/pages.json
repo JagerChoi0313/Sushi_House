@@ -1,7 +1,7 @@
 {
   "pages": [
     { "path": "pages/index/index", "style": { "navigationBarTitleText": "寿司管家点餐测评" } },
-    { "path": "pages/menu/menu", "style": { "navigationBarTitleText": "寿司菜单" } },
+    { "path": "pages/menu/menu", "style": { "navigationBarTitleText": "寿司管家菜单" } },
     { "path": "pages/world/world", "style": { "navigationBarTitleText": "七地区世界菜单" } },
     { "path": "pages/encyclopedia/encyclopedia", "style": { "navigationBarTitleText": "寿司管家图鉴" } },
     { "path": "pages/profile/profile", "style": { "navigationBarTitleText": "我的" } },

@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
-  <circle cx="512" cy="512" r="466" fill="none" stroke="#F2715E" stroke-width="30"/>
-  <path d="M 280 566 Q 286 400 512 388 Q 738 400 744 566 Q 512 612 280 566 Z" fill="#F2715E"/>
-  <path d="M 300 600 Q 280 540 342 528 L 682 528 Q 744 540 724 600 Q 702 700 622 716 Q 512 736 402 716 Q 322 700 300 600 Z" fill="#F2715E" opacity="0.55"/>
-</svg>
