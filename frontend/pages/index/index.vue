@@ -106,7 +106,7 @@ import { showTier, syncShowTier } from '../../common/uiPrefs.js'
 import { t, useLocale } from '../../common/i18n.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
-useLocale('一贯点餐测评')
+useLocale('寿司管家点餐测评')
 
 syncShowTier()
 
@@ -154,6 +154,19 @@ async function load() {
 }
 
 onShow(() => load())
+
+// #ifdef MP-WEIXIN
+import { onShareAppMessage, onShareTimeline } from '@dcloudio/uni-app'
+onShareAppMessage(() => ({
+  title: t('我把 ¥80 吃成了一整盘，你的预算能吃多少？'),
+  path: '/pages/index/index',
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+onShareTimeline(() => ({
+  title: t('我把 ¥80 吃成了一整盘，你的预算能吃多少？'),
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+// #endif
 </script>
 
 <style scoped>

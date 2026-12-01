@@ -1,7 +1,7 @@
 {
-  "name": "一贯点餐测评",
+  "name": "寿司管家点餐测评",
   "appid": "__UNI__SUSHI01",
-  "description": "一贯 · 日式寿司点餐规划与测评",
+  "description": "Sushi Mate · 日式寿司点餐规划与测评",
   "versionName": "1.0.0",
   "versionCode": "100",
   "transformPx": false,
@@ -68,7 +68,7 @@
     "enable": false
   },
   "h5": {
-    "title": "一贯 IKKAN",
+    "title": "Sushi Mate",
     "router": {
       "mode": "hash"
     },

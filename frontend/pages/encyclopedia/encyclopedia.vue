@@ -90,7 +90,7 @@ import { t, useLocale } from '../../common/i18n.js'
 import { badgeDesc, badgeLabel } from '../../common/i18nData.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
-useLocale('一贯图鉴')
+useLocale('寿司管家图鉴')
 
 const STEP = 60
 
@@ -171,6 +171,19 @@ onReachBottom(() => {
   if (tab.value === 'dish' && shownDishes.value.length < filteredDishes.value.length) showMore()
   if (tab.value === 'badge' && shownBadges.value.length < filteredBadges.value.length) showMoreBadge()
 })
+
+// #ifdef MP-WEIXIN
+import { onShareAppMessage, onShareTimeline } from '@dcloudio/uni-app'
+onShareAppMessage(() => ({
+  title: t('我的寿司图鉴解锁到哪了？来比比'),
+  path: '/pages/encyclopedia/encyclopedia',
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+onShareTimeline(() => ({
+  title: t('我的寿司图鉴解锁到哪了？来比比'),
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+// #endif
 </script>
 
 <style scoped>

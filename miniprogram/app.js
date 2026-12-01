@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const e=require("./common/vendor.js");Math;const n={onLaunch(){e.index.getStorageSync("token")||e.index.reLaunch({url:"/pages/login/login"})}};function t(){return{app:e.createSSRApp(n)}}t().app.mount("#app"),exports.createApp=t;

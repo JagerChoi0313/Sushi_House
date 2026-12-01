@@ -280,6 +280,19 @@ function logout() {
 }
 
 onShow(() => load())
+
+// #ifdef MP-WEIXIN
+import { onShareAppMessage, onShareTimeline } from '@dcloudio/uni-app'
+onShareAppMessage(() => ({
+  title: t('每一口都算数，每一单有惊喜 —— Sushi Mate'),
+  path: '/pages/profile/profile',
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+onShareTimeline(() => ({
+  title: t('每一口都算数，每一单有惊喜 —— Sushi Mate'),
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+// #endif
 </script>
 
 <style scoped>

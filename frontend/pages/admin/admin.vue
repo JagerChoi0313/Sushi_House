@@ -274,6 +274,19 @@ async function addBadgeRule() {
 }
 
 onShow(() => load())
+
+// #ifdef MP-WEIXIN
+import { onShareAppMessage, onShareTimeline } from '@dcloudio/uni-app'
+onShareAppMessage(() => ({
+  title: t('Sushi Mate 管理后台'),
+  path: '/pages/admin/admin',
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+onShareTimeline(() => ({
+  title: t('Sushi Mate 管理后台'),
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+// #endif
 </script>
 
 <style scoped>

@@ -378,7 +378,18 @@ const DICT = {
   缺少记录编号: 'Missing record id',
 
   // ── 登录 ──
-  '🍣 一贯点餐测评': '🍣 IKKAN Ordering Review',
+  '🍣 寿司管家点餐测评': '🍣 Sushi Mate Ordering Review',
+  '我把 ¥80 吃成了一整盘，你的预算能吃多少？': 'I turned ¥80 into a full tray. How far does your budget go?',
+  '1,525 道菜，先算价再点单': '1,525 dishes. Know the price before you order.',
+  '7 个地区 1,525 道菜，看看你那边的菜单': '1,525 dishes from 7 regions — see the menu where you are',
+  '我的寿司图鉴解锁到哪了？来比比': 'How far is my sushi guide? Let us compare.',
+  '每一口都算数，每一单有惊喜 —— Sushi Mate': 'Every Bite Counts, Every Order Surprises! — Sushi Mate',
+  '60 秒出一份不超预算的搭配': 'A full order inside your budget, in 60 seconds',
+  '吃完记一笔，图鉴进度自动涨': 'Log the meal, and the guide fills itself in',
+  '每一顿都留了记录': 'Every meal, kept',
+  '这一顿花了多少，一目了然': 'What this meal actually cost',
+  'Sushi Mate —— 每一口都算数，每一单有惊喜': 'Sushi Mate — Every Bite Counts, Every Order Surprises!',
+  'Sushi Mate 管理后台': 'Sushi Mate admin',
   '优化预算 · 判断口味 · 以最低成本得到良好体验':
     'Plan your budget, match your taste, get a good meal at the lowest cost',
   登录: 'Sign in',
@@ -460,9 +471,9 @@ const DICT = {
   偏少: 'A bit little',
 
   // ── 导航标题 / tabBar ──
-  '一贯点餐测评': 'IKKAN Ordering Review',
-  一贯菜单: 'IKKAN menu',
-  一贯图鉴: 'IKKAN guide',
+  '寿司管家点餐测评': 'Sushi Mate Ordering Review',
+  寿司管家菜单: 'Sushi Mate menu',
+  寿司管家图鉴: 'Sushi Mate guide',
   '登录 / 注册': 'Sign in / Sign up',
   记录详情: 'Meal details',
   首页: 'Home',

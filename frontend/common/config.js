@@ -1,6 +1,27 @@
-// 后端地址：本机开发默认 127.0.0.1:13000
-// 真机调试时改成电脑的局域网 IP，例如 http://192.168.1.10:13000
-export const BASE_URL = 'http://127.0.0.1:13000'
+// 后端地址。
+// H5 下跟着当前页面的 host 走：手机扫二维码用局域网 IP 打开时，
+// 接口也会自动打到同一个 IP 的 13000 端口，不用改代码重新打包。
+// 小程序 / App 没有 window.location，用下面的 LAN_HOST（真机调试时填电脑的局域网 IP）。
+const LAN_HOST = '192.168.137.1'
+
+function resolveBase() {
+  try {
+    if (typeof window !== 'undefined' && window.location && window.location.hostname) {
+      const h = window.location.hostname
+      if (h && h !== 'localhost') return 'http://' + h + ':13000'
+    }
+  } catch (e) {
+    /* ignore */
+  }
+  // #ifdef MP-WEIXIN || APP-PLUS
+  return 'http://' + LAN_HOST + ':13000'
+  // #endif
+  // #ifndef MP-WEIXIN || APP-PLUS
+  return 'http://127.0.0.1:13000'
+  // #endif
+}
+
+export const BASE_URL = resolveBase()
 
 /**
  * 评级档位的中文名（审计 B4）。

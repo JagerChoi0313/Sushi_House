@@ -234,6 +234,19 @@ onLoad((options) => {
   mealId.value = options.id
   load()
 })
+
+// #ifdef MP-WEIXIN
+import { onShareAppMessage, onShareTimeline } from '@dcloudio/uni-app'
+onShareAppMessage(() => ({
+  title: t('这一顿花了多少，一目了然'),
+  path: '/pages/mealDetail/mealDetail',
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+onShareTimeline(() => ({
+  title: t('这一顿花了多少，一目了然'),
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+// #endif
 </script>
 
 <style scoped>

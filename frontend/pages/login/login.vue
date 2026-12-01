@@ -1,7 +1,7 @@
 <template>
   <view class="login-wrap">
     <view class="brand">
-      <text class="brand-title">{{ t('🍣 一贯点餐测评') }}</text>
+      <text class="brand-title">{{ t('🍣 寿司管家点餐测评') }}</text>
       <text class="brand-sub">{{ t('优化预算 · 判断口味 · 以最低成本得到良好体验') }}</text>
     </view>
 
@@ -74,6 +74,19 @@ async function submit() {
     loading.value = false
   }
 }
+
+// #ifdef MP-WEIXIN
+import { onShareAppMessage, onShareTimeline } from '@dcloudio/uni-app'
+onShareAppMessage(() => ({
+  title: t('Sushi Mate —— 每一口都算数，每一单有惊喜'),
+  path: '/pages/login/login',
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+onShareTimeline(() => ({
+  title: t('Sushi Mate —— 每一口都算数，每一单有惊喜'),
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+// #endif
 </script>
 
 <style scoped>

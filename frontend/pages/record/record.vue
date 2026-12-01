@@ -548,6 +548,19 @@ onLoad(async (options) => {
     addDishById(options.dishId)
   }
 })
+
+// #ifdef MP-WEIXIN
+import { onShareAppMessage, onShareTimeline } from '@dcloudio/uni-app'
+onShareAppMessage(() => ({
+  title: t('吃完记一笔，图鉴进度自动涨'),
+  path: '/pages/record/record',
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+onShareTimeline(() => ({
+  title: t('吃完记一笔，图鉴进度自动涨'),
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+// #endif
 </script>
 
 <style scoped>

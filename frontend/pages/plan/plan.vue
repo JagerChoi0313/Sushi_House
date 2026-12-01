@@ -458,6 +458,19 @@ function openHistory(id) {
 }
 
 onShow(() => loadHistory())
+
+// #ifdef MP-WEIXIN
+import { onShareAppMessage, onShareTimeline } from '@dcloudio/uni-app'
+onShareAppMessage(() => ({
+  title: t('60 秒出一份不超预算的搭配'),
+  path: '/pages/plan/plan',
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+onShareTimeline(() => ({
+  title: t('60 秒出一份不超预算的搭配'),
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+// #endif
 </script>
 
 <style scoped>

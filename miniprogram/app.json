@@ -1,0 +1,60 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/menu/menu",
+    "pages/world/world",
+    "pages/encyclopedia/encyclopedia",
+    "pages/profile/profile",
+    "pages/login/login",
+    "pages/plan/plan",
+    "pages/record/record",
+    "pages/history/history",
+    "pages/mealDetail/mealDetail",
+    "pages/admin/admin"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "寿司管家点餐测评",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f5f6f8"
+  },
+  "tabBar": {
+    "color": "#8a8f99",
+    "selectedColor": "#e64a45",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tabbar/tab-index.png",
+        "selectedIconPath": "static/tabbar/tab-index-on.png"
+      },
+      {
+        "pagePath": "pages/menu/menu",
+        "text": "菜单",
+        "iconPath": "static/tabbar/tab-menu.png",
+        "selectedIconPath": "static/tabbar/tab-menu-on.png"
+      },
+      {
+        "pagePath": "pages/world/world",
+        "text": "世界",
+        "iconPath": "static/tabbar/tab-world.png",
+        "selectedIconPath": "static/tabbar/tab-world-on.png"
+      },
+      {
+        "pagePath": "pages/encyclopedia/encyclopedia",
+        "text": "图鉴",
+        "iconPath": "static/tabbar/tab-encyclopedia.png",
+        "selectedIconPath": "static/tabbar/tab-encyclopedia-on.png"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的",
+        "iconPath": "static/tabbar/tab-profile.png",
+        "selectedIconPath": "static/tabbar/tab-profile-on.png"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+  <rect x="0" y="0" width="1000" height="380" fill="#1E1712"/>
+  <g transform="translate(40 60) scale(0.254)">
+    <circle cx="512" cy="512" r="466" fill="none" stroke="#F2715E" stroke-width="26"/>
+    
+  <circle cx="512" cy="532" r="330" fill="#FFE4D4" opacity="0.8"/>
+
+  <!-- 筷子：从右上斜插，夹住三文鱼 -->
+  <g>
+    <rect x="0" y="0" width="30" height="430" rx="15" fill="#9C6B45"
+          transform="translate(630 96) rotate(31)"/>
+    <rect x="0" y="0" width="30" height="430" rx="15" fill="#7A5030"
+          transform="translate(688 96) rotate(31)"/>
+  </g>
+
+  <!-- 饭团：圆胖身体（比三文鱼窄，让鱼片两端垂下来） -->
+  <path d="M 326 640
+           Q 312 566 364 548
+           L 660 548
+           Q 712 566 698 640
+           Q 682 730 604 750
+           Q 512 770 420 750
+           Q 342 730 326 640 Z"
+        fill="#FFFDF9" stroke="#3A2A22" stroke-width="13" stroke-linejoin="round"/>
+
+  <!-- 三文鱼：比饭团宽，两端垂到饭团外 -->
+  <path d="M 268 596
+           Q 262 452 392 414
+           Q 512 392 632 414
+           Q 762 452 756 596
+           Q 748 638 712 644
+           Q 624 616 512 612
+           Q 400 616 312 644
+           Q 276 638 268 596 Z"
+        fill="#F98A5B" stroke="#3A2A22" stroke-width="13" stroke-linejoin="round"/>
+  <path d="M 416 500 Q 425.6 452 442.88 424" stroke="#FFE7D8" stroke-width="14" fill="none" stroke-linecap="round" opacity="0.92"/><path d="M 480 500 Q 483.2 452 488.96 424" stroke="#FFE7D8" stroke-width="14" fill="none" stroke-linecap="round" opacity="0.92"/><path d="M 544 500 Q 540.8 452 535.04 424" stroke="#FFE7D8" stroke-width="14" fill="none" stroke-linecap="round" opacity="0.92"/><path d="M 608 500 Q 598.4 452 581.12 424" stroke="#FFE7D8" stroke-width="14" fill="none" stroke-linecap="round" opacity="0.92"/>
+
+  <!-- 腮红 -->
+  <ellipse cx="416" cy="700" rx="31" ry="20" fill="#F7A8B8" opacity="0.6"/>
+  <ellipse cx="608" cy="700" rx="31" ry="20" fill="#F7A8B8" opacity="0.6"/>
+
+  <!-- 弯眼 -->
+  <path d="M 432 672 Q 432 648 452 648 Q 472 648 472 672" stroke="#3A2A22" stroke-width="17" fill="none" stroke-linecap="round"/>
+  <path d="M 552 672 Q 552 648 572 648 Q 592 648 592 672" stroke="#3A2A22" stroke-width="17" fill="none" stroke-linecap="round"/>
+
+  <!-- 笑口 -->
+  <path d="M 488 712 Q 512 740 536 712" stroke="#3A2A22" stroke-width="14" fill="none" stroke-linecap="round"/>
+
+  <ellipse cx="250.0" cy="711.0" rx="25.0" ry="21.0" fill="#F7A8B8" transform="rotate(0.0 250.0 711.0)"/><ellipse cx="279.5" cy="732.4" rx="25.0" ry="21.0" fill="#F7A8B8" transform="rotate(72.0 279.5 732.4)"/><ellipse cx="268.2" cy="767.1" rx="25.0" ry="21.0" fill="#F7A8B8" transform="rotate(144.0 268.2 767.1)"/><ellipse cx="231.8" cy="767.1" rx="25.0" ry="21.0" fill="#F7A8B8" transform="rotate(216.0 231.8 767.1)"/><ellipse cx="220.5" cy="732.4" rx="25.0" ry="21.0" fill="#F7A8B8" transform="rotate(288.0 220.5 732.4)"/><circle cx="250" cy="742" r="8.5" fill="#FFF1E4"/>
+  <ellipse cx="758.0" cy="438.4" rx="19.0" ry="16.0" fill="#F7A8B8" transform="rotate(0.0 758.0 438.4)"/><ellipse cx="780.4" cy="454.7" rx="19.0" ry="16.0" fill="#F7A8B8" transform="rotate(72.0 780.4 454.7)"/><ellipse cx="771.8" cy="481.1" rx="19.0" ry="16.0" fill="#F7A8B8" transform="rotate(144.0 771.8 481.1)"/><ellipse cx="744.2" cy="481.1" rx="19.0" ry="16.0" fill="#F7A8B8" transform="rotate(216.0 744.2 481.1)"/><ellipse cx="735.6" cy="454.7" rx="19.0" ry="16.0" fill="#F7A8B8" transform="rotate(288.0 735.6 454.7)"/><circle cx="758" cy="462" r="6.5" fill="#FFF1E4"/>
+
+  <!-- 灯泡 -->
+  <g>
+    <circle cx="268" cy="368" r="44" fill="#F7C948" stroke="#3A2A22" stroke-width="11"/>
+    <rect x="247" y="406" width="42" height="19" rx="8" fill="#E0A62B" stroke="#3A2A22" stroke-width="9"/>
+    <path d="M 232 282 L 212 262" stroke="#E0A62B" stroke-width="13" stroke-linecap="round"/>
+    <path d="M 268 260 L 268 236" stroke="#E0A62B" stroke-width="13" stroke-linecap="round"/>
+    <path d="M 304 282 L 324 262" stroke="#E0A62B" stroke-width="13" stroke-linecap="round"/>
+  </g>
+
+  <path d="M 744 284 Q 753.88 312.12 782 322 Q 753.88 331.88 744 360 Q 734.12 331.88 706 322 Q 734.12 312.12 744 284 Z" fill="#F7C948"/>
+  <path d="M 798 676 Q 804.24 693.76 822 700 Q 804.24 706.24 798 724 Q 791.76 706.24 774 700 Q 791.76 693.76 798 676 Z" fill="#F7A8B8"/>
+  <path d="M 312 580 Q 317.2 594.8 332 600 Q 317.2 605.2 312 620 Q 306.8 605.2 292 600 Q 306.8 594.8 312 580 Z" fill="#F7A8B8"/>
+  
+  </g>
+  <text x="330" y="176" font-family="Microsoft YaHei, Segoe UI" font-size="104" font-weight="700" fill="#FFF8F0">寿司管家</text>
+  <text x="334" y="246" font-family="Segoe UI, Arial" font-size="50" font-weight="600" letter-spacing="10" fill="#F2B39F">SUSHI MATE</text>
+  <text x="334" y="312" font-family="Microsoft YaHei, Segoe UI" font-size="30" fill="#D8C8BC">吃得开心，点得明白</text>
+</svg>

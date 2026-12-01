@@ -370,6 +370,19 @@ onShow(() => {
 onReachBottom(() => {
   loadMore()
 })
+
+// #ifdef MP-WEIXIN
+import { onShareAppMessage, onShareTimeline } from '@dcloudio/uni-app'
+onShareAppMessage(() => ({
+  title: t('7 个地区 1,525 道菜，看看你那边的菜单'),
+  path: '/pages/world/world',
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+onShareTimeline(() => ({
+  title: t('7 个地区 1,525 道菜，看看你那边的菜单'),
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+// #endif
 </script>
 
 <style scoped>

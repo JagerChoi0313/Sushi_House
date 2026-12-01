@@ -132,7 +132,7 @@ import { t, locale, useLocale } from '../../common/i18n.js'
 import { catLabel, tagLabel, allergenEn } from '../../common/i18nData.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
-useLocale('一贯菜单')
+useLocale('寿司管家菜单')
 
 const PAGE_STEP = 60
 
@@ -262,6 +262,19 @@ onShow(() => {
 onReachBottom(() => {
   if (!loadingMore.value && dishes.value.length < total.value) showMore()
 })
+
+// #ifdef MP-WEIXIN
+import { onShareAppMessage, onShareTimeline } from '@dcloudio/uni-app'
+onShareAppMessage(() => ({
+  title: t('1,525 道菜，先算价再点单'),
+  path: '/pages/menu/menu',
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+onShareTimeline(() => ({
+  title: t('1,525 道菜，先算价再点单'),
+  imageUrl: '/static/brand/share-card.jpg',
+}))
+// #endif
 </script>
 
 <style scoped>
