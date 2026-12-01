@@ -1,22 +1,37 @@
-// 后端地址。
-// H5 下跟着当前页面的 host 走：手机扫二维码用局域网 IP 打开时，
-// 接口也会自动打到同一个 IP 的 13000 端口，不用改代码重新打包。
-// 小程序 / App 没有 window.location，用下面的 LAN_HOST（真机调试时填电脑的局域网 IP）。
+// 后端地址解析
+// ---------------------------------------------------------------------------
+// 三种运行环境，三套地址，互不干扰：
+//   1) H5 用公网/局域网域名打开  → 跟随当前页面的 hostname（端口 13000）
+//   2) 小程序 / App              → 用 PUBLIC_BASE（内网穿透拿到的 HTTPS 地址）
+//   3) 本机 localhost 调试       → 127.0.0.1:13000
+// ---------------------------------------------------------------------------
+
+// 内网穿透拿到的公网地址；空字符串表示没有配置，回落到局域网 IP
+const PUBLIC_BASE = 'https://e9188230da444d23-14-24-196-23.serveousercontent.com'
+
+// 局域网兜底：手机与电脑同一 WiFi 时可用
 const LAN_HOST = '192.168.137.1'
 
+function stripSlash(u) {
+  return String(u || '').replace(/\/+$/, '')
+}
+
 function resolveBase() {
+  // ① 小程序 / App：优先公网地址
+  // #ifdef MP-WEIXIN || APP-PLUS
+  if (PUBLIC_BASE) return stripSlash(PUBLIC_BASE)
+  return 'http://' + LAN_HOST + ':13000'
+  // #endif
+
+  // ② H5：跟随页面域名；公网地址可用时优先
+  // #ifndef MP-WEIXIN || APP-PLUS
+  if (PUBLIC_BASE) return stripSlash(PUBLIC_BASE)
   try {
     if (typeof window !== 'undefined' && window.location && window.location.hostname) {
       const h = window.location.hostname
-      if (h && h !== 'localhost') return 'http://' + h + ':13000'
+      if (h && h !== 'localhost' && h !== '127.0.0.1') return 'http://' + h + ':13000'
     }
-  } catch (e) {
-    /* ignore */
-  }
-  // #ifdef MP-WEIXIN || APP-PLUS
-  return 'http://' + LAN_HOST + ':13000'
-  // #endif
-  // #ifndef MP-WEIXIN || APP-PLUS
+  } catch (e) { /* ignore */ }
   return 'http://127.0.0.1:13000'
   // #endif
 }
@@ -24,13 +39,8 @@ function resolveBase() {
 export const BASE_URL = resolveBase()
 
 /**
- * 评级档位的中文名（审计 B4）。
- *
- * 旧版是「夯 / 顶级 / 人上人 / NPC / 拉完了」—— 后三个是网络贬义词，
- * 用户考完一场试、花了钱、认真写了评价，最后被系统告知「NPC」，
- * 而且这个档位关不掉、删不了。评级是给人看反馈的，不是给人贴标签的。
- *
- * 现在换成描述「一顿饭的量」的中性词，key 一个都没动（key 存在
+ * 评级字典（v2）。`tier` 是「吃到的东西相对这家店的平均水平如何」，
+ * 不是「好不好吃」的绝对分。key 已写进数据库
  * `meal_evaluations.tier` 里，改 key 会让历史记录成孤儿）。
  * 后端 `evaluate.js` 的 `TIER_RULES` 已同步改为 v2，两边必须一致。
  */
