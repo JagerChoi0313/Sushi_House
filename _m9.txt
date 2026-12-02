@@ -1,5 +1,0 @@
-docs(aspe): 展示板与缩小对比按新 3D 图标重出
-
-- logo-showcase.png：主图换新吉祥物，配色改蓝 #2D6EF7
-- logo-ab-scale.png：A/B 在 512 / 96 / 32px 下重测
-- 补 logo-a-48.png / logo-a-256.png
