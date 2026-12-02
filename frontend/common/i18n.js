@@ -149,6 +149,9 @@ const DICT = {
     'Excludes your avoid / allergy tags first, then sorts by preferred taste and stays close to your budget.',
   三套方案: 'Three options',
   '收起 ✕': 'Hide ✕',
+  查看菜品图片: 'Show dish photos',
+  收起菜品图片: 'Hide dish photos',
+  暂无图片: 'No photo',
   '同一个预算和热量区间，三种点法。都还没保存，选一套再生成。':
     'Same budget and calorie range, three ways to order. Nothing is saved yet — pick one to generate it.',
   '用「正常 500–700」再比': 'Compare again with "Normal 500–700"',

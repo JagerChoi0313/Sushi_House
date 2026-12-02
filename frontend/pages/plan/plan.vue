@@ -156,11 +156,27 @@
         </text>
       </view>
       <view class="anim-list">
-        <view v-for="it in plan.items" :key="it.dishId" class="item-row">
+        <view v-for="it in plan.items" :key="it.dishId" class="item-row" :class="{ 'item-row-img': showImages }">
+          <image
+            v-if="showImages && it.image"
+            :src="BASE_URL + it.image"
+            mode="aspectFill"
+            class="item-thumb"
+            lazy-load
+          />
+          <view v-else-if="showImages" class="item-thumb item-thumb-empty">
+            <text class="muted item-thumb-txt">{{ t('暂无图片') }}</text>
+          </view>
           <text class="flex1">{{ zh(it.name) }}</text>
           <text class="muted" style="margin: 0 20rpx">x{{ it.quantity }}</text>
           <text class="price">¥{{ fmtMoney(it.unitPrice) }}</text>
         </view>
+      </view>
+      <!-- 菜品图片默认收起：列表本来就够长，一屏能看完总价和菜名才是主任务；
+           想看长什么样的人自己展开，展开后每行左边挂缩略图 -->
+      <view class="img-toggle" @tap="toggleImages" aria-role="button">
+        <text class="img-toggle-txt">{{ showImages ? t('收起菜品图片') : t('查看菜品图片') }}</text>
+        <text class="img-toggle-arrow" :class="{ up: showImages }">⌄</text>
       </view>
       <button class="btn btn-primary" style="margin-top: 24rpx" @tap="usePlan">{{ t('用这个计划去记录') }}</button>
     </view>
@@ -209,6 +225,7 @@ import { onShow } from '@dcloudio/uni-app'
 import { api } from '../../common/api.js'
 import { errMsg, fmtDate, fmtMoney, zh } from '../../common/util.js'
 import { t, tGoalNote, useLocale } from '../../common/i18n.js'
+import { BASE_URL } from '../../common/config.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
 useLocale('餐前推荐')
@@ -296,6 +313,11 @@ function pickGoal(g) {
 const loading = ref(false)
 const error = ref('')
 const plan = ref(null)
+// 菜品图片默认收起，点一下展开（plan.items 里后端已带 image 字段）
+const showImages = ref(false)
+function toggleImages() {
+  showImages.value = !showImages.value
+}
 // 三套对比：dryRun 算出来的方案只放在这里，点「用这套」才真落库
 const variants = ref(null)
 // 三套结果完全一样时（典型场景：没填热量上限）给个提示，别让人以为按钮坏了
@@ -483,6 +505,14 @@ onShareTimeline(() => ({
 .total-num { display: block; font-size: 40rpx; font-weight: 700; color: #2d6ef7; }
 .item-row { display: flex; align-items: center; padding: 18rpx 0; border-bottom: 1rpx solid #f1f2f5; }
 .item-row:last-child { border-bottom: none; }
+.item-row-img { padding: 20rpx 0; }
+.item-thumb { width: 132rpx; height: 132rpx; border-radius: 16rpx; margin-right: 20rpx; flex-shrink: 0; background: #f1f2f5; }
+.item-thumb-empty { display: flex; align-items: center; justify-content: center; border: 1rpx dashed #dfe3e8; }
+.item-thumb-txt { font-size: 20rpx; }
+.img-toggle { display: flex; align-items: center; justify-content: center; margin-top: 20rpx; padding: 16rpx 0; border-top: 1rpx solid #f1f2f5; }
+.img-toggle-txt { font-size: 25rpx; color: #2563a8; }
+.img-toggle-arrow { margin-left: 10rpx; font-size: 26rpx; color: #2563a8; line-height: 1; transition: transform 0.18s ease; }
+.img-toggle-arrow.up { transform: rotate(180deg); }
 .price { color: #2d6ef7; font-weight: 600; }
 .clear-link { color: #2563a8; font-size: 24rpx; }
 .del-link { font-size: 24rpx; color: #c0392f; padding: 8rpx 0 8rpx 20rpx; }
