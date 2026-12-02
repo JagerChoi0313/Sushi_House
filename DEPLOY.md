@@ -208,6 +208,13 @@ npm install
 npm run build:mp-weixin     # → frontend/unpackage/dist/build/mp-weixin
 ```
 
+> **国内网络**：`npm install` 要装 344 个包，官方源经常几十秒一个包。换镜像快十倍：
+> ```bash
+> npm install --registry=https://registry.npmmirror.com
+> ```
+> 或者写进配置一次生效：`npm config set registry https://registry.npmmirror.com`。
+> 装完约 400 MB，5–10 分钟。
+
 `build:mp-weixin` 会做两件事：`uni build -p mp-weixin` + `scripts/prune-mp.cjs`（删掉小程序用不到的
 42 个品牌素材，把主包从 1.69 MB 压到 350 KB，否则超过微信 1.5 MB 限制）。
 
