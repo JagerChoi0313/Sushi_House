@@ -41,15 +41,16 @@ git clone https://github.com/JagerChoi0313/Sushi_House.git
 cd Sushi_House
 ```
 
-**仓库里已经有的东西**（458 个文件 / 54 MB）：
+**仓库里已经有的东西**（480 个文件 / 52.9 MB）：
 
 - `backend/` 全部源码（零依赖，不用 `npm install`）
 - `database/sushi_house.db` —— 建好的数据库，含 1525 道世界菜 + 271 道本店菜 + 21 张表
-- `uploads/` 250 张本店菜品图
-- `miniprogram/` 构建好的微信小程序产物（350 KB，可直接导入开发者工具）
-- `frontend/` 前端源码 + 42 个尺寸的品牌图标
+- `uploads/` 249 张本店菜品图
+- `miniprogram/` 构建好的微信小程序产物（69 文件 350 KB，可直接导入开发者工具）
+- `frontend/` 前端源码 + 42 个尺寸的品牌图标 + `scripts/uni-build.cjs` 构建入口
+- `catalog_all/` 七地区采集汇总表 17 个（字段对照 / 跨语言表 / 自检清单）
 - `docs/` 设计文档 + ASPE Worksheet 4 + 全部品牌物料
-- `tools/` 两个小工具（小程序码生成、菜品图拉取）
+- `tools/` 三个工具（`fetch-images.py` 拉菜品图、`set-public-url.py` 写公网地址、`make_wxacode.py` 生成小程序码）
 
 **仓库里没有的**（体积原因单独分发）：`catalog*/images` 七地区菜品图 128 MB —— 见第 3 节。
 
@@ -298,7 +299,7 @@ Node 版本太低。升到 22.5.0 以上。
 Sushi_House/
 ├── backend/src/server.js      # 后端入口，零依赖，Node 内置 http + node:sqlite
 ├── database/sushi_house.db    # 数据库（已含全部数据，1.2 MB）
-├── uploads/                   # 本店菜品图 250 张
+├── uploads/                   # 本店菜品图 249 张
 ├── catalog*/images/           # 七地区菜品图 1525 张（不在 git 里，见第 3 节）
 ├── frontend/                  # uni-app + Vue3 源码
 │   ├── pages/                 # 11 个页面
