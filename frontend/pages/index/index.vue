@@ -2,9 +2,20 @@
   <view class="page" :class="{ 'no-anim': noAnim }">
     <view class="hero">
       <view class="row between">
-        <view>
+        <view class="flex1">
           <text class="hello">{{ t('你好，{name} 👋', { name: user.nickname || user.username || t('食客') }) }}</text>
           <text class="muted">{{ t('今天也要好好吃饭') }}</text>
+        </view>
+        <!-- 语言开关：圆圈 + 斜杠，斜杠上方「中」、下方「EN」。只切界面文案，菜名不翻。 -->
+        <view
+          class="lang-btn"
+          @tap="switchLang"
+          aria-role="button"
+          :aria-label="locale === 'zh' ? 'switch language to English' : '切换到中文'"
+        >
+          <view class="lang-slash"></view>
+          <text class="lang-a" :class="{ on: locale === 'zh' }">中</text>
+          <text class="lang-b" :class="{ on: locale === 'en' }">EN</text>
         </view>
         <view class="avatar">{{ avatarChar }}</view>
       </view>
@@ -103,7 +114,7 @@ import { api } from '../../common/api.js'
 import { TIER_COLOR, TIER_LABEL } from '../../common/config.js'
 import { fmtDate } from '../../common/util.js'
 import { showTier, syncShowTier } from '../../common/uiPrefs.js'
-import { t, useLocale } from '../../common/i18n.js'
+import { t, useLocale, locale, setLocale } from '../../common/i18n.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
 useLocale('寿司管家点餐测评')
@@ -132,6 +143,14 @@ function tierFg(t) { return TIER_COLOR[t] || '#6b7280' }
 
 function go(url) { uni.navigateTo({ url }) }
 function switchTab(url) { uni.switchTab({ url }) }
+
+// 首页右上角的语言开关：点一下在中 / 英之间来回切。
+// 只写 storage 并触发 t() 重渲染，不发请求；标题与 tabBar 由 useLocale 的 onShow 兜住。
+function switchLang() {
+  const next = locale.value === 'zh' ? 'en' : 'zh'
+  setLocale(next)
+  uni.showToast({ title: next === 'en' ? 'Switched to English' : '已切回中文', icon: 'none' })
+}
 
 async function load() {
   try {
@@ -172,6 +191,34 @@ onShareTimeline(() => ({
 <style scoped>
 .hero { padding: 20rpx 8rpx 28rpx; }
 .hello { display: block; font-size: 38rpx; font-weight: 700; }
+/* 语言开关：圆圈 + 一条斜杠（左下 → 右上），斜杠左上是「中」、右下是「EN」。
+   只切界面语言，菜名 / 店家名不翻。 */
+.lang-btn {
+  position: relative;
+  width: 104rpx; height: 104rpx; border-radius: 50%;
+  border: 2rpx solid #e3e6ea; background: #fff;
+  margin-right: 20rpx; overflow: hidden; flex-shrink: 0;
+}
+.lang-btn:active { background: #f4f6f9; }
+/* 斜杠走「左下 → 右上」，把圆分成左上 / 右下两块，两端留给文字 */
+.lang-slash {
+  position: absolute; left: 50%; top: 50%;
+  width: 2rpx; height: 58rpx;
+  background: #d5dae1;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.lang-a {
+  position: absolute; left: 13rpx; top: 9rpx;
+  font-size: 27rpx; font-weight: 700; line-height: 1;
+  color: #b9c0ca;
+}
+.lang-b {
+  position: absolute; right: 9rpx; bottom: 11rpx;
+  font-size: 19rpx; font-weight: 700; line-height: 1;
+  color: #b9c0ca;
+}
+/* 当前语言高亮：另一半变灰，一眼看出现在是哪一版 */
+.lang-a.on, .lang-b.on { color: #2d6ef7; }
 .avatar {
   width: 88rpx; height: 88rpx; border-radius: 50%;
   background: #2d6ef7; color: #fff; font-size: 36rpx; font-weight: 700;
