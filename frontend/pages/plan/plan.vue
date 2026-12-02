@@ -181,27 +181,36 @@
       <button class="btn btn-primary" style="margin-top: 24rpx" @tap="usePlan">{{ t('用这个计划去记录') }}</button>
     </view>
 
-    <!-- 历史计划：后端有 GET /api/plans，此前前端没有入口 -->
+    <!-- 历史计划：后端有 GET /api/plans，此前前端没有入口。
+         默认收起 —— 攒到几百条时这一块会把页面撑得很长，主任务是上面那次推荐 -->
     <view class="card">
-      <view class="row between">
-        <text class="section-title">{{ t('历史计划') }}{{ historyTotal ? t('（{n}）', { n: historyTotal }) : '' }}</text>
-        <text class="clear-link" @tap="loadHistory()" aria-role="button">{{ t('刷新') }}</text>
-      </view>
-      <view v-if="!history.length" class="empty">{{ t('还没有生成过计划') }}</view>
-      <view v-for="h in shownHistory" :key="h.id" class="item-row">
-        <view class="flex1" @tap="openHistory(h.id)" aria-role="button">
-          <text class="h-title">{{ t('预算 ¥{a} · 预计 ¥{b}', { a: fmtMoney(h.budget), b: fmtMoney(h.estimated_price) }) }}</text>
-          <text class="muted h-sub">{{ fmtDate(h.created_at) }} · {{ t('{n} 道菜', { n: h.item_count }) }}<text v-if="h.calorie_limit">{{ t(' · 上限 {n} kcal', { n: h.calorie_limit }) }}</text></text>
+      <view class="row between" @tap="toggleHistory" aria-role="button">
+        <view class="flex1">
+          <text class="section-title">{{ t('历史计划') }}{{ historyTotal ? t('（{n}）', { n: historyTotal }) : '' }}</text>
+          <text v-if="!showHistory && historyTotal" class="muted hist-folded">{{ t('已收起，点右侧展开') }}</text>
         </view>
-        <text class="del-link" @tap.stop="delHistory(h)" aria-role="button">{{ t('删除') }}</text>
+        <view class="row hist-head-right">
+          <text class="clear-link" @tap.stop="loadHistory()" aria-role="button">{{ t('刷新') }}</text>
+          <text class="img-toggle-arrow hist-arrow" :class="{ up: showHistory }">⌄</text>
+        </view>
       </view>
-      <view v-if="shownHistory.length < historyTotal" class="load-more">
-        <text class="more-link" @tap="showMoreHistory" aria-role="button">{{ t('加载更多（{a}/{b}）', { a: shownHistory.length, b: historyTotal }) }}</text>
-      </view>
-      <!-- 审计 B3：这些计划是历史记录，用户要有权清掉；只保留被用餐记录引用过的 -->
-      <view v-if="historyTotal > 0" class="clear-all">
-        <text class="clear-hint">{{ t('计划只是当时的推荐，删除不影响用餐记录。被记录引用过的会保留。') }}</text>
-        <text class="clear-all-link" @tap="clearAllHistory" aria-role="button">{{ t('清空历史计划（{n} 条）', { n: historyTotal }) }}</text>
+      <view v-if="showHistory">
+        <view v-if="!history.length" class="empty">{{ t('还没有生成过计划') }}</view>
+        <view v-for="h in shownHistory" :key="h.id" class="item-row">
+          <view class="flex1" @tap="openHistory(h.id)" aria-role="button">
+            <text class="h-title">{{ t('预算 ¥{a} · 预计 ¥{b}', { a: fmtMoney(h.budget), b: fmtMoney(h.estimated_price) }) }}</text>
+            <text class="muted h-sub">{{ fmtDate(h.created_at) }} · {{ t('{n} 道菜', { n: h.item_count }) }}<text v-if="h.calorie_limit">{{ t(' · 上限 {n} kcal', { n: h.calorie_limit }) }}</text></text>
+          </view>
+          <text class="del-link" @tap.stop="delHistory(h)" aria-role="button">{{ t('删除') }}</text>
+        </view>
+        <view v-if="shownHistory.length < historyTotal" class="load-more">
+          <text class="more-link" @tap="showMoreHistory" aria-role="button">{{ t('加载更多（{a}/{b}）', { a: shownHistory.length, b: historyTotal }) }}</text>
+        </view>
+        <!-- 审计 B3：这些计划是历史记录，用户要有权清掉；只保留被用餐记录引用过的 -->
+        <view v-if="historyTotal > 0" class="clear-all">
+          <text class="clear-hint">{{ t('计划只是当时的推荐，删除不影响用餐记录。被记录引用过的会保留。') }}</text>
+          <text class="clear-all-link" @tap="clearAllHistory" aria-role="button">{{ t('清空历史计划（{n} 条）', { n: historyTotal }) }}</text>
+        </view>
       </view>
     </view>
   </view>
@@ -330,6 +339,12 @@ const variantSpread = computed(() => {
 
 const history = ref([])
 const historyTotal = ref(0)
+// 历史计划默认收起：攒到几百条时它比推荐结果还长，把主任务挤到屏幕外
+const showHistory = ref(false)
+function toggleHistory() {
+  showHistory.value = !showHistory.value
+  if (showHistory.value && !history.value.length) loadHistory()
+}
 // 分页已经挪到服务端（GET /api/plans?limit=&offset=），这里不再做本地切片
 const shownHistory = computed(() => history.value)
 
@@ -523,6 +538,9 @@ onShareTimeline(() => ({
 .h-sub { display: block; margin-top: 6rpx; }
 .load-more { text-align: center; padding: 16rpx 0 8rpx; }
 .more-link { color: #2563a8; font-size: 26rpx; }
+.hist-folded { display: block; margin-top: 6rpx; font-size: 23rpx; }
+.hist-head-right { align-items: center; }
+.hist-arrow { margin-left: 18rpx; font-size: 28rpx; color: #8a8f99; }
 
 /* 热量区间输入 */
 .range-row { display: flex; align-items: center; }
