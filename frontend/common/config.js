@@ -23,13 +23,14 @@ function resolveBase() {
   return 'http://' + LAN_HOST + ':13000'
   // #endif
 
-  // ② H5：跟随页面域名；公网地址可用时优先
+  // ② H5：公网地址可用时优先；否则同源反代（页面服务器把 /api、/uploads、
+  //    /worldimg 转给后端），这样手机通过隧道打开时不需要单独暴露 13000。
   // #ifndef MP-WEIXIN || APP-PLUS
   if (PUBLIC_BASE) return stripSlash(PUBLIC_BASE)
   try {
     if (typeof window !== 'undefined' && window.location && window.location.hostname) {
       const h = window.location.hostname
-      if (h && h !== 'localhost' && h !== '127.0.0.1') return 'http://' + h + ':13000'
+      if (h && h !== 'localhost' && h !== '127.0.0.1') return ''
     }
   } catch (e) { /* ignore */ }
   return 'http://127.0.0.1:13000'
