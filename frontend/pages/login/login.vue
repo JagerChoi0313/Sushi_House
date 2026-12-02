@@ -96,7 +96,7 @@ onShareTimeline(() => ({
 .brand-sub { display: block; margin-top: 16rpx; font-size: 24rpx; color: #6b7280; }
 .tabs { display: flex; margin-bottom: 30rpx; background: #f1f2f5; border-radius: 14rpx; padding: 6rpx; }
 .tab { flex: 1; text-align: center; padding: 18rpx 0; border-radius: 12rpx; font-size: 28rpx; color: #5b6470; }
-.tab.active { background: #ffffff; color: #c0392f; font-weight: 600; box-shadow: 0 2rpx 8rpx rgba(0,0,0,0.06); }
+.tab.active { background: #ffffff; color: #2d6ef7; font-weight: 600; box-shadow: 0 2rpx 8rpx rgba(0,0,0,0.06); }
 .field { margin-bottom: 24rpx; }
 .label { display: block; font-size: 24rpx; color: #5b6470; margin-bottom: 10rpx; }
 .hint { margin-top: 22rpx; text-align: center; }

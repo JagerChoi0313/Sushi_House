@@ -577,7 +577,7 @@ onShareTimeline(() => ({
 }
 .qty-num { min-width: 52rpx; text-align: center; font-size: 28rpx; }
 .del { color: #c0392f; font-size: 24rpx; }
-.price { color: #c0392f; font-weight: 600; }
+.price { color: #2d6ef7; font-weight: 600; }
 .stars { display: flex; }
 .star { font-size: 52rpx; color: #c47f00; margin-right: 12rpx; }
 .result-card { text-align: center; }
@@ -602,7 +602,7 @@ onShareTimeline(() => ({
 .picker-list { max-height: 60vh; }
 .picker-row { display: flex; align-items: center; padding: 16rpx 0; border-bottom: 1rpx solid #f1f2f5; }
 .picker-thumb { width: 96rpx; height: 96rpx; border-radius: 12rpx; margin-right: 20rpx; background: #f1f2f5; }
-.add-txt { color: #c0392f; font-size: 40rpx; font-weight: 700; padding: 0 10rpx; }
+.add-txt { color: #2d6ef7; font-size: 40rpx; font-weight: 700; padding: 0 10rpx; }
 
 /* 点单提示：过敏/忌口 */
 .tip-card { border-left: 6rpx solid #f1f2f5; }

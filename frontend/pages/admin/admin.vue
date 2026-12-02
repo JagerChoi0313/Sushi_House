@@ -299,7 +299,7 @@ onShareTimeline(() => ({
 .danger { color: #c0392f; }
 .field { margin-bottom: 20rpx; }
 .label { display: block; font-size: 24rpx; color: #5b6470; margin-bottom: 10rpx; }
-.tag-on { background: #c0392f; color: #fff; }
+.tag-on { background: #2d6ef7; color: #fff; }
 .mask { position: fixed; left: 0; top: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.4); display: flex; align-items: flex-end; z-index: 99; }
 .sheet { width: 100%; background: #fff; border-radius: 28rpx 28rpx 0 0; padding: 32rpx 32rpx calc(32rpx + env(safe-area-inset-bottom)); box-sizing: border-box; max-height: 90vh; overflow-y: auto; }
 </style>

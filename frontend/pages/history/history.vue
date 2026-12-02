@@ -84,7 +84,7 @@ async function del(m) {
         (isVoidRow ? '' : t('如果只是不想让它计入统计，用详情页的「作废」就好。')),
       cancelText: t('取消'),
       confirmText: t('彻底删除'),
-      confirmColor: '#c0392f',
+        confirmColor: '#2d6ef7',
       success: (r) => resolve(r.confirm),
     })
   })

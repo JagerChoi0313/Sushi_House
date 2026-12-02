@@ -189,13 +189,13 @@ onShareTimeline(() => ({
 <style scoped>
 .tabs { display: flex; background: #f1f2f5; border-radius: 16rpx; padding: 6rpx; margin-bottom: 24rpx; }
 .tab { flex: 1; text-align: center; padding: 20rpx 0; border-radius: 12rpx; font-size: 28rpx; color: #5b6470; }
-.tab.active { background: #fff; color: #c0392f; font-weight: 600; }
+.tab.active { background: #fff; color: #2d6ef7; font-weight: 600; }
 .filters { margin-bottom: 20rpx; }
 .chip {
   display: inline-block; padding: 10rpx 24rpx; margin: 0 12rpx 8rpx 0;
   border-radius: 999rpx; background: #fff; color: #5b6470; font-size: 24rpx;
 }
-.chip.active { background: #c0392f; color: #fff; }
+.chip.active { background: #2d6ef7; color: #fff; }
 .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16rpx; }
 .dish-cell {
   background: #fff; border-radius: 18rpx; padding: 20rpx 14rpx; text-align: center;
@@ -211,7 +211,7 @@ onShareTimeline(() => ({
 .badge-name { display: block; font-size: 28rpx; font-weight: 600; }
 .badge-desc { display: block; margin: 6rpx 0 12rpx; line-height: 1.5; }
 .progress { height: 10rpx; background: #f1f2f5; border-radius: 999rpx; overflow: hidden; margin-bottom: 8rpx; }
-.progress-bar { height: 100%; background: linear-gradient(90deg, #c47f00, #c0392f); }
+.progress-bar { height: 100%; background: linear-gradient(90deg, #fdd410, #2d6ef7); }
 .load-more { text-align: center; padding: 16rpx 0 40rpx; }
 .more-link { color: #2563a8; font-size: 26rpx; }
 </style>

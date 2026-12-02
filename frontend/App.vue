@@ -93,7 +93,7 @@ page {
   font-size: 28rpx;
   font-weight: 500;
 }
-.btn-primary { background: #c0392f; color: #ffffff; }
+.btn-primary { background: #2d6ef7; color: #ffffff; }
 .btn-ghost { background: #ffffff; border: 1rpx solid #e3e6eb; color: #1f2329; }
 .btn-sm {
   height: 60rpx;

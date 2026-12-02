@@ -417,7 +417,7 @@ async function delHistory(h) {
       content: t('预算 ¥{a} · {b}。删了找不回来，但用餐记录不受影响。', { a: fmtMoney(h.budget), b: fmtDate(h.created_at) }),
       cancelText: t('取消'),
       confirmText: t('删除'),
-      confirmColor: '#c0392f',
+        confirmColor: '#2d6ef7',
       success: (r) => resolve(r.confirm),
     })
   })
@@ -439,7 +439,7 @@ async function clearAllHistory() {
       content: t('会删掉 {n} 条计划。被用餐记录引用过的会保留，用餐记录本身一条都不会动。', { n: historyTotal.value }),
       cancelText: t('取消'),
       confirmText: t('清空'),
-      confirmColor: '#c0392f',
+        confirmColor: '#2d6ef7',
       success: (r) => resolve(r.confirm),
     })
   })
@@ -480,10 +480,10 @@ onShareTimeline(() => ({
 .totals { display: flex; margin: 8rpx 0 16rpx; }
 .total { flex: 1; text-align: center; background: #f7f8fa; border-radius: 16rpx; padding: 20rpx; margin-right: 16rpx; }
 .total:last-child { margin-right: 0; }
-.total-num { display: block; font-size: 40rpx; font-weight: 700; color: #c0392f; }
+.total-num { display: block; font-size: 40rpx; font-weight: 700; color: #2d6ef7; }
 .item-row { display: flex; align-items: center; padding: 18rpx 0; border-bottom: 1rpx solid #f1f2f5; }
 .item-row:last-child { border-bottom: none; }
-.price { color: #c0392f; font-weight: 600; }
+.price { color: #2d6ef7; font-weight: 600; }
 .clear-link { color: #2563a8; font-size: 24rpx; }
 .del-link { font-size: 24rpx; color: #c0392f; padding: 8rpx 0 8rpx 20rpx; }
 .clear-all { margin-top: 20rpx; padding-top: 20rpx; border-top: 1rpx solid #f1f2f5; }
@@ -506,12 +506,12 @@ onShareTimeline(() => ({
   font-size: 23rpx; color: #5b6470; background: #f2f3f6;
   border-radius: 999rpx; padding: 8rpx 20rpx; margin: 0 12rpx 12rpx 0;
 }
-.chip-sm-on { background: #fdeaea; color: #c0392f; font-weight: 600; }
+.chip-sm-on { background: #e8efff; color: #2d6ef7; font-weight: 600; }
 
 /* 热量达标率 */
 .fill { margin: 4rpx 0 18rpx; }
 .fill-bar { height: 12rpx; background: #f1f2f5; border-radius: 999rpx; overflow: hidden; }
-.fill-in { height: 100%; background: #c0392f; border-radius: 999rpx; transition: width .3s ease; }
+.fill-in { height: 100%; background: #2d6ef7; border-radius: 999rpx; transition: width .3s ease; }
 .fill-text { display: block; margin-top: 12rpx; font-size: 23rpx; }
 .fill-warn { display: block; margin-top: 8rpx; font-size: 23rpx; color: #8a5228; }
 
@@ -528,11 +528,11 @@ onShareTimeline(() => ({
 .same-text { display: block; font-size: 23rpx; line-height: 1.55; color: #8a6a3b; }
 .same-btn {
   display: inline-block; margin-top: 10rpx; font-size: 23rpx;
-  color: #c0392f; text-decoration: underline;
+  color: #2d6ef7; text-decoration: underline;
 }
 .va-off { opacity: .55; }
 .va-title { font-weight: 600; font-size: 30rpx; }
-.va-price { font-weight: 600; font-size: 30rpx; color: #c0392f; }
+.va-price { font-weight: 600; font-size: 30rpx; color: #2d6ef7; }
 .va-hint { display: block; font-size: 23rpx; margin-top: 4rpx; }
 .va-meta { display: block; font-size: 23rpx; margin-top: 10rpx; }
 .va-items { display: flex; flex-wrap: wrap; margin-top: 6rpx; }
@@ -556,7 +556,7 @@ onShareTimeline(() => ({
   width: 88rpx; height: 48rpx; border-radius: 999rpx;
   background: #dcdfe6; position: relative; transition: background .2s ease;
 }
-.sw-on { background: #c0392f; }
+.sw-on { background: #2d6ef7; }
 .sw-dot {
   position: absolute; top: 4rpx; left: 4rpx;
   width: 40rpx; height: 40rpx; border-radius: 50%;

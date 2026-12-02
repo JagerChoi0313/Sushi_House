@@ -397,7 +397,7 @@ onShareTimeline(() => ({
   border-radius: 999rpx; background: #ffffff; color: #5b6470; font-size: 25rpx;
   box-shadow: 0 2rpx 8rpx rgba(20, 24, 40, 0.05);
 }
-.chip.active { background: #c0392f; color: #fff; box-shadow: 0 4rpx 12rpx rgba(230, 74, 69, 0.28); }
+.chip.active { background: #2d6ef7; color: #fff; box-shadow: 0 4rpx 12rpx rgba(45, 110, 247, 0.28); }
 .chip-sm { padding: 8rpx 20rpx; font-size: 24rpx; }
 
 .grid { display: flex; flex-wrap: wrap; justify-content: space-between; }
@@ -424,7 +424,7 @@ onShareTimeline(() => ({
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .dish-foot { margin-top: 10rpx; }
-.price { font-size: 26rpx; font-weight: 700; color: #c0392f; }
+.price { font-size: 26rpx; font-weight: 700; color: #2d6ef7; }
 .cny { font-size: 24rpx; color: #6b7280; }
 .cat-txt { display: block; font-size: 24rpx; color: #6b7280; margin-top: 6rpx; }
 
@@ -458,10 +458,10 @@ onShareTimeline(() => ({
 .sib-title { display: block; font-size: 24rpx; font-weight: 600; margin-bottom: 12rpx; }
 .sib-row { display: flex; align-items: center; padding: 10rpx 0; border-bottom: 1rpx dashed #f1f2f5; }
 .sib-region { width: 100rpx; font-size: 24rpx; color: #6b7280; flex-shrink: 0; }
-.sib-self { color: #c0392f; font-weight: 700; }
+.sib-self { color: #2d6ef7; font-weight: 700; }
 .sib-name { flex: 1; font-size: 23rpx; color: #3b4350; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .sib-price { font-size: 24rpx; color: #5b6470; margin: 0 16rpx; }
-.sib-cny { font-size: 24rpx; font-weight: 700; color: #c0392f; width: 90rpx; text-align: right; }
-.sib-flag { font-size: 22rpx; color: #c0392f; border: 1rpx solid #f2c4c1; border-radius: 6rpx; padding: 0 8rpx; margin-left: 10rpx; flex-shrink: 0; }
+.sib-cny { font-size: 24rpx; font-weight: 700; color: #2d6ef7; width: 90rpx; text-align: right; }
+.sib-flag { font-size: 22rpx; color: #2d6ef7; border: 1rpx solid #c9d8ff; border-radius: 6rpx; padding: 0 8rpx; margin-left: 8rpx; }
 .sib-flag-diff { color: #6b7280; border-color: #e2e5ea; }
 </style>

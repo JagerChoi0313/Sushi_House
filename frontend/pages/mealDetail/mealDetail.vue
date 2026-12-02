@@ -190,7 +190,7 @@ async function delUpload(u) {
       content: t('照片会从服务器上删掉，删了找不回来。'),
       cancelText: t('取消'),
       confirmText: t('删除'),
-      confirmColor: '#c0392f',
+        confirmColor: '#2d6ef7',
       success: (r) => resolve(r.confirm),
     })
   })
@@ -212,7 +212,7 @@ async function delMeal() {
       content: t('明细、评级、图鉴进度都会一起回滚，删了找不回来。如果只是想让它不计入统计，用「作废」就好。'),
       cancelText: t('取消'),
       confirmText: t('彻底删除'),
-      confirmColor: '#c0392f',
+        confirmColor: '#2d6ef7',
       success: (r) => resolve(r.confirm),
     })
   })

@@ -298,7 +298,7 @@ onShareTimeline(() => ({
 <style scoped>
 .avatar {
   width: 100rpx; height: 100rpx; border-radius: 50%;
-  background: #c0392f; color: #fff; font-size: 44rpx; font-weight: 700;
+  background: #2d6ef7; color: #fff; font-size: 44rpx; font-weight: 700;
   display: flex; align-items: center; justify-content: center;
 }
 .stats { margin-top: 26rpx; }
@@ -324,7 +324,7 @@ onShareTimeline(() => ({
   border: 1rpx solid #d8d8d2;
   cursor: pointer;
 }
-.lang-on { background: #c0392f; color: #fff; border-color: #c0392f; }
+.lang-on { background: #2d6ef7; color: #fff; border-color: #2d6ef7; }
 
 /* 动效开关（与记录页的儿童模式开关同一套视觉） */
 .sw {
@@ -332,7 +332,7 @@ onShareTimeline(() => ({
   background: #dcdfe6; position: relative; transition: background .2s ease;
   flex-shrink: 0;
 }
-.sw-on { background: #c0392f; }
+.sw-on { background: #2d6ef7; }
 .sw-dot {
   position: absolute; top: 4rpx; left: 4rpx;
   width: 40rpx; height: 40rpx; border-radius: 50%;

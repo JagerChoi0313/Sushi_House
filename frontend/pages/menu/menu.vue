@@ -284,7 +284,7 @@ onShareTimeline(() => ({
   display: inline-block; padding: 10rpx 24rpx; margin: 0 12rpx 8rpx 0;
   border-radius: 999rpx; background: #f1f2f5; color: #5b6470; font-size: 24rpx;
 }
-.chip.active { background: #c0392f; color: #fff; }
+.chip.active { background: #2d6ef7; color: #fff; }
 .chip-sm { padding: 8rpx 20rpx; font-size: 24rpx; }
 .chip-excluded { background: #fdeaea; color: #c0392f; }
 .allergen-filter { margin-top: 8rpx; padding-top: 16rpx; border-top: 1rpx solid #f1f2f5; }

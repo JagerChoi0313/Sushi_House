@@ -174,13 +174,13 @@ onShareTimeline(() => ({
 .hello { display: block; font-size: 38rpx; font-weight: 700; }
 .avatar {
   width: 88rpx; height: 88rpx; border-radius: 50%;
-  background: #c0392f; color: #fff; font-size: 36rpx; font-weight: 700;
+  background: #2d6ef7; color: #fff; font-size: 36rpx; font-weight: 700;
   display: flex; align-items: center; justify-content: center;
 }
 .stat { flex: 1; text-align: center; }
 .stat-num { display: block; font-size: 36rpx; font-weight: 700; color: #1f2329; }
 .progress { height: 14rpx; background: #f1f2f5; border-radius: 999rpx; margin: 22rpx 0 12rpx; overflow: hidden; }
-.progress-bar { height: 100%; background: linear-gradient(90deg, #c47f00, #c0392f); border-radius: 999rpx; }
+.progress-bar { height: 100%; background: linear-gradient(90deg, #fdd410, #2d6ef7); border-radius: 999rpx; }
 .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20rpx; margin-bottom: 20rpx; }
 .action {
   background: #fff; border-radius: 20rpx; padding: 28rpx 24rpx;
