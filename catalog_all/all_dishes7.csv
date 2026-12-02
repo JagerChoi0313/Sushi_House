@@ -1,0 +1,1526 @@
+﻿region_code,region,idx,name,name_alt,name_zh,category,price,currency,price_cny,ingredients,forms,flavors,signature,image
+TW,台湾,1,九州產炙燒時令鯖魚,,九州產炙燒時令鯖魚,期間限定,40,TWD,9,mackerel,aburi,grilled,mackerel|aburi,/Upload/Dish/90ec931a-225a-4f4c-9210-045cdfd88a4d.png
+TW,台湾,2,炙燒鹽味赤魷鰭,,炙燒鹽味赤魷鰭,期間限定,40,TWD,9,squid,aburi,"grilled,salt",squid|aburi,/Upload/Dish/fcee46cb-30f9-46d4-bd15-e82781b82ee4.png
+TW,台湾,3,三陸產海帶芽根軍艦,,三陸產海帶芽根軍艦,期間限定,40,TWD,9,seaweed,gunkan,,seaweed|gunkan,/Upload/Dish/75fc6ee5-d4fb-4fd9-8690-9182444d21d6.png
+TW,台湾,4,駿河灣產生魩仔魚海苔包,,駿河灣產生魩仔魚海苔包,期間限定,50,TWD,11,seaweed,tsutsumi,,seaweed|tsutsumi,/Upload/Dish/934c7ac2-b7a8-49ae-84d3-5e0599314e88.png
+TW,台湾,5,(特別價格)海膽海苔包,,(特別價格)海膽海苔包,期間限定,60,TWD,14,"seaweed,uni",tsutsumi,,seaweed+uni|tsutsumi,/Upload/Dish/026611f7-1f96-43fe-a304-bbc87de8cc63.png
+TW,台湾,6,海膽鮭魚萩餅,,海膽鮭魚萩餅,期間限定,60,TWD,14,"salmon,uni",,,salmon+uni|,/Upload/Dish/29cbabde-a351-4e8a-ae3c-12d70dc718c1.png
+TW,台湾,7,橙醋蘿蔔泥長鰭鮪腹,,橙醋蘿蔔泥長鰭鮪腹,期間限定,60,TWD,14,tuna,,,tuna|,/Upload/Dish/8ea9e517-d2cd-4b15-b176-0cf5c2c4805c.png
+TW,台湾,8,熔岩燒半生鰹魚,,熔岩燒半生鰹魚,期間限定,60,TWD,14,bonito,,grilled,bonito|,/Upload/Dish/33c2694c-d5dd-4349-b7ad-6389aaccff52.png
+TW,台湾,9,日本產野澤菜泡菜韓式飯卷,,日本產野澤菜泡菜韓式飯卷,期間限定,60,TWD,14,,roll,,,/Upload/Dish/c6a544ab-7979-4815-8f7d-fa0de4b49c04.png
+TW,台湾,10,番茶煮水章魚,,番茶煮水章魚,期間限定,70,TWD,16,octopus,,,octopus|,/Upload/Dish/336d4bf2-6bf0-4d4d-8e7a-854f1065f567.png
+TW,台湾,11,關西風上方壽司,,關西風上方壽司,期間限定,70,TWD,16,,,,,/Upload/Dish/353b0490-5194-4345-b66d-761aad091a67.png
+TW,台湾,12,鹽漬海膽奶油乳酪赤蝦,,鹽漬海膽奶油乳酪赤蝦,期間限定,80,TWD,18,"cheese,shrimp,uni",,"cheesy,salt,soysauce",cheese+shrimp+uni|,/Upload/Dish/e0845201-2ed4-4c3d-9224-30d0cc0c1b28.png
+TW,台湾,13,酥炸目光魚,,酥炸目光魚,期間限定,80,TWD,18,,karaage,fried,,/Upload/Dish/53fd0ac5-1abb-4620-8d5b-93699275bd46.png
+TW,台湾,14,海膽地中海黑鮪魚大腹,,海膽地中海黑鮪魚大腹,期間限定,100,TWD,23,"tuna,uni",,,tuna+uni|,/Upload/Dish/8b57ea27-87b9-48d2-8a30-ac6084799458.png
+TW,台湾,15,海膽芡汁茶碗蒸,,海膽芡汁茶碗蒸,期間限定,100,TWD,23,uni,"chawanmushi,soup",,uni|chawanmushi+soup,/Upload/Dish/a9d228d3-49f4-4ba7-97c0-c7fb06030abc.png
+TW,台湾,16,全栗以赴焦糖千層交響曲,,全栗以赴焦糖千層交響曲,期間限定,100,TWD,23,,cake,,,/Upload/Dish/c8fa99ca-8f00-4641-b630-51e831742040.png
+TW,台湾,17,麻糬炸蝦烏龍麵,,麻糬炸蝦烏龍麵,期間限定,130,TWD,30,shrimp,"karaage,udon",fried,shrimp|karaage+udon,/Upload/Dish/bfda824f-341c-4c03-808c-210100a5d510.png
+TW,台湾,18,北海道產極上海膽,,北海道產極上海膽,期間限定,150,TWD,34,uni,,,uni|,/Upload/Dish/1776323a-19d4-4a66-b00e-d39b5b590c9c.png
+TW,台湾,19,豪華花之戀,,豪華花之戀,期間限定,150,TWD,34,,,,,/Upload/Dish/cf7738be-9466-4029-8dd3-bb2c32ae3775.png
+TW,台湾,20,棒棒雞風雞叉燒,,棒棒雞風雞叉燒,握壽司,30,TWD,7,chicken,nigiri,grilled,chicken|,/Upload/Dish/69bc874d-e54d-4a8c-a86b-5cbc685c59af.png
+TW,台湾,21,橙醋果凍雞叉燒,,橙醋果凍雞叉燒,握壽司,30,TWD,7,chicken,nigiri,grilled,chicken|,/Upload/Dish/fa35527d-35b9-4b33-b9d0-78706d910efa.png
+TW,台湾,22,炙燒起司培根,,炙燒起司培根,握壽司,30,TWD,7,cheese,"aburi,nigiri","cheesy,grilled",cheese|aburi,/Upload/Dish/29b05993-e666-47e3-9d28-6106eb4fddc9.png
+TW,台湾,23,豆皮壽司,,豆皮壽司,握壽司,30,TWD,7,inari,nigiri,,inari|,/Upload/Dish/4b5c028d-3bb3-4112-8e68-1aec36e294b6.png
+TW,台湾,24,鮪魚雙饗,,鮪魚雙饗,握壽司,40,TWD,9,tuna,nigiri,,tuna|,/Upload/Dish/ca4a177d-e498-4189-9fe5-34724fcf64a4.png
+TW,台湾,25,鮪魚,,鮪魚,握壽司,40,TWD,9,tuna,nigiri,,tuna|,/Upload/Dish/d1cce4cf-5d03-45d1-865b-d495f950c8ac.png
+TW,台湾,26,鮭魚,,鮭魚,握壽司,40,TWD,9,salmon,nigiri,,salmon|,/Upload/Dish/d149caba-769f-4d63-b4a8-42a95da7eab8.png
+TW,台湾,27,鮭魚腹,,鮭魚腹,握壽司,40,TWD,9,salmon,nigiri,,salmon|,/Upload/Dish/0ea45ffe-1751-4313-a13f-bffd6f62d928.png
+TW,台湾,28,炙烤鮭魚肚,,炙烤鮭魚肚,握壽司,40,TWD,9,salmon,"aburi,nigiri",grilled,salmon|aburi,/Upload/Dish/66c5abbb-cdf3-4cb0-90e9-ae44c16e9c94.png
+TW,台湾,29,蘿蔔泥炙烤鮭魚肚,,蘿蔔泥炙烤鮭魚肚,握壽司,40,TWD,9,salmon,"aburi,nigiri",grilled,salmon|aburi,/Upload/Dish/ca443211-ee5b-4613-b305-1d338f4ab098.png
+TW,台湾,30,炙燒起司鮭魚,,炙燒起司鮭魚,握壽司,40,TWD,9,"cheese,salmon","aburi,nigiri","cheesy,grilled",cheese+salmon|aburi,/Upload/Dish/e04e6b81-f4fa-41c7-8fa8-d88ce4d43a45.png
+TW,台湾,31,炙燒明太子鮭魚,,炙燒明太子鮭魚,握壽司,40,TWD,9,"roe,salmon","aburi,nigiri",grilled,roe+salmon|aburi,/Upload/Dish/704017ec-c6f7-4d38-8215-50104b3b0f5e.png
+TW,台湾,32,鹽醋漬鯖魚,,鹽醋漬鯖魚,握壽司,40,TWD,9,mackerel,nigiri,"salt,soysauce",mackerel|,/Upload/Dish/e73fa888-6711-4657-b005-c6fc10397918.png
+TW,台湾,33,醃漬鯖魚(芝麻蔥花),,醃漬鯖魚(芝麻蔥花),握壽司,40,TWD,9,"mackerel,onion",nigiri,"sesame,soysauce",mackerel+onion|,/Upload/Dish/43e73f7f-cc23-48a5-8590-5e67503be70d.png
+TW,台湾,34,鰈魚鰭緣2貫,,鰈魚鰭緣2貫,握壽司,40,TWD,9,,nigiri,,,/Upload/Dish/9dfdf33a-9250-4620-931a-d9fe93bd2e2d.png
+TW,台湾,35,醬烤鰈魚鰭緣,,醬烤鰈魚鰭緣,握壽司,40,TWD,9,,nigiri,grilled,,/Upload/Dish/86b2e6fc-9a60-4263-b391-1b88c8e70c7b.png
+TW,台湾,36,赤蝦,,赤蝦,握壽司,40,TWD,9,shrimp,nigiri,,shrimp|,/Upload/Dish/d32df88d-ef1f-487e-b135-b5bcc20180b8.png
+TW,台湾,37,鮮蝦,,鮮蝦,握壽司,40,TWD,9,shrimp,nigiri,,shrimp|,/Upload/Dish/5ae71022-7861-4eec-8759-d03d5f2cd09d.png
+TW,台湾,38,酪梨鮮蝦,,酪梨鮮蝦,握壽司,40,TWD,9,"avocado,shrimp",nigiri,,avocado+shrimp|,/Upload/Dish/6575b022-5ee3-44d3-80de-4d4760f8a2a9.png
+TW,台湾,39,生鮮蝦,,生鮮蝦,握壽司,40,TWD,9,shrimp,nigiri,,shrimp|,/Upload/Dish/bb09f0b8-fe5f-47a2-83f9-079d5113425e.png
+TW,台湾,40,炙燒起司鮮蝦,,炙燒起司鮮蝦,握壽司,40,TWD,9,"cheese,shrimp","aburi,nigiri","cheesy,grilled",cheese+shrimp|aburi,/Upload/Dish/52beb5af-56be-4798-9bbc-268723932c2a.png
+TW,台湾,41,炙燒明太子鮮蝦,,炙燒明太子鮮蝦,握壽司,40,TWD,9,"roe,shrimp","aburi,nigiri",grilled,roe+shrimp|aburi,/Upload/Dish/8b6bbdf1-3e8f-49c5-ac36-9e848392cc5f.png
+TW,台湾,42,極上蟹味棒,,極上蟹味棒,握壽司,40,TWD,9,crab,nigiri,,crab|,/Upload/Dish/a80cd8fe-38b0-4a43-b1c6-88bd1800820a.png
+TW,台湾,43,蟹味棒天婦羅,,蟹味棒天婦羅,握壽司,40,TWD,9,crab,"nigiri,tempura",fried,crab|tempura,/Upload/Dish/8add1922-9ed5-420b-b24e-255e3a67fda4.png
+TW,台湾,44,北寄貝,,北寄貝,握壽司,40,TWD,9,surfclam,nigiri,,surfclam|,/Upload/Dish/8035fbb8-905a-427d-a2dd-46f6e65d9997.png
+TW,台湾,45,花枝,,花枝,握壽司,40,TWD,9,squid,nigiri,,squid|,/Upload/Dish/427f3442-d97e-4334-ad06-9c9331836018.png
+TW,台湾,46,檸檬鹽味花枝,,檸檬鹽味花枝,握壽司,40,TWD,9,squid,nigiri,"lemon,salt",squid|,/Upload/Dish/581641fd-5a9b-485d-8e4a-f4ec4a02b526.png
+TW,台湾,47,柚子胡椒花枝,,柚子胡椒花枝,握壽司,40,TWD,9,squid,nigiri,yuzu,squid|,/Upload/Dish/ba7a0b05-85dc-4356-a230-0dd81fce6896.png
+TW,台湾,48,蒜香花枝天婦羅,,蒜香花枝天婦羅,握壽司,40,TWD,9,squid,"nigiri,tempura","fried,garlic",squid|tempura,/Upload/Dish/2c021b5e-b855-43ea-9020-62ad27b3b4da.png
+TW,台湾,49,烏賊,,烏賊,握壽司,40,TWD,9,squid,nigiri,,squid|,/Upload/Dish/07ad2482-f9dc-4423-9c5a-ffeee7e0d8d8.png
+TW,台湾,50,星鰻,,星鰻,握壽司,40,TWD,9,"anago,eel",nigiri,,anago+eel|,/Upload/Dish/a7bdcb20-5cce-4cbf-84d6-3d740e49a7ad.png
+TW,台湾,51,檸檬鹽味豬五花,,檸檬鹽味豬五花,握壽司,40,TWD,9,pork,nigiri,"lemon,salt",pork|,/Upload/Dish/4b537951-153f-42d2-ab52-2139242ab546.png
+TW,台湾,52,甜醬烤牛肉,,甜醬烤牛肉,握壽司,40,TWD,9,beef,nigiri,"grilled,sweet",beef|,/Upload/Dish/614f3866-d272-4f68-ae1d-67c66b279064.png
+TW,台湾,53,鹽味牛五花,,鹽味牛五花,握壽司,40,TWD,9,beef,nigiri,salt,beef|,/Upload/Dish/90488e39-6313-4620-a8c7-4061bf7bb1cf.png
+TW,台湾,54,玉子,,玉子,握壽司,40,TWD,9,egg,nigiri,,egg|,/Upload/Dish/ae788333-1e82-4fb6-b374-752298090de7.png
+TW,台湾,55,玉子天婦羅,,玉子天婦羅,握壽司,40,TWD,9,egg,"nigiri,tempura",fried,egg|tempura,/Upload/Dish/61e69822-a0c3-4a20-a997-b38477ad1f66.png
+TW,台湾,56,鯡魚卵,,鯡魚卵,握壽司,40,TWD,9,"egg,herring,roe",nigiri,,egg+herring+roe|,/Upload/Dish/2db71b3a-5336-47c1-8f8c-9a55fddafb7b.png
+TW,台湾,57,和風炸茄子,,和風炸茄子,握壽司,40,TWD,9,,"karaage,nigiri",fried,,/Upload/Dish/ce26818c-ecb7-41e9-ada1-30d19a95271f.png
+TW,台湾,58,辣肉味噌茄子,,辣肉味噌茄子,握壽司,40,TWD,9,,nigiri,"spicy,sweet",,/Upload/Dish/db9193fd-0159-4502-9f5a-d67908a84353.png
+TW,台湾,59,炙燒起司豆皮壽司,,炙燒起司豆皮壽司,握壽司,40,TWD,9,"cheese,inari","aburi,nigiri","cheesy,grilled",cheese+inari|aburi,/Upload/Dish/4c9bc2a5-90d1-4588-8f38-b9739c0b391b.png
+TW,台湾,60,炙燒奶油赤蝦,,炙燒奶油赤蝦,握壽司,50,TWD,11,shrimp,"aburi,nigiri",grilled,shrimp|aburi,/Upload/Dish/3a09baf7-8a3b-4125-91b0-534b4a305056.png
+TW,台湾,61,炙燒奶油生鮭魚,,炙燒奶油生鮭魚,握壽司,50,TWD,11,salmon,"aburi,nigiri",grilled,salmon|aburi,/Upload/Dish/4c5c9794-0e57-4b19-bad7-7803cc9993bd.png
+TW,台湾,62,生鮮蝦雙拼(生薑醃漬),,生鮮蝦雙拼(生薑醃漬),握壽司,50,TWD,11,shrimp,nigiri,soysauce,shrimp|,/Upload/Dish/39a5eff4-822b-4305-ab45-20f3b584df05.png
+TW,台湾,63,明太子花枝,,明太子花枝,握壽司,50,TWD,11,"roe,squid",nigiri,,roe+squid|,/Upload/Dish/56dcb6d7-b572-4d77-b8c6-de14716254c8.png
+TW,台湾,64,洋蔥鮭魚,,洋蔥鮭魚,握壽司,50,TWD,11,"onion,salmon",nigiri,,onion+salmon|,/Upload/Dish/debae5a2-4295-4c92-bdc1-08b44c5e6466.png
+TW,台湾,65,辣肉味噌鮭魚,,辣肉味噌鮭魚,握壽司,50,TWD,11,salmon,nigiri,"spicy,sweet",salmon|,/Upload/Dish/520d94ee-9d04-470b-a0f4-4a15416c612c.png
+TW,台湾,66,竹筴魚,,竹筴魚,握壽司,50,TWD,11,horsemackerel,nigiri,,horsemackerel|,/Upload/Dish/574fe2e2-3d43-4324-86b6-185a817a048a.png
+TW,台湾,67,竹筴魚天婦羅,,竹筴魚天婦羅,握壽司,50,TWD,11,horsemackerel,"nigiri,tempura",fried,horsemackerel|tempura,/Upload/Dish/b8f356d0-98d3-49a5-a705-283c627423af.png
+TW,台湾,68,炙烤鯖魚押壽司,,炙烤鯖魚押壽司,握壽司,50,TWD,11,mackerel,"aburi,nigiri",grilled,mackerel|aburi,/Upload/Dish/20025585-31bf-4145-987d-618675e64baa.png
+TW,台湾,69,蕃茄鮭魚生菜包,,蕃茄鮭魚生菜包,握壽司,50,TWD,11,salmon,nigiri,,salmon|,/Upload/Dish/905750f0-d8b0-4393-b7dd-20c89eac22b7.png
+TW,台湾,70,番茄鮮蝦生菜包,,番茄鮮蝦生菜包,握壽司,50,TWD,11,shrimp,nigiri,,shrimp|,/Upload/Dish/515abf34-dfaa-4494-9d4b-3f5c228053cd.png
+TW,台湾,71,醃漬鮪魚,,醃漬鮪魚,握壽司,50,TWD,11,tuna,nigiri,soysauce,tuna|,/Upload/Dish/bd9043f5-d154-45cf-95d1-e12da249f67f.png
+TW,台湾,72,麻辣赤蝦,,麻辣赤蝦,握壽司,50,TWD,11,shrimp,nigiri,spicy,shrimp|,/Upload/Dish/e862af6d-fa45-4467-a211-c58a58bb4706.png
+TW,台湾,73,炙燒赤蝦,,炙燒赤蝦,握壽司,50,TWD,11,shrimp,"aburi,nigiri",grilled,shrimp|aburi,/Upload/Dish/ab8ee6e1-2f85-4a08-b1f8-8ba25dbce751.png
+TW,台湾,74,甜蝦,,甜蝦,握壽司,50,TWD,11,shrimp,nigiri,sweet,shrimp|,/Upload/Dish/3338a104-454d-489e-8ff6-8b27af2aa49c.png
+TW,台湾,75,鮮蝦天婦羅,,鮮蝦天婦羅,握壽司,50,TWD,11,shrimp,"nigiri,tempura",fried,shrimp|tempura,/Upload/Dish/ffdd9f1f-50d8-4305-8c4c-c6e2a6583bec.png
+TW,台湾,76,辣味美乃滋鮮蝦天婦羅,,辣味美乃滋鮮蝦天婦羅,握壽司,50,TWD,11,"mayo,shrimp","nigiri,tempura","fried,mayonnaisy,spicy",mayo+shrimp|tempura,/Upload/Dish/25cea2cc-7513-405c-bdae-f3bd438ba66f.png
+TW,台湾,77,酪梨鮪魚,,酪梨鮪魚,握壽司,60,TWD,14,"avocado,tuna",nigiri,,avocado+tuna|,/Upload/Dish/e8f5b9c1-9f85-4452-a635-8ad525f99b31.png
+TW,台湾,78,赤鯥,,赤鯥,握壽司,60,TWD,14,,nigiri,,,/Upload/Dish/666bbeb7-691b-4148-9040-d41665811a55.png
+TW,台湾,79,沖繩縣產菱鰭烏賊,,沖繩縣產菱鰭烏賊,握壽司,60,TWD,14,squid,nigiri,,squid|,/Upload/Dish/0b09d958-fb11-4c7b-86af-038c2c1a61f8.png
+TW,台湾,80,北極蛤,,北極蛤,握壽司,60,TWD,14,,nigiri,,,/Upload/Dish/34ab3e04-b57e-4069-8a52-7ca0e46f6383.png
+TW,台湾,81,泰式酸辣醃漬赤蝦,,泰式酸辣醃漬赤蝦,握壽司,60,TWD,14,shrimp,nigiri,"soysauce,spicy",shrimp|,/Upload/Dish/fbbeba31-5e28-4ef4-8363-7f5d6047e6e0.png
+TW,台湾,82,橙醋果凍生章魚,,橙醋果凍生章魚,握壽司,60,TWD,14,octopus,nigiri,,octopus|,/Upload/Dish/6d9248f9-03c1-4005-9f8c-19c9d79f4167.png
+TW,台湾,83,明太子生章魚,,明太子生章魚,握壽司,60,TWD,14,"octopus,roe",nigiri,,octopus+roe|,/Upload/Dish/3fdbd004-47a5-4c0c-90fb-3097727876ac.png
+TW,台湾,84,炙燒蟹膏赤蝦,,炙燒蟹膏赤蝦,握壽司,60,TWD,14,"crab,shrimp","aburi,nigiri",grilled,crab+shrimp|aburi,/Upload/Dish/4e100fd7-0e7d-4f45-b8dc-b4470ce304fd.png
+TW,台湾,85,北海道產秋刀魚,,北海道產秋刀魚,握壽司,60,TWD,14,,nigiri,,,/Upload/Dish/7e7e0e87-e506-4716-8cec-a2e0e1bc772e.png
+TW,台湾,86,北海道產秋刀魚天婦羅,,北海道產秋刀魚天婦羅,握壽司,60,TWD,14,,"nigiri,tempura",fried,,/Upload/Dish/0136b358-a34c-4e38-abcb-fb6024f7c994.png
+TW,台湾,87,生鮭魚,,生鮭魚,握壽司,60,TWD,14,salmon,nigiri,,salmon|,/Upload/Dish/2b03f1c7-7f7b-4b71-9357-7d380f15c303.png
+TW,台湾,88,炙烤鹽味生鮭,,炙烤鹽味生鮭,握壽司,60,TWD,14,salmon,"aburi,nigiri","grilled,salt",salmon|aburi,/Upload/Dish/ae8b39c4-7b34-4b94-913c-da844fe94198.png
+TW,台湾,89,鮮蝦雙拼,,鮮蝦雙拼,握壽司,60,TWD,14,shrimp,nigiri,,shrimp|,/Upload/Dish/829cc472-db3e-4d44-bc82-19c3e7a67d97.png
+TW,台湾,90,炙燒上等星鰻,,炙燒上等星鰻,握壽司,60,TWD,14,"anago,eel","aburi,nigiri",grilled,anago+eel|aburi,/Upload/Dish/b1685d77-61aa-46a9-b891-9b8f6ecb1cea.png
+TW,台湾,91,炙燒起司漢堡排,,炙燒起司漢堡排,握壽司,60,TWD,14,cheese,"aburi,nigiri","cheesy,grilled",cheese|aburi,/Upload/Dish/0226867d-21d0-46ec-9800-0cf961f4c0c3.png
+TW,台湾,92,北海道產水章魚,,北海道產水章魚,握壽司,60,TWD,14,octopus,nigiri,,octopus|,/Upload/Dish/78c91993-4a0c-4ac6-9251-7d670544bc82.png
+TW,台湾,93,泰式酸辣醃漬生鮭魚,,泰式酸辣醃漬生鮭魚,握壽司,70,TWD,16,salmon,nigiri,"soysauce,spicy",salmon|,/Upload/Dish/dc350a4b-4bf7-43d4-b5d5-eb4970cdddb9.png
+TW,台湾,94,金目鯛雙味,,金目鯛雙味,握壽司,70,TWD,16,seabream,nigiri,,seabream|,/Upload/Dish/9db54d81-2c46-4076-b72b-54da3c775cc6.png
+TW,台湾,95,青森縣產炙燒金目鯛,,青森縣產炙燒金目鯛,握壽司,70,TWD,16,seabream,"aburi,nigiri",grilled,seabream|aburi,/Upload/Dish/bba8cb8d-90a9-44de-8f7a-211d80dfb24e.png
+TW,台湾,96,黑鮪魚中腹,,黑鮪魚中腹,握壽司,70,TWD,16,tuna,nigiri,,tuna|,/Upload/Dish/f092b6af-d2ac-483c-8c3b-ba1965a8ec14.png
+TW,台湾,97,醬烤黑鮪魚中腹,,醬烤黑鮪魚中腹,握壽司,70,TWD,16,tuna,nigiri,grilled,tuna|,/Upload/Dish/84ee23bd-9c04-4f15-a1ec-1b8d3c8bd5b7.png
+TW,台湾,98,日本產貝柱,,日本產貝柱,握壽司,80,TWD,18,,nigiri,,,/Upload/Dish/b1339051-bebd-4d9b-a1c3-7da8539baa7e.png
+TW,台湾,99,醬烤日本產貝柱,,醬烤日本產貝柱,握壽司,80,TWD,18,,nigiri,grilled,,/Upload/Dish/c42d9447-d3b6-42de-be11-6cec65303eaf.png
+TW,台湾,100,極上鰻魚,,極上鰻魚,握壽司,80,TWD,18,eel,nigiri,,eel|,/Upload/Dish/af9ddca5-5497-47f4-81e9-dc566f2b1e6d.png
+TW,台湾,101,鰤魚2貫,,鰤魚2貫,握壽司,80,TWD,18,yellowtail,nigiri,,yellowtail|,/Upload/Dish/760e7811-1e59-4375-815b-82e68b74a85c.png
+TW,台湾,102,大切鰤魚腹,,大切鰤魚腹,握壽司,80,TWD,18,yellowtail,nigiri,,yellowtail|,/Upload/Dish/6598f9d2-4b12-474c-af7d-a7584cbef052.png
+TW,台湾,103,鮮蝦3貫,,鮮蝦3貫,握壽司,80,TWD,18,shrimp,nigiri,,shrimp|,/Upload/Dish/8a6b2835-450c-4949-9a18-71a8029ef744.png
+TW,台湾,104,醃漬胡麻鰤魚,,醃漬胡麻鰤魚,握壽司,90,TWD,20,yellowtail,nigiri,"sesame,soysauce",yellowtail|,/Upload/Dish/ffffe4bf-3699-49d8-b239-a6da6c18574d.png
+TW,台湾,105,黑鮪魚大腹,,黑鮪魚大腹,握壽司,100,TWD,23,tuna,nigiri,,tuna|,/Upload/Dish/26ba23f3-cd23-4e08-887a-ffdec30787cf.png
+TW,台湾,106,醬烤黑鮪魚大腹,,醬烤黑鮪魚大腹,握壽司,100,TWD,23,tuna,nigiri,grilled,tuna|,/Upload/Dish/168ba3a6-4075-415a-a4a5-b65d9a3a2d66.png
+TW,台湾,107,溏心蛋軍艦,,溏心蛋軍艦,軍艦,30,TWD,7,egg,gunkan,,egg|gunkan,/Upload/Dish/cfb16e38-9337-4f76-af2b-2c78127a9cd7.png
+TW,台湾,108,納豆軍艦,,納豆軍艦,軍艦,30,TWD,7,natto,gunkan,,natto|gunkan,/Upload/Dish/5e42e523-5d1c-41d7-a069-1b9dc2d64f66.png
+TW,台湾,109,玉米沙拉軍艦,,玉米沙拉軍艦,軍艦,30,TWD,7,,"gunkan,salad",,,/Upload/Dish/6f80ca42-2440-496a-ad2a-3b5129c23856.png
+TW,台湾,110,鯡魚卵軍艦,,鯡魚卵軍艦,軍艦,40,TWD,9,"egg,herring,roe",gunkan,,egg+herring+roe|gunkan,/Upload/Dish/7c1cb73e-f2db-4d5b-813c-29395d01088f.png
+TW,台湾,111,蔥花鮪魚軍艦,,蔥花鮪魚軍艦,軍艦,40,TWD,9,"onion,tuna",gunkan,,onion+tuna|gunkan,/Upload/Dish/7811b55e-e692-4fbe-9ef5-5712523139a1.png
+TW,台湾,112,鮪魚沙拉軍艦,,鮪魚沙拉軍艦,軍艦,40,TWD,9,tuna,"gunkan,salad",,tuna|gunkan+salad,/Upload/Dish/2caefd79-00b6-4e63-92bf-93b6290c5bd4.png
+TW,台湾,113,蟹膏軍艦,,蟹膏軍艦,軍艦,40,TWD,9,crab,gunkan,,crab|gunkan,/Upload/Dish/887eac0d-504b-4ab0-8321-b3a49ef50bbc.png
+TW,台湾,114,鱈魚子軍艦,,鱈魚子軍艦,軍艦,40,TWD,9,cod,gunkan,,cod|gunkan,/Upload/Dish/64beefa9-8309-40a2-9bdf-cf844e296e3f.png
+TW,台湾,115,鱈魚子沙拉軍艦,,鱈魚子沙拉軍艦,軍艦,40,TWD,9,cod,"gunkan,salad",,cod|gunkan+salad,/Upload/Dish/fa3eb9fa-64d7-46b5-bb7b-5c386fc1113f.png
+TW,台湾,116,漬鯡魚卵軍艦,,漬鯡魚卵軍艦,軍艦,40,TWD,9,"egg,herring,roe",gunkan,soysauce,egg+herring+roe|gunkan,/Upload/Dish/b2ed7788-89e7-4336-8ad4-d338073741c4.png
+TW,台湾,117,鮟鱇魚肝軍艦,,鮟鱇魚肝軍艦,軍艦,40,TWD,9,anglerfish,gunkan,,anglerfish|gunkan,/Upload/Dish/3fba96b4-a2e0-4fe9-baf8-abaf21f6c854.png
+TW,台湾,118,甜蝦軍艦,,甜蝦軍艦,軍艦,50,TWD,11,shrimp,gunkan,sweet,shrimp|gunkan,/Upload/Dish/ead08ad6-4d11-4711-9f6e-a245206f2e45.png
+TW,台湾,119,生拌鮭魚軍艦,,生拌鮭魚軍艦,軍艦,60,TWD,14,salmon,gunkan,,salmon|gunkan,/Upload/Dish/d42ed3e5-4063-4829-b826-8282b8757f67.png
+TW,台湾,120,蟹肉蟹膏軍艦,,蟹肉蟹膏軍艦,軍艦,60,TWD,14,crab,gunkan,,crab|gunkan,/Upload/Dish/b7075381-2d0b-45f9-82b6-6a69c6ebab3b.png
+TW,台湾,121,海膽海苔包,,海膽海苔包,軍艦,70,TWD,16,"seaweed,uni","gunkan,tsutsumi",,seaweed+uni|tsutsumi,/Upload/Dish/cfd9f6fb-7839-4cb7-8686-307d202a4a51.png
+TW,台湾,122,小黃瓜鮭魚卵軍艦,,小黃瓜鮭魚卵軍艦,軍艦,70,TWD,16,"cucumber,egg,roe,salmon",gunkan,,cucumber+egg+roe+salmon|gunkan,/Upload/Dish/c14ee0f5-4bbe-447b-9c3f-28f33c0a22c2.png
+TW,台湾,123,豆皮壽司,,豆皮壽司,卷類,30,TWD,7,inari,roll,,inari|,/Upload/Dish/2006bc45-a870-4c5c-b8dc-fe494400527e.png
+TW,台湾,124,納豆細卷,,納豆細卷,卷類,30,TWD,7,natto,roll,,natto|roll,/Upload/Dish/50a8021b-20cb-4e16-abc8-f39e0e8bc63f.png
+TW,台湾,125,蔥花納豆細卷,,蔥花納豆細卷,卷類,30,TWD,7,"natto,onion",roll,,natto+onion|roll,/Upload/Dish/350aace9-85cf-4527-96d7-fd6e0909c663.png
+TW,台湾,126,小黃瓜卷,,小黃瓜卷,卷類,30,TWD,7,cucumber,roll,,cucumber|roll,/Upload/Dish/250fd1a1-e530-4179-bf0a-af149888880c.png
+TW,台湾,127,鐵火卷,,鐵火卷,卷類,40,TWD,9,,roll,,,/Upload/Dish/d2c771db-51d4-44fb-82ee-f3b7642272fc.png
+TW,台湾,128,鮪魚泥細卷,,鮪魚泥細卷,卷類,40,TWD,9,tuna,roll,,tuna|roll,/Upload/Dish/84dfc331-980e-4caf-98af-9f69ff09832f.png
+TW,台湾,129,炸蝦酪梨卷,,炸蝦酪梨卷,卷類,40,TWD,9,"avocado,shrimp","karaage,roll",fried,avocado+shrimp|karaage+roll,/Upload/Dish/a098e92e-9d94-40f4-a34e-d24544d4fb7d.png
+TW,台湾,130,納豆軍艦,,納豆軍艦,外帶菜單,30,TWD,7,natto,gunkan,,natto|gunkan,/Upload/Dish/bd1f4f62-e479-4988-bc22-fcc543c68043.png
+TW,台湾,131,納豆細卷,,納豆細卷,外帶菜單,30,TWD,7,natto,roll,,natto|roll,/Upload/Dish/181ef537-db00-41f5-830e-d9c591835552.png
+TW,台湾,132,蔥花納豆細卷,,蔥花納豆細卷,外帶菜單,30,TWD,7,"natto,onion",roll,,natto+onion|roll,/Upload/Dish/9e55adbd-47fb-4775-b164-148eb67f2e78.png
+TW,台湾,133,小黃瓜卷,,小黃瓜卷,外帶菜單,30,TWD,7,cucumber,roll,,cucumber|roll,/Upload/Dish/a18bd6b2-2ccd-4ac6-8205-f76b0b144de0.png
+TW,台湾,134,鮪魚,,鮪魚,外帶菜單,40,TWD,9,tuna,,,tuna|,/Upload/Dish/1b36ae26-9259-407a-a92e-3e79211779af.png
+TW,台湾,135,鮭魚,,鮭魚,外帶菜單,40,TWD,9,salmon,,,salmon|,/Upload/Dish/e96d5f3c-97ed-4481-8df7-9845e72d440c.png
+TW,台湾,136,鮭魚腹,,鮭魚腹,外帶菜單,40,TWD,9,salmon,,,salmon|,/Upload/Dish/be6b83f9-24a5-4033-9350-d343f07ddf72.png
+TW,台湾,137,炙烤鮭魚肚,,炙烤鮭魚肚,外帶菜單,40,TWD,9,salmon,aburi,grilled,salmon|aburi,/Upload/Dish/4d0aec6a-9954-4f8b-b17b-0ece6efc76c7.png
+TW,台湾,138,蘿蔔泥炙烤鮭魚肚,,蘿蔔泥炙烤鮭魚肚,外帶菜單,40,TWD,9,salmon,aburi,grilled,salmon|aburi,/Upload/Dish/73df4b2a-440f-4072-a566-aab937e1b040.png
+TW,台湾,139,炙燒起司鮭魚,,炙燒起司鮭魚,外帶菜單,40,TWD,9,"cheese,salmon",aburi,"cheesy,grilled",cheese+salmon|aburi,/Upload/Dish/63dc1075-ffbf-4b77-b6f9-8e9b0da6a40a.png
+TW,台湾,140,炙燒明太子鮭魚,,炙燒明太子鮭魚,外帶菜單,40,TWD,9,"roe,salmon",aburi,grilled,roe+salmon|aburi,/Upload/Dish/790b590b-4d91-4830-9db9-ec5d7dfa3148.png
+TW,台湾,141,鹽醋漬鯖魚,,鹽醋漬鯖魚,外帶菜單,40,TWD,9,mackerel,,"salt,soysauce",mackerel|,/Upload/Dish/ff91c757-1c42-428e-aa39-777bbba3d31b.png
+TW,台湾,142,鰈魚鰭緣2貫,,鰈魚鰭緣2貫,外帶菜單,40,TWD,9,,,,,/Upload/Dish/534058af-d263-4e9d-85a7-ec12330bf674.png
+TW,台湾,143,醬烤鰈魚鰭緣,,醬烤鰈魚鰭緣,外帶菜單,40,TWD,9,,,grilled,,/Upload/Dish/2bed548b-b84f-450b-873f-768106406d4d.png
+TW,台湾,144,赤蝦,,赤蝦,外帶菜單,40,TWD,9,shrimp,,,shrimp|,/Upload/Dish/9f6a92fc-4a34-4517-b078-5f02e1e537fa.png
+TW,台湾,145,鮮蝦,,鮮蝦,外帶菜單,40,TWD,9,shrimp,,,shrimp|,/Upload/Dish/3753fcba-f469-4e2e-8cae-da8e4f6db6b2.png
+TW,台湾,146,酪梨鮮蝦,,酪梨鮮蝦,外帶菜單,40,TWD,9,"avocado,shrimp",,,avocado+shrimp|,/Upload/Dish/429e96e2-4e05-4df6-8255-950b0e91d1b8.png
+TW,台湾,147,生鮮蝦,,生鮮蝦,外帶菜單,40,TWD,9,shrimp,,,shrimp|,/Upload/Dish/1ad5795d-338c-490a-ba77-eb6457ddcb45.png
+TW,台湾,148,炙燒起司鮮蝦,,炙燒起司鮮蝦,外帶菜單,40,TWD,9,"cheese,shrimp",aburi,"cheesy,grilled",cheese+shrimp|aburi,/Upload/Dish/f0d7af90-ed85-49ca-a8a0-97f3d5701620.png
+TW,台湾,149,炙燒明太子鮮蝦,,炙燒明太子鮮蝦,外帶菜單,40,TWD,9,"roe,shrimp",aburi,grilled,roe+shrimp|aburi,/Upload/Dish/644be82d-792d-4f5c-a6b7-b31c1ad1f2b3.png
+TW,台湾,150,極上蟹味棒,,極上蟹味棒,外帶菜單,40,TWD,9,crab,,,crab|,/Upload/Dish/dc69da0c-07e5-4902-b3ee-ea5a29dddfcf.png
+TW,台湾,151,蟹味棒天婦羅,,蟹味棒天婦羅,外帶菜單,40,TWD,9,crab,tempura,fried,crab|tempura,/Upload/Dish/3862a370-758e-4f1c-b079-8eefd161e428.png
+TW,台湾,152,北寄貝,,北寄貝,外帶菜單,40,TWD,9,surfclam,,,surfclam|,/Upload/Dish/7077280d-9e80-48cf-808f-4184ab2ea727.png
+TW,台湾,153,花枝,,花枝,外帶菜單,40,TWD,9,squid,,,squid|,/Upload/Dish/89d7d36e-ef62-47e1-946f-1354062f37f6.png
+TW,台湾,154,蒜香花枝天婦羅,,蒜香花枝天婦羅,外帶菜單,40,TWD,9,squid,tempura,"fried,garlic",squid|tempura,/Upload/Dish/15a471c7-601c-4432-a053-77888daef35b.png
+TW,台湾,155,烏賊,,烏賊,外帶菜單,40,TWD,9,squid,,,squid|,/Upload/Dish/c860a397-347c-4d07-a0f6-fa482cdcf8bf.png
+TW,台湾,156,星鰻,,星鰻,外帶菜單,40,TWD,9,"anago,eel",,,anago+eel|,/Upload/Dish/bae2abdd-0cf3-40f2-9648-72abd654ef62.png
+TW,台湾,157,檸檬鹽味豬五花,,檸檬鹽味豬五花,外帶菜單,40,TWD,9,pork,,"lemon,salt",pork|,/Upload/Dish/ca91ad0a-e561-4518-bf91-99f2db5bc3c0.png
+TW,台湾,158,甜醬烤牛肉,,甜醬烤牛肉,外帶菜單,40,TWD,9,beef,,"grilled,sweet",beef|,/Upload/Dish/5b3cb0b9-b7be-4278-9934-4de7829f871c.png
+TW,台湾,159,鹽味牛五花,,鹽味牛五花,外帶菜單,40,TWD,9,beef,,salt,beef|,/Upload/Dish/2fea507f-22b8-4b32-9ff6-cde19292512d.png
+TW,台湾,160,玉子,,玉子,外帶菜單,40,TWD,9,egg,,,egg|,/Upload/Dish/e064b24d-4ddb-4c21-bad3-e952247a9c1c.png
+TW,台湾,161,和風炸茄子,,和風炸茄子,外帶菜單,40,TWD,9,,karaage,fried,,/Upload/Dish/d7b86579-797d-455b-bd06-331111f05ad8.png
+TW,台湾,162,辣肉味噌茄子,,辣肉味噌茄子,外帶菜單,40,TWD,9,,,"spicy,sweet",,/Upload/Dish/ce7794a6-dd33-4424-86d4-a117f740cafa.png
+TW,台湾,163,蔥花鮪魚軍艦,,蔥花鮪魚軍艦,外帶菜單,40,TWD,9,"onion,tuna",gunkan,,onion+tuna|gunkan,/Upload/Dish/f3afc4d9-7661-4d0d-af16-4777c4d8aa4e.png
+TW,台湾,164,鮪魚沙拉軍艦,,鮪魚沙拉軍艦,外帶菜單,40,TWD,9,tuna,"gunkan,salad",,tuna|gunkan+salad,/Upload/Dish/a71995ca-6ada-49f8-937d-3ed80e7f0c88.png
+TW,台湾,165,蟹膏軍艦,,蟹膏軍艦,外帶菜單,40,TWD,9,crab,gunkan,,crab|gunkan,/Upload/Dish/d9d22656-2203-4b4b-870b-d42e5e9e05e0.png
+TW,台湾,166,鯡魚卵軍艦,,鯡魚卵軍艦,外帶菜單,40,TWD,9,"egg,herring,roe",gunkan,,egg+herring+roe|gunkan,/Upload/Dish/6ed94b8a-1673-4000-865d-c1520fa1fe33.png
+TW,台湾,167,鱈魚子軍艦,,鱈魚子軍艦,外帶菜單,40,TWD,9,cod,gunkan,,cod|gunkan,/Upload/Dish/efcabc35-6f0a-4ca2-a33d-fa7812d3256c.png
+TW,台湾,168,鱈魚子沙拉軍艦,,鱈魚子沙拉軍艦,外帶菜單,40,TWD,9,cod,"gunkan,salad",,cod|gunkan+salad,/Upload/Dish/4c57058a-4de0-457c-bfb2-8382f0053b18.png
+TW,台湾,169,鐵火卷,,鐵火卷,外帶菜單,40,TWD,9,,roll,,,/Upload/Dish/92224bfd-f648-478d-a76b-91c8d45a2c51.png
+TW,台湾,170,鮪魚泥細卷,,鮪魚泥細卷,外帶菜單,40,TWD,9,tuna,roll,,tuna|roll,/Upload/Dish/e87ae9a0-4051-4c3d-81fe-5f8c63de56f1.png
+TW,台湾,171,炸蝦酪梨卷,,炸蝦酪梨卷,外帶菜單,40,TWD,9,"avocado,shrimp","karaage,roll",fried,avocado+shrimp|karaage+roll,/Upload/Dish/0d487cf7-16a3-40ba-90d7-f475497d9b80.png
+TW,台湾,172,毛豆,,毛豆,外帶菜單,40,TWD,9,edamame,,,edamame|,/Upload/Dish/c7adf186-48b4-4ea8-91dd-2c4337a602f9.png
+TW,台湾,173,地瓜薯條,,地瓜薯條,外帶菜單,40,TWD,9,potato,,,potato|,/Upload/Dish/95120e40-678f-4366-8e86-edb1834831ee.png
+TW,台湾,174,醃漬鮪魚,,醃漬鮪魚,外帶菜單,50,TWD,11,tuna,,soysauce,tuna|,/Upload/Dish/acf53ebc-26cc-469c-b18d-97a15a115bb5.png
+TW,台湾,175,竹筴魚,,竹筴魚,外帶菜單,50,TWD,11,horsemackerel,,,horsemackerel|,/Upload/Dish/ad43c20f-e706-494c-8b41-0d5a8566413c.png
+TW,台湾,176,炙燒赤蝦,,炙燒赤蝦,外帶菜單,50,TWD,11,shrimp,aburi,grilled,shrimp|aburi,/Upload/Dish/52317432-dbc0-48d0-8a3e-f793eb8bbf95.png
+TW,台湾,177,甜蝦,,甜蝦,外帶菜單,50,TWD,11,shrimp,,sweet,shrimp|,/Upload/Dish/01cdf0d5-6f6e-4d11-a666-1fcd94ceecac.png
+TW,台湾,178,鮮蝦天婦羅,,鮮蝦天婦羅,外帶菜單,50,TWD,11,shrimp,tempura,fried,shrimp|tempura,/Upload/Dish/b3e5045b-3ef9-44a6-bd07-96d4bf3eb6b2.png
+TW,台湾,179,海苔味噌湯,,海苔味噌湯,外帶菜單,50,TWD,11,seaweed,"misosoup,soup",sweet,seaweed|misosoup+soup,/Upload/Dish/5fa835c9-4954-47db-8bb2-6baab598bd94.png
+TW,台湾,180,黃金脆薯,,黃金脆薯,外帶菜單,50,TWD,11,,,,,/Upload/Dish/8c22a5a6-c91e-4fb3-a65b-a18cd7fc9a7d.png
+TW,台湾,181,可口可樂,,可口可樂,外帶菜單,50,TWD,11,,drink,,,/Upload/Dish/550169fd-8e4c-4e7d-be1a-f985755285a3.png
+TW,台湾,182,雪碧,,雪碧,外帶菜單,50,TWD,11,,,,,/Upload/Dish/434e7c1a-bab0-4cd3-a7d4-1456823b9941.png
+TW,台湾,183,可爾必思水語,,可爾必思水語,外帶菜單,50,TWD,11,,,,,/Upload/Dish/70325589-d3e4-4438-820e-f8d4d7e5a455.png
+TW,台湾,184,生鮭魚,,生鮭魚,外帶菜單,60,TWD,14,salmon,,,salmon|,/Upload/Dish/31dd48fa-6092-442f-ad13-dc36432930e6.png
+TW,台湾,185,炙烤鹽味生鮭,,炙烤鹽味生鮭,外帶菜單,60,TWD,14,salmon,aburi,"grilled,salt",salmon|aburi,/Upload/Dish/a83a86a7-f537-4fef-b949-dbe1073f2c77.png
+TW,台湾,186,鮮蝦雙拼,,鮮蝦雙拼,外帶菜單,60,TWD,14,shrimp,,,shrimp|,/Upload/Dish/3695f0ea-00a0-481c-b11a-92ef74850532.png
+TW,台湾,187,炙燒上等星鰻,,炙燒上等星鰻,外帶菜單,60,TWD,14,"anago,eel",aburi,grilled,anago+eel|aburi,/Upload/Dish/57059893-306d-4dd5-9eff-dc8f6a34e6a5.png
+TW,台湾,188,蟹肉蟹膏軍艦,,蟹肉蟹膏軍艦,外帶菜單,60,TWD,14,crab,gunkan,,crab|gunkan,/Upload/Dish/d9b8294b-40bd-4afd-9364-ee4507e729a8.png
+TW,台湾,189,蛤蜊味噌湯,,蛤蜊味噌湯,外帶菜單,60,TWD,14,,"misosoup,soup",sweet,,/Upload/Dish/eaca30a7-53f4-4086-9a27-0bab02479d37.png
+TW,台湾,190,千層蛋糕,,千層蛋糕,外帶菜單,60,TWD,14,egg,cake,,egg|cake,/Upload/Dish/5c0e2d5c-bfca-4c50-b031-f26ed6521cbb.png
+TW,台湾,191,黑鮪魚中腹,,黑鮪魚中腹,外帶菜單,70,TWD,16,tuna,,,tuna|,/Upload/Dish/15c68622-a5e4-4772-9f95-39de60d2c99f.png
+TW,台湾,192,醬烤黑鮪魚中腹,,醬烤黑鮪魚中腹,外帶菜單,70,TWD,16,tuna,,grilled,tuna|,/Upload/Dish/524f836a-c933-4e38-a33c-1546b81ec6d2.png
+TW,台湾,193,小黃瓜鮭魚卵軍艦,,小黃瓜鮭魚卵軍艦,外帶菜單,70,TWD,16,"cucumber,egg,roe,salmon",gunkan,,cucumber+egg+roe+salmon|gunkan,/Upload/Dish/20e5bbeb-e285-434d-8c2e-ab9532f15312.png
+TW,台湾,194,日本產貝柱,,日本產貝柱,外帶菜單,80,TWD,18,,,,,/Upload/Dish/f800ce6f-24c0-4a34-84dd-7bad0beb1797.png
+TW,台湾,195,醬烤日本產貝柱,,醬烤日本產貝柱,外帶菜單,80,TWD,18,,,grilled,,/Upload/Dish/c349876c-fdb6-4ee6-955a-5c73d2fd3b09.png
+TW,台湾,196,極上鰻魚,,極上鰻魚,外帶菜單,80,TWD,18,eel,,,eel|,/Upload/Dish/379d8281-d9b3-4ca8-ba4d-2af5d0f90b50.png
+TW,台湾,197,鮮蝦3貫,,鮮蝦3貫,外帶菜單,80,TWD,18,shrimp,,,shrimp|,/Upload/Dish/44412a4c-bd65-4adb-a91f-74208dc0555e.png
+TW,台湾,198,炸雞塊,,炸雞塊,外帶菜單,80,TWD,18,chicken,karaage,fried,chicken|karaage,/Upload/Dish/78cc019b-3dbc-403e-ae86-ce18332e915a.png
+TW,台湾,199,天婦羅綜合拼盤,,天婦羅綜合拼盤,外帶菜單,80,TWD,18,,"set,tempura",fried,,/Upload/Dish/12124399-480d-417d-b167-b9423d92b4ac.png
+TW,台湾,200,黑鮪魚大腹,,黑鮪魚大腹,外帶菜單,100,TWD,23,tuna,,,tuna|,/Upload/Dish/66b828ac-d05e-4de8-a272-1a73afeb7dec.png
+TW,台湾,201,醬烤黑鮪魚大腹,,醬烤黑鮪魚大腹,外帶菜單,100,TWD,23,tuna,,grilled,tuna|,/Upload/Dish/7cba9931-e41a-497d-ad38-c95e237607b3.png
+TW,台湾,202,鮮蝦天滿滿,,鮮蝦天滿滿,外帶菜單,100,TWD,23,shrimp,,,shrimp|,/Upload/Dish/47852999-4220-47e7-9667-021fcfa01394.png
+TW,台湾,203,豆皮烏龍麵,,豆皮烏龍麵,外帶菜單,110,TWD,25,inari,udon,,inari|udon,/Upload/Dish/12437662-0be5-4d18-a97e-3bdbcb75bbca.png
+TW,台湾,204,炸蝦烏龍麵,,炸蝦烏龍麵,外帶菜單,110,TWD,25,shrimp,"karaage,udon",fried,shrimp|karaage+udon,/Upload/Dish/166eba74-70d7-4f02-b2f2-d4dc2aeaacbd.png
+TW,台湾,205,牛肉烏龍麵,,牛肉烏龍麵,外帶菜單,110,TWD,25,beef,udon,,beef|udon,/Upload/Dish/667ffdf4-bdaf-47be-ade0-32200ebeb4a9.png
+TW,台湾,206,叉燒豚骨拉麵,,叉燒豚骨拉麵,外帶菜單,135,TWD,31,pork,ramen,grilled,pork|ramen,/Upload/Dish/fcd65ece-8595-40fb-a68f-7b76df1a9872.png
+TW,台湾,207,壽司郎海鮮蓋飯,,壽司郎海鮮蓋飯,外帶菜單,170,TWD,39,,don,,,/Upload/Dish/567ba7a7-74c7-42db-b895-cce486f25795.png
+TW,台湾,208,爆量鮪魚蓋飯,,爆量鮪魚蓋飯,外帶菜單,240,TWD,54,tuna,don,,tuna|don,/Upload/Dish/980b76b0-af07-409e-838e-13caf81027e9.png
+TW,台湾,209,壽司郎10貫套餐(圖為2人份),,壽司郎10貫套餐(圖為2人份),外帶菜單,400,TWD,91,,set,,,/Upload/Dish/7ce4494a-7953-42c3-98c7-54f9925a7243.png
+TW,台湾,210,壽司郎8貫套餐(圖為3人份),,壽司郎8貫套餐(圖為3人份),外帶菜單,465,TWD,106,,set,,,/Upload/Dish/8ecffbae-f78c-4e61-952b-88eb187bd276.png
+TW,台湾,211,壽司郎人氣套餐(圖為3人份),,壽司郎人氣套餐(圖為3人份),外帶菜單,510,TWD,116,,set,,,/Upload/Dish/ee348d93-d499-4ce9-b5bd-207eb8d3f336.png
+TW,台湾,212,壽司郎12貫套餐(圖為2人份),,壽司郎12貫套餐(圖為2人份),外帶菜單,570,TWD,129,,set,,,/Upload/Dish/d4a89806-64e7-4e89-8893-f7b4aba31216.png
+TW,台湾,213,壽司郎鮭魚套餐(圖為3人份),,壽司郎鮭魚套餐(圖為3人份),外帶菜單,600,TWD,136,salmon,set,,salmon|set,/Upload/Dish/76a60601-6bdf-4457-ae7c-0843d1775514.png
+TW,台湾,214,豆皮烏龍麵,,豆皮烏龍麵,麵類,110,TWD,25,inari,udon,,inari|udon,/Upload/Dish/a95af92d-e009-47d9-a00c-ab38de205d91.png
+TW,台湾,215,炸蝦烏龍麵,,炸蝦烏龍麵,麵類,110,TWD,25,shrimp,"karaage,udon",fried,shrimp|karaage+udon,/Upload/Dish/99f59478-6df8-4aca-98dd-8c7a25cabc8b.png
+TW,台湾,216,牛肉烏龍麵,,牛肉烏龍麵,麵類,110,TWD,25,beef,udon,,beef|udon,/Upload/Dish/89bd4e89-7cd6-4748-bc38-4cee9c38970d.png
+TW,台湾,217,叉燒豚骨拉麵,,叉燒豚骨拉麵,麵類,135,TWD,31,pork,ramen,grilled,pork|ramen,/Upload/Dish/b1713b55-a72b-49f1-b3d3-8a5e1ff41390.png
+TW,台湾,218,海苔味噌湯,,海苔味噌湯,湯類,50,TWD,11,seaweed,"misosoup,soup",sweet,seaweed|misosoup+soup,/Upload/Dish/d187c490-54ec-47dd-9e03-4e1d8fe061b5.png
+TW,台湾,219,蛤蜊味噌湯,,蛤蜊味噌湯,湯類,60,TWD,14,,"misosoup,soup",sweet,,/Upload/Dish/0a909764-5ec5-4f4c-84c7-e053e38e1143.png
+TW,台湾,220,地瓜薯條,,地瓜薯條,副餐類,40,TWD,9,potato,,,potato|,/Upload/Dish/40eab363-bdec-42e3-b849-5cd994f636c2.png
+TW,台湾,221,黃金脆薯,,黃金脆薯,副餐類,50,TWD,11,,,,,/Upload/Dish/538d2904-71c9-4fb8-b3cd-28f08ad26fb2.png
+TW,台湾,222,茶碗蒸,,茶碗蒸,副餐類,60,TWD,14,,chawanmushi,,,/Upload/Dish/fc80165d-b4e9-4dfd-8594-6b5c44180b23.png
+TW,台湾,223,酥炸莫札瑞拉起司條,,酥炸莫札瑞拉起司條,副餐類,60,TWD,14,cheese,karaage,"cheesy,fried",cheese|karaage,/Upload/Dish/596061b7-0c3a-469a-ad97-771089025431.png
+TW,台湾,224,炸雞塊,,炸雞塊,副餐類,80,TWD,18,chicken,karaage,fried,chicken|karaage,/Upload/Dish/6484e92f-6018-4ee9-9283-23df953beb1c.png
+TW,台湾,225,天婦羅綜合拼盤,,天婦羅綜合拼盤,副餐類,80,TWD,18,,"set,tempura",fried,,/Upload/Dish/6b1bf049-cfe8-4b27-b660-8c97d7a068af.png
+TW,台湾,226,鮮蝦天滿滿,,鮮蝦天滿滿,副餐類,100,TWD,23,shrimp,,,shrimp|,/Upload/Dish/aaeea9b4-50e3-4124-b1af-76ed9281bcfd.png
+TW,台湾,227,刺身2種,,刺身2種,副餐類,120,TWD,27,,sashimi,,,/Upload/Dish/65c3e1e9-f5f6-4f37-9b5f-79cab24e5e18.png
+TW,台湾,228,鮭魚刺身,,鮭魚刺身,副餐類,120,TWD,27,salmon,sashimi,,salmon|sashimi,/Upload/Dish/11d76172-e657-4399-a6fd-8c09f1356956.png
+TW,台湾,229,黑糖蜜黃豆粉霜淇淋,,黑糖蜜黃豆粉霜淇淋,甜點,40,TWD,9,,icecream,sweet,,/Upload/Dish/d0bbb2ae-6456-4f39-8bdc-e35f073e4fa0.png
+TW,台湾,230,北海道牛奶霜淇淋,,北海道牛奶霜淇淋,甜點,40,TWD,9,beef,icecream,,beef|icecream,/Upload/Dish/5bda614b-af20-4e1a-a25d-4b7c65ef6fdc.png
+TW,台湾,231,香草冰淇淋,,香草冰淇淋,甜點,40,TWD,9,,icecream,,,/Upload/Dish/8cbe5967-f491-4f94-8c52-9cf05c8bd3a5.png
+TW,台湾,232,自家製奶酪,,自家製奶酪,甜點,40,TWD,9,,,,,/Upload/Dish/9074e702-9628-468d-bdc9-46b3079fa2cd.png
+TW,台湾,233,醬油團子,,醬油團子,甜點,50,TWD,11,,,soysauce,,/Upload/Dish/a782af87-8f17-4f61-8370-13ba8943a6dc.png
+TW,台湾,234,丸久小山園焙茶霜淇淋,,丸久小山園焙茶霜淇淋,甜點,60,TWD,14,,"drink,icecream",,,/Upload/Dish/88348c4d-cd69-4740-a4cf-da2212deacbe.png
+TW,台湾,235,千層蛋糕,,千層蛋糕,甜點,60,TWD,14,egg,cake,,egg|cake,/Upload/Dish/631a7b47-4b06-4d33-8cf7-c77e2ac97a8f.png
+TW,台湾,236,焦糖千層蛋糕,,焦糖千層蛋糕,甜點,60,TWD,14,egg,cake,,egg|cake,/Upload/Dish/c494bf8b-11d8-4d17-944b-0d2133b92c69.png
+TW,台湾,237,特製脆片巧克力蛋糕,,特製脆片巧克力蛋糕,甜點,80,TWD,18,egg,cake,,egg|cake,/Upload/Dish/b7f42065-beb3-4df1-8bf7-2e2a0aeaa51f.png
+TW,台湾,238,卡達拉娜,,卡達拉娜,甜點,80,TWD,18,,,,,/Upload/Dish/85ee89b8-aa4b-488f-bb29-46d4f690ce4d.png
+TW,台湾,239,草莓香草聖代,,草莓香草聖代,甜點,90,TWD,20,,parfait,,,/Upload/Dish/51378add-4963-4299-b7fa-73132aa001ec.png
+TW,台湾,240,芒果雪花冰,,芒果雪花冰,甜點,110,TWD,25,mango,,,mango|,/Upload/Dish/2e8535a8-5224-4c22-a31f-089204a69b35.png
+TW,台湾,241,可口可樂,,可口可樂,飲料,50,TWD,11,,drink,,,/Upload/Dish/7c796bbb-3d3c-4bc4-8582-569e11fb7203.png
+TW,台湾,242,雪碧,,雪碧,飲料,50,TWD,11,,,,,/Upload/Dish/68ecc7c7-4ae0-455c-ac85-c72686c76ba4.png
+TW,台湾,243,可爾必思水語,,可爾必思水語,飲料,50,TWD,11,,,,,/Upload/Dish/768766c2-f953-4fd7-87e0-e069df665949.png
+TW,台湾,244,紀州產南高梅梅酒,,紀州產南高梅梅酒,飲料,90,TWD,20,,,,,/Upload/Dish/58e84aef-c497-4487-9333-7fd192ee7de9.png
+TW,台湾,245,角HIGH,,角HIGH,飲料,100,TWD,23,,,,,/Upload/Dish/e41f4319-1e25-4952-86a3-dc07ab155182.png
+TW,台湾,246,三得利頂級啤酒,,三得利頂級啤酒,飲料,110,TWD,25,,drink,,,/Upload/Dish/76d6a62b-4528-4943-8ffa-b15d5fc57c72.png
+TW,台湾,247,冰結華麗巨峰葡萄,,冰結華麗巨峰葡萄,飲料,130,TWD,30,,,,,/Upload/Dish/a111a9ea-1074-4268-b162-a3b491a45d4b.png
+TW,台湾,248,冰結無糖檸檬,,冰結無糖檸檬,飲料,130,TWD,30,,,lemon,,/Upload/Dish/c4fc0bfa-c2be-4933-91f0-d33861da5774.png
+TW,台湾,249,菊正宗粉淡麗（冷）,,菊正宗粉淡麗（冷）,飲料,140,TWD,32,,,,,/Upload/Dish/afe1f32a-c180-40b7-a1e2-ee79cbe4b687.png
+JP,日本,1,えび,,虾,握寿司,120,JPY,6,shrimp,nigiri,,shrimp|,001_37_230802_209-3.png
+JP,日本,2,角ハイボール,,角瓶高球,饮料,420,JPY,20,,drink,,,002_159_221001_987.png
+JP,日本,3,サーモン,Salmon,三文鱼,握寿司,120,JPY,6,salmon,nigiri,,salmon|,003_343_240701_349_3.png
+JP,日本,4,生えび,Fresh Shrimp,生虾,握寿司,140,JPY,7,shrimp,nigiri,,shrimp|,004_850_251001_203.png
+JP,日本,5,大えび,,大虾,握寿司,180,JPY,9,shrimp,nigiri,,shrimp|,005_1550_241002_446.png
+JP,日本,6,うなぎの蒲焼き,,蒲烧鳗鱼,握寿司,180,JPY,9,eel,nigiri,grilled,eel|,006_1630_241002_331-2.png
+JP,日本,7,まぐたく巻,,金枪鱼腌萝卜卷,卷类,180,JPY,9,tuna,roll,,tuna|roll,007_2413_220601_554.png
+JP,日本,8,フローズンマンゴー,,冷冻芒果,甜点,170,JPY,8,mango,,,mango|,008_2429_260916_0756.png
+JP,日本,9,上穴子,,上等星鳗,握寿司,180,JPY,9,anago,nigiri,,anago|,009_2942_231004_361.png
+JP,日本,10,まぐたく軍艦,,金枪鱼腌萝卜军舰,军舰,120,JPY,6,tuna,gunkan,,tuna|gunkan,010_3278_241002_554.png
+JP,日本,11,赤いかの唐揚げ,,炸红鱿鱼,副餐,380,JPY,18,"chicken,squid",karaage,fried,chicken+squid|karaage,011_3281_230913_3100-.2.png
+JP,日本,12,オレンジジュース,,橙汁,饮料,150,JPY,7,,drink,,,012_3308_240529_718.png
+JP,日本,13,アップルジュース,,苹果汁,饮料,150,JPY,7,,drink,,,013_3309_240529_719.png
+JP,日本,14,粉末緑茶18本入り,,粉末绿茶(18条装),饮料,120,JPY,6,,drink,,,014_3506_241002_587.png
+JP,日本,15,赤だし(カップ),,赤味噌汤(杯装),汤类,200,JPY,10,,"misosoup,soup",,,015_3507_241002_590.png
+JP,日本,16,甘だれ230ml,,甜酱(230ml),副餐,320,JPY,15,,,sweet,,016_3510_241002_580.png
+JP,日本,17,たまご,Japanese Egg Omelet,鸡蛋,握寿司,120,JPY,6,egg,nigiri,,egg|,017_3522_230802_400-3.png
+JP,日本,18,生ハム,Prosciutto,生火腿寿司,握寿司,120,JPY,6,,nigiri,,,018_3523_241002_407.png
+JP,日本,19,きゅうり巻,Cucumber,黄瓜卷,卷类,120,JPY,6,cucumber,roll,,cucumber|roll,019_3528_221116_843.png
+JP,日本,20,あおさと海苔の赤だし,,石莼海苔赤味噌汤,汤类,220,JPY,11,seaweed,"misosoup,soup",,seaweed|misosoup,020_3790_241008_000917_2.png
+JP,日本,21,あおさと海苔の味噌汁,,石莼海苔味噌汤,汤类,240,JPY,12,seaweed,"misosoup,soup",sweet,seaweed|misosoup+soup,021_3791_241008_000918_2.png
+JP,日本,22,いくら軍艦,,鲑鱼子军舰,军舰,260,JPY,12,roe,gunkan,,roe|gunkan,022_3808_250312_367.png
+JP,日本,23,じぶんでつくローセット,,自制手卷套餐,套餐,580,JPY,28,,set,,,023_3832_250312_602.png
+JP,日本,24,店内酢〆さば,,店内醋渍鲭鱼,握寿司,280,JPY,13,mackerel,nigiri,,mackerel|,024_4013_250327_8007.png
+JP,日本,25,店内仕込み 天然大えび,,店内现制 天然大虾,握寿司,310,JPY,15,shrimp,nigiri,,shrimp|,025_4016_250327_8012.png
+JP,日本,26,店内切りうなぎ,,店内现切鳗鱼,握寿司,310,JPY,15,eel,nigiri,,eel|,026_4017_250327_8013.png
+JP,日本,27,店内仕込み 活〆ひらめ,,店内现制 活缔比目鱼,握寿司,390,JPY,19,,nigiri,,,027_4020_250327_8017.png
+JP,日本,28,店内仕込み 活〆しまあじ,,店内现制 活缔岛鲹,握寿司,430,JPY,21,horsemackerel,nigiri,,horsemackerel|,028_4021_250327_8018.png
+JP,日本,29,厳選 天然本鮪大とろ,,严选 天然蓝鳍金枪鱼大腹,握寿司,470,JPY,23,tuna,nigiri,,tuna|,029_4023_250327_8004-2.png
+JP,日本,30,厳選 天然本鮪大とろ焦がし醤油,,严选 天然蓝鳍金枪鱼大腹 焦香酱油,握寿司,470,JPY,23,tuna,nigiri,soysauce,tuna|,030_4024_250327_8005-2.png
+JP,日本,31,厳選 天然本鮪ねぎとろ手巻,,严选 天然蓝鳍金枪鱼葱花泥手卷,卷类,470,JPY,23,"onion,tuna",roll,,onion+tuna|roll,031_4025_250327_8028.png
+JP,日本,32,本ずわい蟹手巻,,松叶蟹手卷,卷类,470,JPY,23,crab,roll,,crab|roll,032_4026_250327_8029.png
+JP,日本,33,厳選 天然本鮪アボカドすしロール,,严选 天然蓝鳍金枪鱼牛油果寿司卷,卷类,570,JPY,27,"avocado,tuna",roll,,avocado+tuna|roll,033_4029_250327_8033.png
+JP,日本,34,生サーモンアボカドすしロール,,生三文鱼牛油果寿司卷,卷类,570,JPY,27,"avocado,salmon",roll,,avocado+salmon|roll,034_4030_250327_8032.png
+JP,日本,35,店内仕込み 活赤貝,,店内现制 活赤贝,握寿司,620,JPY,30,arkshell,nigiri,,arkshell|,035_4033_250327_8020-2.png
+JP,日本,36,濃厚生うに包み,,浓郁生海胆包,握寿司,800,JPY,38,uni,"nigiri,tsutsumi",,uni|tsutsumi,036_4037_250327_8021.png
+JP,日本,37,魚のアラの赤だし,,鱼骨赤味噌汤,汤类,360,JPY,17,,"misosoup,soup",,,037_4045_250312_900_2.png
+JP,日本,38,あさりの赤だし,,蛤蜊赤味噌汤,汤类,360,JPY,17,,"misosoup,soup",,,038_4046_241008_000907_2.png
+JP,日本,39,店内酢〆あじ,,店内醋渍竹荚鱼,握寿司,280,JPY,13,horsemackerel,nigiri,,horsemackerel|,039_4064_250327_8008.png
+JP,日本,40,赤えび,,红虾,握寿司,120,JPY,6,shrimp,nigiri,,shrimp|,040_4094_250625_355.png
+JP,日本,41,黒門伊勢屋のわさびなす,,黑门伊势屋 芥末茄子,副餐,120,JPY,6,,,,,041_4104_250528_405.png
+JP,日本,42,たこ,Boiled Octopus,章鱼,握寿司,180,JPY,9,octopus,nigiri,,octopus|,042_4105_230802_260-3.png
+JP,日本,43,煮あなご,Boiled Conger Eel,煮星鳗,握寿司,140,JPY,7,"anago,eel",nigiri,,anago+eel|,043_4131_230802_222-3.png
+JP,日本,44,オニオンサーモン,Onion Salmon,洋葱三文鱼,握寿司,140,JPY,7,"onion,salmon",nigiri,,onion+salmon|,044_4132_240701_224_3.png
+JP,日本,45,グリルチキン,Grilled Chicken Sushi,烤鸡肉寿司,握寿司,140,JPY,7,chicken,"aburi,nigiri",grilled,chicken|aburi,045_4135_230531_257-3.png
+JP,日本,46,うずらフライ軍艦,,炸鹌鹑蛋军舰,军舰,140,JPY,7,,"gunkan,karaage",fried,,046_4146_241002_542_1.png
+JP,日本,47,コウイカ,,墨鱼,握寿司,140,JPY,7,squid,nigiri,,squid|,047_4148_240529_2279-3.png
+JP,日本,48,天然アイスランド貝,,天然冰岛螺贝,握寿司,140,JPY,7,,"icecream,nigiri",,,048_4149_241008_002552_2.png
+JP,日本,49,炙り赤えび塩レモン,,炙烤红虾 盐柠檬,握寿司,140,JPY,7,shrimp,"aburi,nigiri","lemon,salt",shrimp|aburi,049_4258_251001_338-2.png
+JP,日本,50,数の子,,鲱鱼子,握寿司,180,JPY,9,roe,nigiri,,roe|,050_4259_241002_401-3.png
+JP,日本,51,まるごと海老の柚子こしょう天ぷら,,整只虾 柚子胡椒天妇罗,副餐,410,JPY,20,shrimp,tempura,yuzu,shrimp|tempura,051_4263_241002_895-2.png
+JP,日本,52,ねぎまぐろ軍艦,Tuna & Leek Gunkan Rolls,青葱金枪鱼泥军舰,军舰,120,JPY,6,"onion,tuna",gunkan,,onion+tuna|gunkan,052_4271_251001_511.png
+JP,日本,53,ツナサラダ軍艦,Tuna Salad Gunkan Rolls,金枪鱼沙拉军舰,军舰,120,JPY,6,tuna,"gunkan,salad",,tuna|gunkan+salad,053_4276_251001_505.png
+JP,日本,54,コーン軍艦,Corn Gunkan Rolls,玉米军舰,军舰,120,JPY,6,,gunkan,,,054_4277_251001_506.png
+JP,日本,55,シーサラダ軍艦,,海鲜沙拉军舰,军舰,120,JPY,6,,"gunkan,salad",,,055_4278_251001_507.png
+JP,日本,56,たまごサラダ軍艦,,玉子沙拉军舰,军舰,120,JPY,6,egg,"gunkan,salad",,egg|gunkan+salad,056_4279_251001_3461.png
+JP,日本,57,小粒納豆軍艦,,小粒纳豆军舰,军舰,120,JPY,6,natto,gunkan,,natto|gunkan,057_4280_251001_672.png
+JP,日本,58,小粒納豆巻(ネギ抜き),Fine Natto Gunkan Rolls,小粒纳豆卷(去葱),卷类,120,JPY,6,natto,"gunkan,roll",,natto|gunkan+roll,058_4281_251001_2132.png
+JP,日本,59,たらマヨ軍艦,,鳕鱼子蛋黄酱军舰,军舰,120,JPY,6,"cod,mayo",gunkan,mayonnaisy,cod+mayo|gunkan,059_4282_251001_528.png
+JP,日本,60,数の子バラコ軍艦,,鲱鱼子散籽军舰,军舰,120,JPY,6,roe,gunkan,,roe|gunkan,060_4284_251001_544.png
+JP,日本,61,えび＋サーモン,,虾＋三文鱼,握寿司,120,JPY,6,"salmon,shrimp",nigiri,,salmon+shrimp|,061_4286_251001_2138.png
+JP,日本,62,えび＋たまご,,虾＋玉子烧,握寿司,120,JPY,6,"egg,shrimp",nigiri,,egg+shrimp|,062_4287_251001_2140.png
+JP,日本,63,えび チーズマヨ炙り,Seared Shrimp w/Cheese&Mayo,炙烤芝士蛋黄酱 虾寿司,握寿司,140,JPY,7,"cheese,mayo,shrimp","aburi,nigiri","cheesy,mayonnaisy",cheese+mayo+shrimp|aburi,063_4290_251001_316-2.png
+JP,日本,64,えび バジルマヨチーズ炙り,SearedShrimp w/BasilMayoChees,炙烤罗勒芝士 蛋黄酱虾寿司,握寿司,140,JPY,7,"cheese,mayo,shrimp","aburi,nigiri","basil,cheesy,mayonnaisy",cheese+mayo+shrimp|aburi,064_4291_251001_321-2.png
+JP,日本,65,こだわりハンバーグにぎり,,匠心汉堡排握寿司,握寿司,160,JPY,8,,nigiri,,,065_4294_260916_423.png
+JP,日本,66,サーモン＋たまご,,三文鱼＋玉子烧,握寿司,120,JPY,6,"egg,salmon",nigiri,,egg+salmon|,066_4306_251001_2197.png
+JP,日本,67,生ハム バジルモッツァレラ,,生火腿 罗勒马苏里拉,握寿司,180,JPY,9,,nigiri,basil,,067_4309_251001_653.png
+JP,日本,68,サーモン バジルモッツァレラ,,三文鱼 罗勒马苏里拉,握寿司,180,JPY,9,salmon,nigiri,basil,salmon|,068_4310_251001_617-2.png
+JP,日本,69,さわやか白ぶどうソーダ,,清爽白葡萄苏打,饮料,220,JPY,11,,,,,069_4318_251001_963-2.png
+JP,日本,70,さわやか白ぶどう,,清爽白葡萄,饮料,220,JPY,11,,,,,070_4319_251001_962-2.png
+JP,日本,71,えびアボカド,Shrimp Avocado&Onion,鲜虾牛油果寿司,握寿司,140,JPY,7,"avocado,onion,shrimp",nigiri,,avocado+onion+shrimp|,071_4323_251001_418-2.png
+JP,日本,72,サーモンアボカド,Salmon Avocado&Onion,三文鱼牛油果寿司,握寿司,180,JPY,9,"avocado,onion,salmon",nigiri,,avocado+onion+salmon|,072_4326_251001_211.png
+JP,日本,73,ウーロン茶,,乌龙茶,饮料,220,JPY,11,,drink,,,073_4327_251001_973-2.png
+JP,日本,74,ペプシコーラ,,百事可乐,饮料,220,JPY,11,,drink,,,074_4328_251001_959-2.png
+JP,日本,75,ポップメロンソーダ,,弹珠蜜瓜苏打,饮料,220,JPY,11,,,,,075_4329_251001_955-2.png
+JP,日本,76,ホワイトソーダ,,白色苏打,饮料,220,JPY,11,,,,,076_4330_251001_949-2.png
+JP,日本,77,ホワイトウォーター,,白开水,饮料,220,JPY,11,,,,,077_4331_251001_948-2.png
+JP,日本,78,北海道バニラアイス（カップ）,Hokkaido Van. Ice Cream(Cup),北海道香草冰淇淋 （杯装）,甜点,150,JPY,7,,icecream,,,078_4335_170301_712.png
+JP,日本,79,かに風サラダ軍艦,Surimi Salad Gunkan Rolls,蟹味沙拉军舰,军舰,120,JPY,6,"crab,crabstick","gunkan,salad",,crab+crabstick|gunkan+salad,079_4340_251001_503.png
+JP,日本,80,かにみそ軍艦,,蟹味噌军舰,军舰,120,JPY,6,crab,gunkan,sweet,crab|gunkan,080_4341_251001_523.png
+JP,日本,81,オールフリー,,无酒精啤酒 All Free,饮料,460,JPY,22,,,,,081_4345_200406_990.png
+JP,日本,82,いかオクラめかぶ軍艦,,鱿鱼秋葵裙带菜根军舰,军舰,120,JPY,6,"seaweed,squid",gunkan,,seaweed+squid|gunkan,082_4354_250528_504.png
+JP,日本,83,天然いわし（ネギ・生姜）,Sardine Sushi (Leek&Ginger),野生沙丁鱼寿司 （青葱/生姜）,握寿司,180,JPY,9,"onion,sardine",nigiri,,onion+sardine|,083_4429_250312_2004.png
+JP,日本,84,天然いわし,Sardine Sushi,野生沙丁鱼寿司,握寿司,180,JPY,9,sardine,nigiri,,sardine|,084_4430_250312_2223_2.png
+JP,日本,85,スシロー 貝塩ラーメン 煮玉子付,,寿司郎 贝盐拉面 附溏心蛋,面类,570,JPY,27,egg,ramen,salt,egg|ramen,085_4432_251203_872.png
+JP,日本,86,スシロー コク旨まぐろ醤油ラーメン 煮玉子付,,寿司郎 浓郁金枪鱼酱油拉面 附溏心蛋,面类,570,JPY,27,"egg,tuna",ramen,soysauce,egg+tuna|ramen,086_4433_251203_873.png
+JP,日本,87,スシロー 鯛白湯ラーメン 煮玉子付,,寿司郎 鲷白汤拉面 附溏心蛋,面类,570,JPY,27,"egg,seabream","ramen,soup",,egg+seabream|ramen+soup,087_4434_251203_874.png
+JP,日本,88,おろし焼とろサーモン,Grilled Salmon Belly Radish,烤三文鱼腩寿司 配白萝卜泥,握寿司,180,JPY,9,salmon,"aburi,nigiri",grilled,salmon|aburi,088_4458_20251203_225_2.png
+JP,日本,89,サーモンのサラダ寿司,,三文鱼沙拉寿司,握寿司,160,JPY,8,salmon,"nigiri,salad",,salmon|salad,089_4460_250910_278.png
+JP,日本,90,サーモン チーズマヨ炙り,Seared Salmon w/Cheese&Mayo,炙烤芝士蛋黄酱 三文鱼寿司,握寿司,200,JPY,10,"cheese,mayo,salmon","aburi,nigiri","cheesy,mayonnaisy",cheese+mayo+salmon|aburi,090_4462_20251203_317.png
+JP,日本,91,サーモン バジルマヨチーズ炙り,SearedSalmon w/BasilMayoChees,炙烤罗勒芝士 蛋黄酱三文鱼寿司,握寿司,200,JPY,10,"cheese,mayo,salmon","aburi,nigiri","basil,cheesy,mayonnaisy",cheese+mayo+salmon|aburi,091_4463_20251203_322.png
+JP,日本,92,焼とろサーモン,Grilled Salmon Belly,烤三文鱼腩寿司,握寿司,180,JPY,9,salmon,"aburi,nigiri",grilled,salmon|aburi,092_4464_20251203_346_2.png
+JP,日本,93,ブラジル産豆 アイスコーヒー,,巴西豆 冰咖啡,饮料,210,JPY,10,,"drink,icecream",,,093_4467_251001_717-2.png
+JP,日本,94,ブラジル産豆 ホットカフェラテ,,巴西豆 热拿铁,饮料,240,JPY,12,,drink,,,094_4468_251001_722-2.png
+JP,日本,95,ブラジル産豆 ホットコーヒー,,巴西豆 热咖啡,饮料,210,JPY,10,,drink,,,095_4469_251001_728-2.png
+JP,日本,96,ブラジル産豆 アイスカフェラテ,,巴西豆 冰拿铁,饮料,240,JPY,12,,"drink,icecream",,,096_4470_251001_747-2.png
+JP,日本,97,ほたて3貫盛り,,扇贝三贯拼盘,套餐,660,JPY,32,scallop,set,,scallop|,097_4479_250327_8022_3.png
+JP,日本,98,スシロー 鯛白湯ラーメン,,寿司郎 鲷白汤拉面,面类,470,JPY,23,seabream,"ramen,soup",,seabream|ramen+soup,098_4550_251203_869.png
+JP,日本,99,スシロー 貝塩ラーメン,,寿司郎 贝盐拉面,面类,470,JPY,23,,ramen,salt,,099_4551_251203_867.png
+JP,日本,100,スシロー コク旨まぐろ醤油ラーメン,,寿司郎 浓郁金枪鱼酱油拉面,面类,470,JPY,23,tuna,ramen,soysauce,tuna|ramen,100_4552_251203_868.png
+JP,日本,101,活〆はまち,,活缔油甘鱼,握寿司,160,JPY,8,yellowtail,nigiri,,yellowtail|,101_4633_20260311_204.png
+JP,日本,102,店内仕込み 活〆はまち,,店内现制 活缔油甘鱼,握寿司,260,JPY,12,yellowtail,nigiri,,yellowtail|,102_4658_20260311_8015.png
+JP,日本,103,グリルチキンチーズマヨ サラダ寿司,,烤鸡芝士蛋黄酱 沙拉寿司,握寿司,160,JPY,8,"cheese,chicken,mayo","nigiri,salad","cheesy,mayonnaisy",cheese+chicken+mayo|salad,103_4665_260218_319.png
+JP,日本,104,牛塩カルビ,,盐味牛肋肉,握寿司,140,JPY,7,beef,nigiri,salt,beef|,104_4673_260218_404.png
+JP,日本,105,なすの揚げびたしにぎり,,茄子炸浸握寿司,握寿司,140,JPY,7,,nigiri,fried,,105_4674_260218_409.png
+JP,日本,106,ミートボール軍艦,,肉丸军舰,军舰,120,JPY,6,,gunkan,,,106_4675_260218_532.png
+JP,日本,107,ミートボールマヨ軍艦,Meatball Mayo Gunkan Rolls,肉丸蛋黄酱军舰,军舰,120,JPY,6,mayo,gunkan,mayonnaisy,mayo|gunkan,107_4676_260218_533.png
+JP,日本,108,ショコラケーキリッチ,,浓郁巧克力蛋糕,甜点,300,JPY,14,,cake,,,108_4678_260916_0639.png
+JP,日本,109,マーラー風赤えび揚げネギ添え,,麻辣风红虾 配炸葱,握寿司,180,JPY,9,shrimp,nigiri,"fried,spicy",shrimp|,109_4685_260218_2086.png
+JP,日本,110,マーラー風サーモン揚げネギ添え,,麻辣风三文鱼 配炸葱,握寿司,180,JPY,9,salmon,nigiri,"fried,spicy",salmon|,110_4686_260218_2106.png
+JP,日本,111,いか飯風すしとゲソにぎり,,鱿鱼饭风寿司与鱿鱼须握寿司,握寿司,260,JPY,12,squid,nigiri,,squid|nigiri,111_4688_260218_2280.png
+JP,日本,112,本ずわい蟹包み,,松叶蟹包,握寿司,140,JPY,7,crab,"nigiri,tsutsumi",,crab|tsutsumi,112_4690_260218_2374.png
+JP,日本,113,炙りまるごと帆立バター醤油,,炙烤整颗扇贝 黄油酱油,握寿司,280,JPY,13,scallop,"aburi,nigiri",soysauce,scallop|aburi,113_4692_260916_2597.png
+JP,日本,114,店内殻剥きマーラー風赤えび,,店内现剥 麻辣风红虾,握寿司,330,JPY,16,shrimp,nigiri,spicy,shrimp|,114_4695_260218_8067.png
+JP,日本,115,厳選まぐろ赤身 煮切り醤油漬け,,严选金枪鱼赤身 煮切酱油渍,握寿司,180,JPY,9,tuna,nigiri,soysauce,tuna|,115_4870_260603_303.png
+JP,日本,116,合鴨,,合鸭,握寿司,120,JPY,6,,nigiri,,,116_4878_260603_337.png
+JP,日本,117,合鴨チーズマヨ炙り,,合鸭 芝士蛋黄酱炙烤,握寿司,140,JPY,7,"cheese,mayo","aburi,nigiri","cheesy,mayonnaisy",cheese+mayo|aburi,117_4879_260603_340.png
+JP,日本,118,ポンジュース,,蜜柑果汁 Pon Juice,饮料,200,JPY,10,,drink,,,118_4889_260603_957.png
+JP,日本,119,店内仕込み 活〆真鯛,,店内现制 活缔真鲷,握寿司,310,JPY,15,seabream,nigiri,,seabream|,119_4892_260603_8016_v2.png
+JP,日本,120,茶碗蒸し,,茶碗蒸,副餐,390,JPY,19,,chawanmushi,,,120_4893_260603_8045.png
+JP,日本,121,活〆真鯛 煮切り醤油漬け,,活缔真鲷 煮切酱油渍,握寿司,370,JPY,18,seabream,nigiri,soysauce,seabream|,121_4894_260603_8055.png
+JP,日本,122,あんかけ茶碗蒸し,,芡汁茶碗蒸,副餐,400,JPY,19,,chawanmushi,,,122_4895_260603_8061.png
+JP,日本,123,モッツァレラチーズ天ぷら,Mozzarella Tempura,马苏里拉奶酪 天妇罗,副餐,310,JPY,15,cheese,tempura,"cheesy,fried",cheese|tempura,123_4968_240724_3060.png
+JP,日本,124,厳選まぐろ赤身,,严选金枪鱼赤身,握寿司,150,JPY,7,tuna,nigiri,,tuna|,124_4970_260603_201.png
+JP,日本,125,甘えび,,甜虾,握寿司,140,JPY,7,shrimp,nigiri,sweet,shrimp|,125_4973_230531_210-2.png
+JP,日本,126,活〆真鯛,,活缔真鲷,握寿司,200,JPY,10,seabream,nigiri,,seabream|,126_4975_260603_356.png
+JP,日本,127,つぶ貝,,螺贝,握寿司,220,JPY,11,whelk,nigiri,,whelk|,127_4977_260603_348_v2.png
+JP,日本,128,つぶ貝食べ比べ,,螺贝品尝对比,握寿司,240,JPY,12,whelk,nigiri,,whelk|,128_4978_260603_323.png
+JP,日本,129,活〆真鯛 煮切り醤油漬け,,活缔真鲷 煮切酱油渍,握寿司,260,JPY,12,seabream,nigiri,soysauce,seabream|,129_4979_260603_305.png
+JP,日本,130,まぐろユッケ軍艦 卵黄醤油がけ,,金枪鱼拌生军舰 淋蛋黄酱油,军舰,180,JPY,9,"egg,tuna",gunkan,soysauce,egg+tuna|gunkan,130_4981_251001_530.png
+JP,日本,131,数の子松前漬け軍艦,,鲱鱼子松前渍军舰,军舰,180,JPY,9,roe,gunkan,soysauce,roe|gunkan,131_4982_251001_578.png
+JP,日本,132,鉄火巻,Tuna Rolls,铁火卷,卷类,200,JPY,10,tuna,roll,,tuna|roll,132_4983_221001_844.png
+JP,日本,133,あさりの赤だし,,蛤蜊赤味噌汤,汤类,240,JPY,12,,"misosoup,soup",,,133_4985_241008_000907_2.png
+JP,日本,134,あさりの味噌汁,,蛤蜊味噌汤,汤类,260,JPY,12,,"misosoup,soup",sweet,,134_4986_241002_936.png
+JP,日本,135,魚のアラの赤だし,,鱼骨赤味噌汤,汤类,240,JPY,12,,"misosoup,soup",,,135_4987_250312_900_2.png
+JP,日本,136,茶碗蒸し,,茶碗蒸,副餐,280,JPY,13,,chawanmushi,,,136_4988_260603_933.png
+JP,日本,137,あんかけ茶碗蒸し,,芡汁茶碗蒸,副餐,290,JPY,14,,chawanmushi,,,137_4989_260603_934.png
+JP,日本,138,かぼちゃの天ぷら,,南瓜天妇罗,副餐,190,JPY,9,pumpkin,tempura,,pumpkin|tempura,138_4990_251001_892-2.png
+JP,日本,139,フライドポテト,French Fries,炸薯条,副餐,200,JPY,10,potato,karaage,fried,potato|karaage,139_4991_251001_988-2.png
+JP,日本,140,生貯蔵酒,Namachozo-shu Sake,日本酒 生贮藏酒,饮料,540,JPY,26,,,,,140_4992_1115_975.png
+JP,日本,141,ストロベリーバニラパフェ,,草莓香草芭菲,甜点,350,JPY,17,,parfait,,,141_4993_240529_738.png
+JP,日本,142,カタラーナアイスブリュレ,Ice Cake CatalanaBrulee,加泰罗尼亚 冰淇淋烤布蕾,甜点,290,JPY,14,"cod,yellowtail","cake,icecream",,cod+yellowtail|cake+icecream,142_4995_260916_779.png
+JP,日本,143,かけうどん,Topped Udon,清汤乌冬面,面类,240,JPY,12,,udon,,,143_4997_241002_909png.png
+JP,日本,144,スシローセット10種(1人前),,寿司郎套餐10种(1人份),套餐,780,JPY,37,,set,,,144_4998_260722_1201.png
+JP,日本,145,スシローセット10種(2人前),,寿司郎套餐10种(2人份),套餐,1560,JPY,75,,set,,,145_4999_260722_1202.png
+JP,日本,146,スシローセット10種(3人前),,寿司郎套餐10种(3人份),套餐,2340,JPY,112,,set,,,146_5000_260722_1203.png
+JP,日本,147,スシローセット10種(4人前),,寿司郎套餐10种(4人份),套餐,3120,JPY,150,,set,,,147_5001_260722_1204.png
+JP,日本,148,スシローお手頃セット8種(1人前),,寿司郎实惠套餐8种(1人份),套餐,510,JPY,24,,set,,,148_5002_260722_1222.png
+JP,日本,149,スシローお手頃セット8種(2人前),,寿司郎实惠套餐8种(2人份),套餐,1020,JPY,49,,set,,,149_5003_260722_1223.png
+JP,日本,150,スシローお手頃セット8種(3人前),,寿司郎实惠套餐8种(3人份),套餐,1530,JPY,73,,set,,,150_5004_260722_1224.png
+JP,日本,151,スシローお手頃セット8種(4人前),,寿司郎实惠套餐8种(4人份),套餐,2040,JPY,98,,set,,,151_5005_260722_1225.png
+JP,日本,152,まぐろサーモンセット4種(1人前),,金枪鱼三文鱼套餐4种(1人份),套餐,400,JPY,19,"salmon,tuna",set,,salmon+tuna|set,152_5006_250312_1319.png
+JP,日本,153,まぐろサーモンセット4種(2人前),,金枪鱼三文鱼套餐4种(2人份),套餐,800,JPY,38,"salmon,tuna",set,,salmon+tuna|set,153_5007_250312_1320.png
+JP,日本,154,まぐろサーモンセット4種(3人前),,金枪鱼三文鱼套餐4种(3人份),套餐,1200,JPY,58,"salmon,tuna",set,,salmon+tuna|set,154_5008_250312_1321.png
+JP,日本,155,まぐろサーモンセット4種(4人前),,金枪鱼三文鱼套餐4种(4人份),套餐,1600,JPY,77,"salmon,tuna",set,,salmon+tuna|set,155_5009_250312_1322.png
+JP,日本,156,スシローセット12種(1人前),,寿司郎套餐12种(1人份),套餐,950,JPY,46,,set,,,156_5010_260722_1208.png
+JP,日本,157,スシローセット12種(2人前),,寿司郎套餐12种(2人份),套餐,1900,JPY,91,,set,,,157_5011_260722_1209.png
+JP,日本,158,スシローセット12種(3人前),,寿司郎套餐12种(3人份),套餐,2850,JPY,137,,set,,,158_5012_260722_1210.png
+JP,日本,159,特上セット10種(1人前),,特上套餐10种(1人份),套餐,1180,JPY,57,,set,,,159_5013_260722_1359.png
+JP,日本,160,特上セット10種(2人前),,特上套餐10种(2人份),套餐,2360,JPY,113,,set,,,160_5014_260722_1360.png
+JP,日本,161,特上セット10種(3人前),,特上套餐10种(3人份),套餐,3540,JPY,170,,set,,,161_5015_260722_1361.png
+JP,日本,162,特上セット10種(4人前),,特上套餐10种(4人份),套餐,4720,JPY,227,,set,,,162_5016_260722_1362.png
+JP,日本,163,特上セット12種(1人前),,特上套餐12种(1人份),套餐,1480,JPY,71,,set,,,163_5017_260722_1356.png
+JP,日本,164,特上セット12種(2人前),,特上套餐12种(2人份),套餐,2960,JPY,142,,set,,,164_5018_260722_1357.png
+JP,日本,165,特上セット12種(3人前),,特上套餐12种(3人份),套餐,4440,JPY,213,,set,,,165_5019_260722_1358.png
+JP,日本,166,まぜまぜ！バニラッぺ,Vanilla Sherbet Drink,搅搅乐！香草冰沙,甜点,270,JPY,13,,"drink,icecream",,,166_5135_20260311_758.png
+JP,日本,167,赤貝2枚のせ,,赤贝双片,握寿司,120,JPY,6,arkshell,nigiri,,arkshell|,167_5136_260916_2442.png
+JP,日本,168,赤貝,,赤贝,握寿司,170,JPY,8,arkshell,nigiri,,arkshell|,168_5137_260603_271.png
+JP,日本,169,ジャンボ赤貝1貫,,巨型赤贝一贯,握寿司,260,JPY,12,arkshell,nigiri,,arkshell|,169_5138_260916_7888.png
+JP,日本,170,炭焼きかつおたたき,Grilled Bonito Tataki Sushi,碳烤拍鲣鱼寿司,握寿司,120,JPY,6,bonito,"aburi,nigiri",grilled,bonito|aburi,170_5139_260916_235.png
+JP,日本,171,メアジ,,竹荚鱼,握寿司,120,JPY,6,horsemackerel,nigiri,,horsemackerel|,171_5140_260916_2591.png
+JP,日本,172,生ハムわさびマヨ 香味野菜のせ,,生火腿芥末蛋黄酱 配香菜,副餐,150,JPY,7,mayo,,mayonnaisy,mayo|,172_5141_260916_387.png
+JP,日本,173,えびわさびマヨ レモンのせ,,虾 芥末蛋黄酱 配柠檬,握寿司,150,JPY,7,"mayo,shrimp",nigiri,"lemon,mayonnaisy",mayo+shrimp|,173_5142_260916_388.png
+JP,日本,174,かつおたたきわさびマヨ 香味野菜,,鲣鱼碎拌 芥末蛋黄酱配香菜,握寿司,150,JPY,7,"bonito,mayo",nigiri,mayonnaisy,bonito+mayo|,174_5143_260916_389.png
+JP,日本,175,炙りサーモンバター醤油,,炙烤三文鱼 黄油酱油,握寿司,150,JPY,7,salmon,"aburi,nigiri",soysauce,salmon|aburi,175_5144_260916_350.png
+JP,日本,176,炙りえびバター醤油,,炙烤虾 黄油酱油,握寿司,150,JPY,7,shrimp,"aburi,nigiri",soysauce,shrimp|aburi,176_5145_260916_351.png
+JP,日本,177,炙り赤えびバター醤油,,炙烤红虾 黄油酱油,握寿司,150,JPY,7,shrimp,"aburi,nigiri",soysauce,shrimp|aburi,177_5146_260916_2600.png
+JP,日本,178,グリルチキンチーズマヨ炙り,,烤鸡芝士蛋黄酱炙烤,握寿司,160,JPY,8,"cheese,chicken,mayo","aburi,nigiri","cheesy,mayonnaisy",cheese+chicken+mayo|aburi,178_5147_260422_420.png
+JP,日本,179,こだわりチーズハンバーグにぎり,,匠心芝士汉堡排握寿司,握寿司,160,JPY,8,cheese,nigiri,cheesy,cheese|nigiri,179_5148_260916_2377.png
+JP,日本,180,マーラー風えび揚げネギ添え,,麻辣风虾 配炸葱,握寿司,180,JPY,9,shrimp,nigiri,"fried,spicy",shrimp|,180_5149_260916_344.png
+JP,日本,181,マーラー風かつおたたき揚げネギ添え,,麻辣风鲣鱼碎拌 配炸葱,握寿司,180,JPY,9,bonito,nigiri,"fried,spicy",bonito|,181_5150_260916_347.png
+JP,日本,182,えんがわ,Flounder Fin,缘边,握寿司,180,JPY,9,engawa,nigiri,,engawa|,182_5151_240701_234_3.png
+JP,日本,183,漬け活〆真鯛わさびマヨ 香味野菜,,渍活缔真鲷 芥末蛋黄酱 配香菜,握寿司,290,JPY,14,"mayo,seabream",nigiri,"mayonnaisy,soysauce",mayo+seabream|,183_5152_260916_390.png
+JP,日本,184,大型生本ずわい蟹,,大型生松叶蟹,握寿司,360,JPY,17,crab,nigiri,,crab|,184_5153_260916_352.png
+JP,日本,185,まぐろとろろ軍艦,Tuna & Yam Gunkan Rolls,山药泥金枪鱼军舰,军舰,120,JPY,6,tuna,gunkan,,tuna|gunkan,185_5154_260916_512.png
+JP,日本,186,まぐろ納豆軍艦,,金枪鱼纳豆军舰,军舰,120,JPY,6,"natto,tuna",gunkan,,natto+tuna|gunkan,186_5155_260916_546.png
+JP,日本,187,甘えびマヨ軍艦,,甜虾蛋黄酱军舰,军舰,120,JPY,6,"mayo,shrimp",gunkan,"mayonnaisy,sweet",mayo+shrimp|gunkan,187_5156_260916_510.png
+JP,日本,188,天然アイスランド貝 てりマヨ軍艦,,天然冰岛螺贝 照烧蛋黄酱军舰,军舰,120,JPY,6,mayo,"gunkan,icecream",mayonnaisy,mayo|gunkan+icecream,188_5157_260916_547.png
+JP,日本,189,サーモンたたき軍艦,,三文鱼碎拌军舰,军舰,120,JPY,6,"bonito,salmon",gunkan,,bonito+salmon|gunkan,189_5158_20260311_545.png
+JP,日本,190,アジアン風サーモン軍艦(シラチャーソース),,亚洲风三文鱼军舰(是拉差酱),军舰,120,JPY,6,"horsemackerel,salmon",gunkan,,horsemackerel+salmon|gunkan,190_5159_260916_549.png
+JP,日本,191,うにいか軍艦,,海胆鱿鱼军舰,军舰,180,JPY,9,"squid,uni",gunkan,,squid+uni|gunkan,191_5160_250312_543.png
+JP,日本,192,えびレタスサラダ,,虾生菜沙拉,副餐,310,JPY,15,shrimp,salad,,shrimp|salad,192_5161_260916_832.png
+JP,日本,193,オニオンフライ,,洋葱圈,副餐,270,JPY,13,onion,karaage,fried,onion|karaage,193_5163_260916_893.png
+JP,日本,194,オニオンフライ＆ポテト,,洋葱圈＆薯条,副餐,340,JPY,16,"onion,potato",karaage,fried,onion+potato|karaage,194_5164_260916_894.png
+JP,日本,195,秋の山海の幸 天ぷら盛り(えび天),,秋之山海幸 天妇罗拼盘(炸虾),套餐,450,JPY,22,shrimp,"set,tempura",,shrimp|tempura,195_5165_260916_828.png
+JP,日本,196,秋の山海の幸 天ぷら盛り(上えび天),,秋之山海幸 天妇罗拼盘(上等炸虾),套餐,480,JPY,23,shrimp,"set,tempura",,shrimp|tempura,196_5166_260916_830.png
+JP,日本,197,もちっとあったか大学芋風だんご,,软糯温热 拔丝红薯风团子,甜点,170,JPY,8,,,,,197_5168_260916_760.png
+JP,日本,198,懐かしのメロンシャーベット,,怀旧蜜瓜雪葩,甜点,150,JPY,7,,,,,198_5170_160906_783.png
+JP,日本,199,こだわりのシルキーミルクレープ,,匠心丝滑千层可丽饼,甜点,250,JPY,12,,cake,,,199_5171_260916_782.png
+JP,日本,200,すし10種盛り,,寿司10种拼盘,套餐,750,JPY,36,,set,,,200_5172_260916_3459_tp.png
+JP,日本,201,すし10種盛り＋茶碗蒸し,,寿司10种拼盘＋茶碗蒸,套餐,850,JPY,41,,"chawanmushi,set",,,201_5173_260916_3458_tp.png
+JP,日本,202,すし10種盛り＋味噌汁,,寿司10种拼盘＋味噌汤,套餐,850,JPY,41,,"misosoup,set,soup",sweet,,202_5174_260916_3454_tp.png
+JP,日本,203,すし10種盛り＋赤だし,,寿司10种拼盘＋赤味噌汤,套餐,850,JPY,41,,"misosoup,set",,,203_5175_260916_3457_tp.png
+JP,日本,204,すし10種盛り＋かけうどん,,寿司10种拼盘＋清汤乌冬,套餐,850,JPY,41,,"set,udon",,,204_5176_260916_3455_tp.png
+JP,日本,205,すし10種盛り＋かけラーメン,,寿司10种拼盘＋清汤拉面,套餐,850,JPY,41,,"ramen,set",,,205_5177_260916_3456_tp.png
+JP,日本,206,すし10種盛り＋味噌汁＋茶碗蒸し,,寿司10种拼盘＋味噌汤＋茶碗蒸,套餐,950,JPY,46,,"chawanmushi,misosoup,set,soup",sweet,,206_5178_260916_3449_tp.png
+JP,日本,207,すし10種盛り＋赤だし＋茶碗蒸し,,寿司10种拼盘＋赤味噌汤＋茶碗蒸,套餐,950,JPY,46,,"chawanmushi,misosoup,set",,,207_5179_260916_3450_tp.png
+JP,日本,208,すし10種盛り＋かけうどん＋茶碗蒸し,,寿司10种拼盘＋清汤乌冬＋茶碗蒸,套餐,950,JPY,46,,"chawanmushi,set,udon",,,208_5180_260916_3451_tp.png
+JP,日本,209,すし10種盛り＋かけラーメン＋茶碗蒸し,,寿司10种拼盘＋清汤拉面＋茶碗蒸,套餐,950,JPY,46,,"chawanmushi,ramen,set",,,209_5181_260916_3452__tp.png
+JP,日本,210,サーモンとアボカドのポキ丼,,三文鱼牛油果波奇盖饭,套餐,700,JPY,34,"avocado,salmon","don,set",,avocado+salmon|don,210_5182_260916_3980.png
+JP,日本,211,ポキ丼＋茶碗蒸し,,波奇盖饭＋茶碗蒸,套餐,800,JPY,38,,"chawanmushi,don,set",,,211_5183_260916_3981_tp.png
+JP,日本,212,ポキ丼＋味噌汁,,波奇盖饭＋味噌汤,套餐,800,JPY,38,,"don,misosoup,set,soup",sweet,,212_5184_260916_3982_tp.png
+JP,日本,213,ポキ丼＋赤だし,,波奇盖饭＋赤味噌汤,套餐,800,JPY,38,,"don,misosoup,set",,,213_5185_260916_3983_tp.png
+JP,日本,214,ポキ丼＋かけうどん,,波奇盖饭＋清汤乌冬,套餐,800,JPY,38,,"don,set,udon",,,214_5186_260916_3984_tp.png
+JP,日本,215,ポキ丼＋かけラーメン,,波奇盖饭＋清汤拉面,套餐,800,JPY,38,,"don,ramen,set",,,215_5187_260916_3985_tp.png
+JP,日本,216,ポキ丼＋味噌汁＋茶碗蒸し,,波奇盖饭＋味噌汤＋茶碗蒸,套餐,900,JPY,43,,"chawanmushi,don,misosoup,set,soup",sweet,,216_5188_260916_3986_tp.png
+JP,日本,217,ポキ丼＋赤だし＋茶碗蒸し,,波奇盖饭＋赤味噌汤＋茶碗蒸,套餐,900,JPY,43,,"chawanmushi,don,misosoup,set",,,217_5189_260916_3987_tp.png
+JP,日本,218,店内殻剥き 炙り赤えびバター醤油,,店内现剥 炙烤红虾 黄油酱油,握寿司,310,JPY,15,shrimp,"aburi,nigiri",soysauce,shrimp|aburi,218_5192_260916_8058V2.png
+JP,日本,219,道頓堀店限定 鮮魚3貫盛り,,道顿堀店限定 鲜鱼三贯拼盘,套餐,510,JPY,24,,set,,,219_5193_260603_8075_v2.png
+JP,日本,220,店内殻剥き 炙り赤えび塩レモン,,店内现剥 炙烤红虾 盐柠檬,握寿司,300,JPY,14,shrimp,"aburi,nigiri","lemon,salt",shrimp|aburi,220_5194_251001_8053.png
+JP,日本,221,店内仕込みのかき揚げうどん,,店内现制 炸什锦乌冬,面类,520,JPY,25,oyster,udon,fried,oyster|udon,221_5195_250327_8039.png
+JP,日本,222,かすうどん,,油渣乌冬,面类,520,JPY,25,,udon,,,222_5196_250327_8037.png
+JP,日本,223,かけうどん,,清汤乌冬,面类,350,JPY,17,,udon,,,223_5197_241002_909png.png
+JP,日本,224,上えび天うどん,,上等炸虾天妇罗乌冬,面类,540,JPY,26,shrimp,udon,,shrimp|udon,224_5198_241002_2073.png
+JP,日本,225,あおさと海苔の赤だし,,石莼海苔赤味噌汤,汤类,340,JPY,16,seaweed,"misosoup,soup",,seaweed|misosoup,225_5199_241008_000917_2.png
+JP,日本,226,店内殻むき 活あわび,,店内现剥 活鲍鱼,握寿司,310,JPY,15,abalone,nigiri,,abalone|,226_5201_250327_8019.png
+JP,日本,227,漬け活〆真鯛わさびマヨ 香味野菜,,渍活缔真鲷 芥末蛋黄酱 配香菜,握寿司,400,JPY,19,"mayo,seabream",nigiri,"mayonnaisy,soysauce",mayo+seabream|,227_5202_260916_8080.png
+JP,日本,228,特大赤えび 頭付き,,特大红虾 带头,握寿司,280,JPY,13,shrimp,nigiri,,shrimp|,228_5203_250513_8006.png
+JP,日本,229,うなぎアボカドすしロール,,鳗鱼牛油果寿司卷,卷类,490,JPY,24,"avocado,eel",roll,,avocado+eel|roll,229_5204_250327_8031.png
+JP,日本,230,上えび天一本手巻,,上等炸虾天妇罗整条手卷,卷类,310,JPY,15,shrimp,roll,,shrimp|roll,230_5205_250327_8027.png
+JP,日本,231,厳選 天然本鮪赤身,Premium Lean Tuna Sushi,严选金枪鱼赤身 寿司,握寿司,310,JPY,15,tuna,nigiri,,tuna|,231_5206_250327_8002.png
+JP,日本,232,ふっくら煮穴子 江戸前煮詰めがけ,,松软煮星鳗 江户前煮酱,握寿司,440,JPY,21,anago,nigiri,,anago|,232_5207_250327_8014.png
+JP,日本,233,ポキ丼＋かけうどん＋茶碗蒸し,,波奇盖饭＋清汤乌冬＋茶碗蒸,套餐,900,JPY,43,,"chawanmushi,don,set,udon",,,233_5208_260916_3988_tp.png
+JP,日本,234,ポキ丼＋かけラーメン＋茶碗蒸し,,波奇盖饭＋清汤拉面＋茶碗蒸,套餐,900,JPY,43,,"chawanmushi,don,ramen,set",,,234_5209_260916_3989_tp.png
+JP,日本,235,まぐろカツ丼,,金枪鱼炸排盖饭,套餐,650,JPY,31,tuna,"don,set",,tuna|don,235_5210_260916_3990V2.png
+JP,日本,236,まぐろカツ丼＋茶碗蒸し,,金枪鱼炸排盖饭＋茶碗蒸,套餐,750,JPY,36,tuna,"chawanmushi,don,set",,tuna|chawanmushi+don,236_5211_260916_3991_tp.png
+JP,日本,237,まぐろカツ丼＋味噌汁,,金枪鱼炸排盖饭＋味噌汤,套餐,750,JPY,36,tuna,"don,misosoup,set,soup",sweet,tuna|don+misosoup+soup,237_5212_260916_3992_tp.png
+JP,日本,238,まぐろカツ丼＋赤だし,,金枪鱼炸排盖饭＋赤味噌汤,套餐,750,JPY,36,tuna,"don,misosoup,set",,tuna|don+misosoup,238_5213_260916_3993_tp.png
+JP,日本,239,まぐろカツ丼＋かけうどん,,金枪鱼炸排盖饭＋清汤乌冬,套餐,750,JPY,36,tuna,"don,set,udon",,tuna|don+udon,239_5214_260916_3994_tp.png
+JP,日本,240,まぐろカツ丼＋かけラーメン,,金枪鱼炸排盖饭＋清汤拉面,套餐,750,JPY,36,tuna,"don,ramen,set",,tuna|don+ramen,240_5215_260916_3995_tp.png
+JP,日本,241,まぐろカツ丼＋味噌汁＋茶碗蒸し,,金枪鱼炸排盖饭＋味噌汤＋茶碗蒸,套餐,850,JPY,41,tuna,"chawanmushi,don,misosoup,set,soup",sweet,tuna|chawanmushi+don+misosoup+soup,241_5216_260916_3996_tp.png
+JP,日本,242,まぐろカツ丼＋赤だし＋茶碗蒸し,,金枪鱼炸排盖饭＋赤味噌汤＋茶碗蒸,套餐,850,JPY,41,tuna,"chawanmushi,don,misosoup,set",,tuna|chawanmushi+don+misosoup,242_5217_260916_3997_tp.png
+JP,日本,243,まぐろカツ丼＋かけうどん＋茶碗蒸し,,金枪鱼炸排盖饭＋清汤乌冬＋茶碗蒸,套餐,850,JPY,41,tuna,"chawanmushi,don,set,udon",,tuna|chawanmushi+don+udon,243_5218_260916_3998_tp.png
+JP,日本,244,まぐろカツ丼＋かけラーメン＋茶碗蒸し,,金枪鱼炸排盖饭＋清汤拉面＋茶碗蒸,套餐,850,JPY,41,tuna,"chawanmushi,don,ramen,set",,tuna|chawanmushi+don+ramen,244_5219_260916_3999_tp.png
+JP,日本,245,上えび天にぎり,,上等炸虾天妇罗握寿司,握寿司,200,JPY,10,shrimp,nigiri,,shrimp|nigiri,245_5220_221001_2072.png
+JP,日本,246,えび天うどん,,炸虾天妇罗乌冬,面类,380,JPY,18,shrimp,udon,,shrimp|udon,246_5221_241002_919.png
+JP,日本,247,えび天にぎり,,炸虾天妇罗握寿司,握寿司,150,JPY,7,shrimp,nigiri,,shrimp|nigiri,247_5222_221116_419_2.png
+JP,日本,248,上えび天うどん,,上等炸虾天妇罗乌冬,面类,400,JPY,19,shrimp,udon,,shrimp|udon,248_5223_241002_2073.png
+JP,日本,249,ぷちローセット,,迷你手卷套餐,套餐,680,JPY,33,,set,,,249_5224_260916_2383.png
+JP,日本,250,クラシックプリン,Classic Pudding,经典布丁,甜点,250,JPY,12,,,,,250_5225_260916_3199.png
+JP,日本,251,わらび餅と大学芋のどっちも盛り,,蕨饼与拔丝红薯双拼,甜点,250,JPY,12,warabimochi,,,warabimochi|,251_5226_260916_0679_v2.png
+JP,日本,252,大学いも,Japanese Sweet Potato,拔丝红薯,甜点,150,JPY,7,potato,,sweet,potato|,252_5227_260916_0706.png
+JP,日本,253,京都峯嵐堂のわらびもち,,京都峯岚堂蕨饼,甜点,170,JPY,8,warabimochi,,,warabimochi|,253_5228_260916_0734.png
+JP,日本,254,生ビール ジョッキ,,生啤(大杯),饮料,610,JPY,29,,drink,,,254_5229_170301_981.png
+JP,日本,255,生ビール グラス,Draft Beer (glass),生啤 (200cc),饮料,450,JPY,22,,drink,,,255_5230_221209_982_3.png
+JP,日本,256,翠（SUI）,,翠 SUI 金苏打,饮料,420,JPY,20,,,,,256_5231_221001_3570.png
+JP,日本,257,レモンサワー,,柠檬酸酒,饮料,420,JPY,20,,,lemon,,257_5232_20240209_2193.png
+JP,日本,258,どんぶりポテト,,碗装薯条,副餐,410,JPY,20,"potato,yellowtail",,,potato+yellowtail|,258_5234_241002_3211.png
+JP,日本,259,店内仕込みのかき揚げ,,店内现制炸什锦,副餐,290,JPY,14,oyster,,fried,oyster|,259_5235_250327_8046.png
+JP,日本,260,スシロー海鮮巻き重ね(秋),,寿司郎海鲜卷叠(秋),卷类,180,JPY,9,,roll,,,260_5251_260916_805.png
+JP,日本,261,こだわりのシルキーミルクレープメルバ,,匠心丝滑千层可丽饼梅尔巴,甜点,300,JPY,14,,cake,,,261_5252_260916_733.png
+JP,日本,262,第2弾 ポムポムプリン コラボピック付き てりたま軍艦,,第2弹 布丁狗联名签 照烧玉子军舰,军舰,250,JPY,12,,gunkan,,,262_5277_261021_3936.png
+JP,日本,263,第2弾 ポムポムプリン コラボピック付き いくら包み,,第2弹 布丁狗联名签 鲑鱼子包,握寿司,280,JPY,13,roe,"nigiri,tsutsumi",,roe|tsutsumi,263_5278_261021_3935.png
+JP,日本,264,国産ほたて貝柱 1貫,,国产扇贝柱 一贯,握寿司,110,JPY,5,scallop,nigiri,,scallop|,264_5281_261028_4027.png
+JP,日本,265,漬け国産ほたて貝柱 柚子のせ 1貫,,渍国产扇贝柱 配柚子 一贯,握寿司,110,JPY,5,scallop,nigiri,"soysauce,yuzu",scallop|,265_5282_261028_4028.png
+JP,日本,266,漬け国産ほたて貝柱 マヨ炙り 1貫,,渍国产扇贝柱 蛋黄酱炙烤 一贯,握寿司,110,JPY,5,"mayo,scallop","aburi,nigiri","mayonnaisy,soysauce",mayo+scallop|aburi,266_5283_261028_4026.png
+JP,日本,267,長崎沖 天然本鮪ねぎとろ包み,,长崎海域 天然蓝鳍金枪鱼葱花泥包,握寿司,110,JPY,5,"onion,tuna","nigiri,tsutsumi",,onion+tuna|tsutsumi,267_5284_261028_2446.png
+JP,日本,268,大切りムラサキいか食べ比べ,,大切紫鱿鱼品尝对比,握寿司,110,JPY,5,squid,nigiri,,squid|,268_5285_261028_4029.png
+JP,日本,269,彩りいなり(まぐろユッケ・サーモンバジル),,彩色稻荷(金枪鱼拌生・三文鱼罗勒),握寿司,180,JPY,9,"inari,salmon,tuna",nigiri,basil,inari+salmon+tuna|,269_5287_261028_4024.png
+JP,日本,270,あったかフォンダンショコラ,,温热熔岩巧克力,甜点,350,JPY,17,,,,,270_5296_261028_5017.png
+JP,日本,271,国産 さんま,,国产秋刀鱼,握寿司,180,JPY,9,,nigiri,,,271_5298_260916_2407V2.png
+JP,日本,272,みそカツ風ロール,,味噌炸猪排风卷,卷类,200,JPY,10,,roll,sweet,,272_5299_260610_2867_2.png
+KR,韩国,1,참치 속살,まぐろ,金枪鱼,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"salmon,tuna",,,tuna|,001_000601.jpg
+KR,韩国,2,즈케 참치 속살,漬けまぐろ,渍金枪鱼,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"salmon,tuna",,soysauce,tuna|,002_000602.jpg
+KR,韩国,3,가다랑어 타다키 갈릭,かつおたたきガーリック,蒜香炙烤鲣鱼,鲔鱼/鲜鱼/鲑鱼,2200,KRW,11.2,"bonito,salmon,tuna",,garlic,bonito|,003_000605.jpg
+KR,韩国,4,가다랑어 타다키 시오레몬,かつおたたき塩レモン,盐柠檬炙烤鲣鱼,鲔鱼/鲜鱼/鲑鱼,2200,KRW,11.2,"bonito,salmon,tuna",,"lemon,salt",bonito|,004_001966.jpg
+KR,韩国,5,혼마구로 중뱃살,本まぐろ中とろ,本鲔中腹,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"salmon,tuna",,,tuna|,005_000128.jpg
+KR,韩国,6,혼마구로 대뱃살 아부리,本まぐろ大とろ炙り,炙烤本鲔大腹,鲔鱼/鲜鱼/鲑鱼,5000,KRW,25.5,"salmon,tuna",aburi,,tuna|aburi,006_000012.jpg
+KR,韩国,7,빈도로 타다키 시오다레,びんちょうたたき塩だれ,盐味酱炙烤长鳍鲔,鲔鱼/鲜鱼/鲑鱼,2200,KRW,11.2,"bonito,salmon,tuna",,salt,bonito+tuna|,007_002032.jpg
+KR,韩国,8,빈도로 타다키 시오레몬,びんちょうたたき塩レモン,盐柠檬炙烤长鳍鲔,鲔鱼/鲜鱼/鲑鱼,2200,KRW,11.2,"bonito,salmon,tuna",,"lemon,salt",bonito+tuna|,008_002273.jpg
+KR,韩国,9,빈도로 타다키 폰즈무즙,びんちょうたたきおろしポン酢,萝卜泥柚子醋炙烤长鳍鲔,鲔鱼/鲜鱼/鲑鱼,2200,KRW,11.2,"bonito,salmon,tuna",,,bonito+tuna|,009_002034.jpg
+KR,韩国,10,혼마구로 대뱃살,本まぐろ大とろ,本鲔大腹,鲔鱼/鲜鱼/鲑鱼,5000,KRW,25.5,"salmon,tuna",,,tuna|,010_000014.jpg
+KR,韩国,11,혼마구로 중뱃살 아부리 폰즈무즙,本まぐろ中とろ炙りおろしポン酢,萝卜泥柚子醋炙烤本鲔中腹,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"salmon,tuna",aburi,,tuna|aburi,011_002274.jpg
+KR,韩国,12,광어,ひらめ,比目鱼,鲔鱼/鲜鱼/鲑鱼,3900,KRW,19.9,"salmon,tuna",,,,012_002340.jpg
+KR,韩国,13,광어 묵은지,ひらめキムチ,泡菜比目鱼,鲔鱼/鲜鱼/鲑鱼,3900,KRW,19.9,"salmon,tuna",,,,013_002339.jpg
+KR,韩国,14,광어 지느러미,ひらめえんがわ,比目鱼鳍边,鲔鱼/鲜鱼/鲑鱼,3900,KRW,19.9,"engawa,salmon,tuna",,,engawa|,014_000036.jpg
+KR,韩国,15,도미,鯛,鲷鱼,鲔鱼/鲜鱼/鲑鱼,5000,KRW,25.5,"salmon,seabream,tuna",,,seabream|,015_000039.jpg
+KR,韩国,16,즈케 깨간장 도미,漬けごま鯛,芝麻渍鲷鱼,鲔鱼/鲜鱼/鲑鱼,5000,KRW,25.5,"salmon,seabream,tuna",,"sesame,soysauce",seabream|,016_000051.jpg
+KR,韩国,17,가자미,黒カレイ,黑鲽鱼,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"salmon,tuna",,,,017_002087.jpg
+KR,韩国,18,가자미 지느러미,カレイえんがわ,鲽鱼鳍边,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"engawa,salmon,tuna",,,engawa|,018_001104.jpg
+KR,韩国,19,가자미 지느러미 시오다레,カレイえんがわ塩だれ,盐味酱鲽鱼鳍边,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"engawa,salmon,tuna",,salt,engawa|,019_001182.jpg
+KR,韩国,20,가자미 아부리 안키모,黒カレイ炙りあん肝,炙烤黑鲽鱼配鮟鱇肝,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"salmon,tuna",aburi,,,020_002275.jpg
+KR,韩国,21,학꽁치,さより,针鱼,鲔鱼/鲜鱼/鲑鱼,2200,KRW,11.2,"salmon,tuna",,,,021_001161.jpg
+KR,韩国,22,학꽁치 (초생강),さより (ガリ),针鱼(姜片),鲔鱼/鲜鱼/鲑鱼,2200,KRW,11.2,"salmon,tuna",,,,022_001996.jpg
+KR,韩国,23,갈치 아부리 (초생강),太刀魚炙り (ガリ),炙烤带鱼(姜片),鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"salmon,tuna",aburi,,,023_002276.jpg
+KR,韩国,24,갈치 아부리 폰즈무즙,太刀魚炙りおろしポン酢,萝卜泥柚子醋炙烤带鱼,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"salmon,tuna",aburi,,,024_002277.jpg
+KR,韩国,25,성대,ほうぼう,鲂鮄,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"salmon,tuna",,,,025_002100.jpg
+KR,韩国,26,즈케 깨간장 성대,漬けごまほうぼう,芝麻渍鲂鮄,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"salmon,tuna",,"sesame,soysauce",,026_002101.jpg
+KR,韩国,27,은대구 아부리 시오레몬,銀鱈炙り塩レモン,盐柠檬炙烤银鳕鱼,鲔鱼/鲜鱼/鲑鱼,3900,KRW,19.9,"cod,salmon,tuna",aburi,"lemon,salt",cod|aburi,027_002103.jpg
+KR,韩国,28,은대구 아부리 폰즈무즙,銀鱈炙りおろしポン酢,萝卜泥柚子醋炙烤银鳕鱼,鲔鱼/鲜鱼/鲑鱼,3900,KRW,19.9,"cod,salmon,tuna",aburi,,cod|aburi,028_002104.jpg
+KR,韩国,29,고등어 아부리 (초생강),〆さば炙り (ガリ),炙烤醋渍鲭鱼(姜片),鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"mackerel,salmon,tuna",aburi,,mackerel|aburi,029_002281.jpg
+KR,韩国,30,고등어 아부리 폰즈무즙,〆さば炙りおろしポン酢,萝卜泥柚子醋炙烤醋渍鲭鱼,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"mackerel,salmon,tuna",aburi,,mackerel|aburi,030_002280.jpg
+KR,韩国,31,전갱이 (초생강),あじ（ガリ）,竹荚鱼(姜片),鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"horsemackerel,salmon,tuna",,,horsemackerel|,031_002178.jpg
+KR,韩国,32,즈케 깨간장 전갱이,漬けごまあじ,芝麻渍竹荚鱼,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"horsemackerel,salmon,tuna",,"sesame,soysauce",horsemackerel|,032_002179.jpg
+KR,韩国,33,금태 아부리 시오레몬,のどくろ炙り塩レモン,盐柠檬炙烤赤鯥,鲔鱼/鲜鱼/鲑鱼,5000,KRW,25.5,"salmon,tuna",aburi,"lemon,salt",,033_002232.jpg
+KR,韩国,34,금태 아부리 폰즈무즙,のどくろ炙りおろしポン酢,萝卜泥柚子醋炙烤赤鯥,鲔鱼/鲜鱼/鲑鱼,5000,KRW,25.5,"salmon,tuna",aburi,,,034_002233.jpg
+KR,韩国,35,아귀살 덴푸라 중화소스,あんこう天ぷら香味ソース,香味酱鮟鱇天妇罗,鲔鱼/鲜鱼/鲑鱼,2200,KRW,11.2,"anglerfish,salmon,tuna",tempura,,anglerfish|tempura,035_002296.jpg
+KR,韩国,36,아귀살 덴푸라 갈릭마요,あんこう天ぷらｶﾞｰﾘｯｸマヨ,蒜香蛋黄酱鮟鱇天妇罗,鲔鱼/鲜鱼/鲑鱼,2200,KRW,11.2,"anglerfish,mayo,salmon,tuna",tempura,"garlic,mayonnaisy",anglerfish+mayo|tempura,036_001975.jpg
+KR,韩国,37,생연어,生サーモン,生三文鱼,鲔鱼/鲜鱼/鲑鱼,3900,KRW,19.9,"salmon,tuna",,,salmon|,037_000600.jpg
+KR,韩国,38,즈케 연어,漬けサーモン,渍三文鱼,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"salmon,tuna",,soysauce,salmon|,038_000609.jpg
+KR,韩国,39,즈케 참깨 연어,ごま油漬けサーモン,香油渍三文鱼,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"salmon,tuna",,"sesame,soysauce",salmon|,039_000610.jpg
+KR,韩国,40,생연어 대뱃살,生サ-モン大とろ,生三文鱼大腹,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"salmon,tuna",,,salmon|,040_000698.jpg
+KR,韩国,41,연어 타르타르,サーモンタルタル,塔塔酱三文鱼,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"salmon,tuna",,tartar,salmon|,041_000613.jpg
+KR,韩国,42,연어 양파,サーモンオニオン,洋葱三文鱼,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"onion,salmon,tuna",,,onion+salmon|,042_000608.jpg
+KR,韩国,43,연어 아보카도,サーモンアボカド,牛油果三文鱼,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"avocado,salmon,tuna",,,avocado+salmon|,043_000129.jpg
+KR,韩国,44,구운 연어 뱃살,焼とろサーモン,炙烤肥三文鱼,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"salmon,tuna",,grilled,salmon|,044_000684.jpg
+KR,韩国,45,구운 연어 뱃살 치즈 바질 마요 아부리,焼きとろ サーモンチーズバジルマヨ炙り,炙烤肥三文鱼芝士罗勒蛋黄酱,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"cheese,mayo,salmon,tuna",aburi,"basil,cheesy,grilled,mayonnaisy",cheese+mayo+salmon|aburi,045_000611.jpg
+KR,韩国,46,구운 연어 뱃살 치즈 마요 아부리,焼きとろ サーモンチーズマヨ炙り,炙烤肥三文鱼芝士蛋黄酱,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"cheese,mayo,salmon,tuna",aburi,"cheesy,grilled,mayonnaisy",cheese+mayo+salmon|aburi,046_000614.jpg
+KR,韩国,47,구운 연어 뱃살  갈릭 치즈 마요 아부리,焼きとろ サーモンガーリックチーズマヨ炙り,炙烤肥三文鱼蒜香芝士蛋黄酱,鲔鱼/鲜鱼/鲑鱼,3200,KRW,16.3,"cheese,mayo,salmon,tuna",aburi,"cheesy,garlic,grilled,mayonnaisy",cheese+mayo+salmon|aburi,047_002282.jpg
+KR,韩国,48,훈제 연어 시오레몬,スモークサーモン塩レモン,盐柠檬烟熏三文鱼,鲔鱼/鲜鱼/鲑鱼,2200,KRW,11.2,"salmon,tuna",,"lemon,salt,smoked",salmon|,048_002283.jpg
+KR,韩国,49,훈제 연어 (초생강),スモークサーモン(ガリ),烟熏三文鱼(姜片),鲔鱼/鲜鱼/鲑鱼,2200,KRW,11.2,"salmon,tuna",,smoked,salmon|,049_002284.jpg
+KR,韩国,50,스페셜 생연어 아부리 시오레몬,特上生サーモン炙り塩レモン,盐柠檬炙烤特上生三文鱼,鲔鱼/鲜鱼/鲑鱼,5000,KRW,25.5,"salmon,tuna",aburi,"lemon,salt",salmon|aburi,050_001951.jpg
+KR,韩国,51,스페셜 생연어 아부리 시오다레,特上生サーモン炙り塩だれ,盐味酱炙烤特上生三文鱼,鲔鱼/鲜鱼/鲑鱼,5000,KRW,25.5,"salmon,tuna",aburi,salt,salmon|aburi,051_002285.jpg
+KR,韩国,52,생대하,赤えび,红虾,虾/贝/鱿鱼,2200,KRW,11.2,shrimp,,,shrimp|,052_000616.jpg
+KR,韩国,53,생대하 아부리,赤えび炙り,炙烤红虾,虾/贝/鱿鱼,2200,KRW,11.2,shrimp,aburi,,shrimp|aburi,053_000617.jpg
+KR,韩国,54,블랙타이거,ブラックタイガー,黑虎虾,虾/贝/鱿鱼,2200,KRW,11.2,"seabream,shrimp",,,seabream|,054_000072.jpg
+KR,韩国,55,초새우,すしえび,寿司虾,虾/贝/鱿鱼,2200,KRW,11.2,shrimp,,,shrimp|,055_000619.jpg
+KR,韩国,56,생새우,生えび,生虾,虾/贝/鱿鱼,3200,KRW,16.3,shrimp,,,shrimp|,056_000030.jpg
+KR,韩国,57,즈케 생새우,漬け生えび,渍生虾,虾/贝/鱿鱼,3200,KRW,16.3,shrimp,,soysauce,shrimp|,057_000047.jpg
+KR,韩国,58,단새우,甘えび,甜虾,虾/贝/鱿鱼,3200,KRW,16.3,shrimp,,sweet,shrimp|,058_000167.jpg
+KR,韩国,59,새우 아보카도,えびアボカド,牛油果虾,虾/贝/鱿鱼,2200,KRW,11.2,"avocado,shrimp",,,avocado+shrimp|,059_000623.jpg
+KR,韩国,60,새우 치즈 마요 아부리,えびチーズマヨ炙り,炙烤芝士蛋黄酱虾,虾/贝/鱿鱼,2200,KRW,11.2,"cheese,mayo,shrimp",aburi,"cheesy,mayonnaisy",cheese+mayo+shrimp|aburi,060_000620.jpg
+KR,韩国,61,새우 치즈 바질마요 아부리,えびチーズバジルマヨ炙り,炙烤芝士罗勒蛋黄酱虾,虾/贝/鱿鱼,2200,KRW,11.2,"cheese,mayo,shrimp",aburi,"basil,cheesy,mayonnaisy",cheese+mayo+shrimp|aburi,061_000622.jpg
+KR,韩国,62,새우 치즈 갈릭마요 아부리,えびチーズガーリックマヨ炙り,炙烤芝士蒜香蛋黄酱虾,虾/贝/鱿鱼,2200,KRW,11.2,"cheese,mayo,shrimp",aburi,"cheesy,garlic,mayonnaisy",cheese+mayo+shrimp|aburi,062_000621.jpg
+KR,韩国,63,새우 덴푸라 초밥,えび天ぷらにぎり,炸虾天妇罗握寿司,虾/贝/鱿鱼,3200,KRW,16.3,shrimp,"nigiri,tempura",,shrimp|nigiri+tempura,063_000624.jpg
+KR,韩国,64,코코넛 새우 타르타르,ココナッツエビタルタル,椰子塔塔酱虾,虾/贝/鱿鱼,2200,KRW,11.2,shrimp,,tartar,shrimp|,064_001617.jpg
+KR,韩国,65,게맛살 덴푸라 초밥,カニカマ天ぷらにぎり,蟹肉棒天妇罗握寿司,虾/贝/鱿鱼,2200,KRW,11.2,"crab,crabstick,shrimp","nigiri,tempura",,crab+crabstick|nigiri+tempura,065_000174.jpg
+KR,韩国,66,피조개,赤貝,赤贝,虾/贝/鱿鱼,2200,KRW,11.2,"arkshell,shrimp",,,arkshell|,066_001133.jpg
+KR,韩国,67,피조개 가츠오부시,赤貝かつお節,柴鱼片赤贝,虾/贝/鱿鱼,2200,KRW,11.2,"arkshell,bonito,shrimp",,,arkshell+bonito|,067_002287.jpg
+KR,韩国,68,찐전복,蒸しあわび,蒸鲍鱼,虾/贝/鱿鱼,3900,KRW,19.9,"abalone,shrimp",,,abalone|,068_000432.jpg
+KR,韩国,69,찐전복 버터 아부리,蒸し あわびバター炙り,黄油炙烤蒸鲍鱼,虾/贝/鱿鱼,3900,KRW,19.9,"abalone,shrimp",aburi,,abalone|aburi,069_000433.jpg
+KR,韩国,70,문어,たこ,章鱼,虾/贝/鱿鱼,2200,KRW,11.2,"octopus,shrimp",,,octopus|,070_000033.jpg
+KR,韩国,71,문어 버터 아부리,たこ バター炙り,黄油炙烤章鱼,虾/贝/鱿鱼,2200,KRW,11.2,"octopus,shrimp",aburi,,octopus|aburi,071_000034.jpg
+KR,韩国,72,가리비 아부리,ほたて炙り,炙烤帆立贝,虾/贝/鱿鱼,3200,KRW,16.3,"scallop,shrimp",aburi,,scallop|aburi,072_002290.jpg
+KR,韩国,73,가리비 버터 아부리,ほたてバター炙り,黄油炙烤帆立贝,虾/贝/鱿鱼,3200,KRW,16.3,"scallop,shrimp",aburi,,scallop|aburi,073_002291.jpg
+KR,韩国,74,키조개 버터 아부리,平貝バター炙り,黄油炙烤平贝,虾/贝/鱿鱼,3900,KRW,19.9,shrimp,aburi,,,074_000447.jpg
+KR,韩国,75,키조개 아부리 안키모,平貝炙りあん肝,炙烤平贝配鮟鱇肝,虾/贝/鱿鱼,3900,KRW,19.9,shrimp,aburi,,,075_002286.jpg
+KR,韩国,76,찐가리비,蒸し帆立,蒸帆立贝,虾/贝/鱿鱼,2200,KRW,11.2,"scallop,shrimp",,,scallop|,076_000628.jpg
+KR,韩国,77,참소라,にし貝,西贝,虾/贝/鱿鱼,2200,KRW,11.2,shrimp,,,,077_001110.jpg
+KR,韩国,78,굴 아부리 시오레몬,かき炙り塩レモン,盐柠檬炙烤牡蛎,虾/贝/鱿鱼,3900,KRW,19.9,"oyster,shrimp",aburi,"lemon,salt",oyster|aburi,078_002292.jpg
+KR,韩国,79,굴 버터 아부리,かきバター炙り,黄油炙烤牡蛎,虾/贝/鱿鱼,3900,KRW,19.9,"oyster,shrimp",aburi,,oyster|aburi,079_001114.jpg
+KR,韩国,80,생 한치다리,やりいか 生げそ,枪乌贼生鱿鱼须,虾/贝/鱿鱼,2200,KRW,11.2,"shrimp,squid",,,squid|,080_000634.jpg
+KR,韩国,81,생 한치다리 참깨,やりいか 生げそ ごま油,香油枪乌贼生鱿鱼须,虾/贝/鱿鱼,2200,KRW,11.2,"shrimp,squid",,sesame,squid|,081_000635.jpg
+KR,韩国,82,주꾸미 참깨,いいだこごま油,香油小章鱼,虾/贝/鱿鱼,2200,KRW,11.2,"octopus,shrimp",,sesame,octopus|,082_001146.jpg
+KR,韩国,83,오징어,まいか,真乌贼,虾/贝/鱿鱼,2200,KRW,11.2,"shrimp,squid",,,squid|,083_002003.jpg
+KR,韩国,84,오징어 시오레몬,まいか塩レモン,盐柠檬真乌贼,虾/贝/鱿鱼,2200,KRW,11.2,"shrimp,squid",,"lemon,salt",squid|,084_002004.jpg
+KR,韩国,85,백골뱅이,つぶ貝,螺贝,虾/贝/鱿鱼,2200,KRW,11.2,"shrimp,whelk",,,whelk|,085_002288.jpg
+KR,韩国,86,백골뱅이 아부리,つぶ貝炙り,炙烤螺贝,虾/贝/鱿鱼,2200,KRW,11.2,"shrimp,whelk",aburi,,whelk|aburi,086_002289.jpg
+KR,韩国,87,갑오징어 다리 덴푸라 초밥,甲いかげそ天ぷらにぎり,甲乌贼须天妇罗握寿司,虾/贝/鱿鱼,2200,KRW,11.2,"shrimp,squid","nigiri,tempura",,squid|nigiri+tempura,087_000052.jpg
+KR,韩国,88,장어,うなぎ,鳗鱼,肉类/其他,3200,KRW,16.3,eel,,,eel|,088_001067.jpg
+KR,韩国,89,장어 계란말이,うな玉,鳗鱼玉子,肉类/其他,3200,KRW,16.3,"eel,egg",,,eel+egg|,089_000198.jpg
+KR,韩国,90,후와토로 大아나고 시오레몬,ふわとろ大穴子塩レモン,盐柠檬软嫩大星鳗,肉类/其他,5000,KRW,25.5,anago,,"lemon,salt",anago|,090_002008.jpg
+KR,韩国,91,후와토로 大아나고 아마다레,ふわとろ大穴子甘だれ,甜酱软嫩大星鳗,肉类/其他,5000,KRW,25.5,anago,,sweet,anago|,091_002007.jpg
+KR,韩国,92,우삼겹 아부리,牛カルビ炙り,炙烤牛肋,肉类/其他,3200,KRW,16.3,beef,aburi,,beef|aburi,092_000639.jpg
+KR,韩国,93,우삼겹 아부리 묵은지,牛カルビ炙りキムチ,泡菜炙烤牛肋,肉类/其他,3200,KRW,16.3,beef,aburi,,beef|aburi,093_000471.jpg
+KR,韩国,94,우삼겹 아부리 새송이,牛カルビ炙りエリンギ,杏鲍菇炙烤牛肋,肉类/其他,3200,KRW,16.3,beef,aburi,,beef|aburi,094_000640.jpg
+KR,韩国,95,차슈 아부리,焼豚炙り,炙烤叉烧,肉类/其他,3200,KRW,16.3,pork,"aburi,drink",grilled,pork|aburi+drink,095_000076.jpg
+KR,韩国,96,항정살 아부리,豚とろ炙り,炙烤猪颈肉,肉类/其他,3200,KRW,16.3,pork,aburi,,pork|aburi,096_000138.jpg
+KR,韩国,97,항정살 아부리 묵은지,豚とろ炙りキムチ,泡菜炙烤猪颈肉,肉类/其他,3200,KRW,16.3,pork,aburi,,pork|aburi,097_000641.jpg
+KR,韩国,98,우설 아부리 시오레몬,牛タン炙り塩レモン,盐柠檬炙烤牛舌,肉类/其他,3900,KRW,19.9,beef,aburi,"lemon,salt",beef|aburi,098_002337.jpg
+KR,韩国,99,우설 아부리 갈릭,牛タン炙りガーリック,蒜香炙烤牛舌,肉类/其他,3900,KRW,19.9,beef,aburi,garlic,beef|aburi,099_002338.jpg
+KR,韩国,100,너비아니,プルコギハンバーグ,韩式烤肉汉堡排,肉类/其他,2200,KRW,11.2,,,,,100_000643.jpg
+KR,韩国,101,함바그 치즈 아부리,ハンバーグチーズ炙り,炙烤芝士汉堡排,肉类/其他,2200,KRW,11.2,cheese,aburi,cheesy,cheese|aburi,101_002009.jpg
+KR,韩国,102,유부 초밥,いなり,稻荷寿司,肉类/其他,2200,KRW,11.2,inari,,,inari|,102_000646.jpg
+KR,韩国,103,계란말이,たまご,玉子,肉类/其他,2200,KRW,11.2,egg,,,egg|,103_000636.jpg
+KR,韩国,104,계란말이 덴푸라 초밥,たまご天ぷらにぎり,玉子天妇罗握寿司,肉类/其他,2200,KRW,11.2,egg,"nigiri,tempura",,egg|nigiri+tempura,104_000637.jpg
+KR,韩国,105,스팸 계란말이,スパム玉子,午餐肉玉子,肉类/其他,3200,KRW,16.3,egg,,,egg|,105_000638.jpg
+KR,韩国,106,가지 튀김 초밥,揚げなすにぎり,炸茄子握寿司,肉类/其他,2200,KRW,11.2,seaweed,"nigiri,tempura",fried,seaweed|nigiri+tempura,106_000647.jpg
+KR,韩国,107,가지 튀김 중화소스 초밥,揚げなす香味ソースにぎり,香味酱炸茄子握寿司,肉类/其他,2200,KRW,11.2,seaweed,"nigiri,tempura",fried,seaweed|nigiri+tempura,107_002293.jpg
+KR,韩国,108,네기마구로 군함,ねぎまぐろ軍艦,葱金枪鱼军舰,军舰/卷类,2200,KRW,11.2,"onion,tuna","gunkan,roll",,onion+tuna|gunkan,108_000591.jpg
+KR,韩国,109,네기마구로 명란 군함,ねぎまぐろ たらこ軍艦,葱金枪鱼鳕鱼卵军舰,军舰/卷类,2200,KRW,11.2,"cod,onion,roe,tuna","gunkan,roll",,cod+onion+roe+tuna|gunkan,109_000593.jpg
+KR,韩国,110,네기마구로 이쿠라 군함,ねぎまぐろ いくら軍艦,葱金枪鱼鲑鱼卵军舰,军舰/卷类,3900,KRW,19.9,"onion,roe,tuna","gunkan,roll",,onion+roe+tuna|gunkan,110_000594.jpg
+KR,韩国,111,참치 단무지 군함,まぐたく軍艦,金枪鱼萝卜干军舰,军舰/卷类,2200,KRW,11.2,tuna,"gunkan,roll",,tuna|gunkan,111_000507.jpg
+KR,韩国,112,빈도로 갈릭 군함,びんちょうガーリック軍艦,蒜香长鳍鲔军舰,军舰/卷类,2200,KRW,11.2,tuna,"gunkan,roll",garlic,tuna|gunkan,112_002057.jpg
+KR,韩国,113,가다랑어 육회 군함,カツオ ユッケ,韩式生拌鲣鱼,军舰/卷类,2200,KRW,11.2,bonito,"gunkan,roll,sashimi",,bonito|gunkan+sashimi,113_000690.jpg
+KR,韩国,114,홍게 마요 군함,紅ズワイかにマヨ軍艦,红雪蟹蛋黄酱军舰,军舰/卷类,3200,KRW,16.3,"crab,mayo","gunkan,roll",mayonnaisy,crab+mayo|gunkan,114_000401.jpg
+KR,韩国,115,홍게 게장 군함,紅ズワイかにみそ軍艦,红雪蟹蟹味噌军舰,军舰/卷类,3200,KRW,16.3,crab,"gunkan,roll",sweet,crab|gunkan,115_000540.jpg
+KR,韩国,116,연어 이쿠라 군함,サーモンいくら軍艦,三文鱼鲑鱼卵军舰,军舰/卷类,3900,KRW,19.9,"roe,salmon","gunkan,roll",,roe+salmon|gunkan,116_000402.jpg
+KR,韩国,117,안키모 군함,あん肝 軍艦,鮟鱇肝军舰,军舰/卷类,3200,KRW,16.3,,"gunkan,roll",,,117_000407.jpg
+KR,韩国,118,게맛살 샐러드 군함,かに風サラダ軍艦,蟹肉棒沙拉军舰,军舰/卷类,2200,KRW,11.2,"crab,crabstick","gunkan,roll,salad",,crab+crabstick|gunkan+salad,118_000505.jpg
+KR,韩国,119,참치 샐러드 군함,ツナ サラダ軍艦,金枪鱼沙拉军舰,军舰/卷类,2200,KRW,11.2,tuna,"gunkan,roll,salad",,tuna|gunkan+salad,119_000649.jpg
+KR,韩国,120,콘 샐러드 군함,コーンサラダ軍艦,玉米沙拉军舰,军舰/卷类,2200,KRW,11.2,,"gunkan,roll,salad",,,120_000648.jpg
+KR,韩国,121,카라아게 군함,唐揚げ軍艦,炸鸡军舰,军舰/卷类,2200,KRW,11.2,"chicken,crab","gunkan,karaage,roll",fried,chicken+crab|gunkan+karaage,121_000592.jpg
+KR,韩国,122,연어 육회 군함,サーモンユッケ軍艦,三文鱼生拌军舰,军舰/卷类,3200,KRW,16.3,salmon,"gunkan,roll,sashimi",,salmon|gunkan+sashimi,122_000615.jpg
+KR,韩国,123,날치알 군함,とびこ軍艦,飞鱼卵军舰,军舰/卷类,2200,KRW,11.2,roe,"gunkan,roll",,roe|gunkan,123_000650.jpg
+KR,韩国,124,명란 마요 군함,たらこマヨ軍艦,鳕鱼卵蛋黄酱军舰,军舰/卷类,2200,KRW,11.2,"cod,mayo,roe","gunkan,roll",mayonnaisy,cod+mayo+roe|gunkan,124_000651.jpg
+KR,韩国,125,명란 쪽파 참기름 군함,たらこ ねぎごま油軍艦,香油葱鳕鱼卵军舰,军舰/卷类,2200,KRW,11.2,"cod,onion,roe","gunkan,roll",sesame,cod+onion+roe|gunkan,125_000652.jpg
+KR,韩国,126,낫또 쪽파 군함,納豆ねぎ軍艦,纳豆葱军舰,军舰/卷类,2200,KRW,11.2,"natto,onion","gunkan,roll",,natto+onion|gunkan,126_000653.jpg
+KR,韩国,127,타코 와사비 군함,たこわさび軍艦,山葵章鱼军舰,军舰/卷类,3200,KRW,16.3,octopus,"gunkan,roll",,octopus|gunkan,127_000535.jpg
+KR,韩国,128,즈케 타마고 군함,漬け玉子軍艦,渍玉子军舰,军舰/卷类,2200,KRW,11.2,egg,"gunkan,roll",soysauce,egg|gunkan,128_001511.jpg
+KR,韩国,129,장어 단무지 군함,うなぎたくあん軍艦,鳗鱼萝卜干军舰,军舰/卷类,2200,KRW,11.2,eel,"gunkan,roll",,eel|gunkan,129_002005.jpg
+KR,韩国,130,이쿠라 군함,いくら軍艦,鲑鱼卵军舰,军舰/卷类,5000,KRW,25.5,roe,"gunkan,roll",,roe|gunkan,130_001514.jpg
+KR,韩国,131,아카스새우 군함,赤須えび軍艦,赤须虾军舰,军舰/卷类,3200,KRW,16.3,shrimp,"gunkan,roll",,shrimp|gunkan,131_002336.jpg
+KR,韩国,132,가리비 후라이 타르타르 군함,ほたてフライタルタル軍艦,塔塔酱炸帆立贝军舰,军舰/卷类,2200,KRW,11.2,scallop,"gunkan,karaage,roll","fried,tartar",scallop|gunkan+karaage,132_002294.jpg
+KR,韩国,133,한우 고로케 군함,韓牛のコロッケ軍艦,韩牛可乐饼军舰,军舰/卷类,2200,KRW,11.2,beef,"gunkan,roll",,beef|gunkan,133_002295.jpg
+KR,韩国,134,텟카 마끼,鉄火巻,铁火卷,军舰/卷类,3200,KRW,16.3,,"gunkan,roll",,,134_000603.jpg
+KR,韩国,135,오이 마끼,きゅうり巻,黄瓜卷,军舰/卷类,2200,KRW,11.2,cucumber,"gunkan,roll",,cucumber|roll,135_000533.jpg
+KR,韩国,136,낫또 마끼,納豆巻,纳豆卷,军舰/卷类,2200,KRW,11.2,natto,"gunkan,roll",,natto|roll,136_000534.jpg
+KR,韩国,137,선어 데마끼,鮮魚手巻き,鲜鱼手卷,军舰/卷类,3200,KRW,16.3,,"gunkan,roll",,,137_000565.jpg
+KR,韩国,138,네기마구로 흑새치 데마끼,ねぎまぐろ黒カジキ手巻き,葱金枪鱼黑旗鱼手卷,军舰/卷类,3200,KRW,16.3,"onion,tuna","gunkan,roll",,onion+tuna|roll,138_002299.jpg
+KR,韩国,139,카이센 데마끼,海鮮手巻き,海鲜手卷,军舰/卷类,3200,KRW,16.3,,"gunkan,roll",,,139_002298.jpg
+KR,韩国,140,아카스새우 참깨 데마끼,赤須えび醤油ごま油手巻き,酱油香油赤须虾手卷,军舰/卷类,3200,KRW,16.3,shrimp,"gunkan,roll","sesame,soysauce",shrimp|roll,140_002297.jpg
+KR,韩国,141,게살 크런치 데마끼,カニコロッケ風手巻き,蟹肉可乐饼手卷,军舰/卷类,3200,KRW,16.3,crab,"gunkan,roll",,crab|roll,141_002300.jpg
+KR,韩国,142,소세지 데마끼,ソーセージ手巻き,香肠手卷,军舰/卷类,2200,KRW,11.2,,"gunkan,roll",,,142_001141.jpg
+KR,韩国,143,쉬림프 샐러드 데마끼,えびﾞｻﾗﾀﾞ手巻き,虾沙拉手卷,军舰/卷类,3200,KRW,16.3,shrimp,"gunkan,roll,salad",,shrimp|roll+salad,143_001142.jpg
+KR,韩国,144,새우 덴푸라 게맛살 샐러드 데마끼,えび天かに風サラダ手巻き,炸虾蟹肉棒沙拉手卷,军舰/卷类,2200,KRW,11.2,"crab,crabstick,shrimp","gunkan,roll,salad,tempura",,crab+crabstick+shrimp|roll+salad+tempura,144_002330.jpg
+KR,韩国,145,장어 계란 데마끼,うなたま手巻き,鳗鱼玉子手卷,军舰/卷类,3200,KRW,16.3,"eel,egg","gunkan,roll",,eel+egg|roll,145_002006.jpg
+KR,韩国,146,안심 후라이 데마끼,ヒレカツ手巻き,里脊猪排手卷,军舰/卷类,2200,KRW,11.2,,"gunkan,roll",,,146_002014.jpg
+KR,韩国,147,카이센 모나카,海鮮最中,海鲜最中,军舰/卷类,5000,KRW,25.5,,"gunkan,roll",,,147_002260.jpg
+KR,韩国,148,네기마구로 이쿠라 모나카,ねぎまぐろといくら最中,葱金枪鱼鲑鱼卵最中,军舰/卷类,5000,KRW,25.5,"onion,roe,tuna","gunkan,roll",,onion+roe+tuna|,148_002259.jpg
+KR,韩国,149,게살 크림 이쿠라 모나카,カニクリームといくら最中,蟹肉奶油鲑鱼卵最中,军舰/卷类,5000,KRW,25.5,"crab,roe","gunkan,roll",,crab+roe|,149_002258.jpg
+KR,韩国,150,프렌치 후라이,フライドポテト,炸薯条,副餐,2200,KRW,11.2,potato,karaage,fried,potato|karaage,150_000797.jpg
+KR,韩国,151,단호박 덴푸라,かぼちゃの天ぷら,南瓜天妇罗,副餐,2200,KRW,11.2,pumpkin,tempura,,pumpkin|tempura,151_000837.jpg
+KR,韩国,152,타코야끼,たこ焼き,章鱼烧,副餐,2200,KRW,11.2,octopus,,grilled,octopus|,152_000779.jpg
+KR,韩国,153,고구마 맛탕,大学いも,拔丝地瓜,副餐,2200,KRW,11.2,,,,,153_000705.jpg
+KR,韩国,154,아귀살 덴푸라,あんこう天ぷら,鮟鱇天妇罗,副餐,3500,KRW,17.9,anglerfish,tempura,,anglerfish|tempura,154_002301.jpg
+KR,韩国,155,안심 후라이,ヒレカツ,里脊猪排,副餐,3500,KRW,17.9,,,,,155_002021.jpg
+KR,韩国,156,한우 고로케,韓牛のコロッケ,韩牛可乐饼,副餐,3500,KRW,17.9,beef,,,beef|,156_002020.jpg
+KR,韩国,157,오징어 크리스피 튀김,いかのかりっと揚げ,酥炸鱿鱼,副餐,3500,KRW,17.9,"seaweed,squid",tempura,fried,seaweed+squid|tempura,157_002017.jpg
+KR,韩国,158,우엉 아게,ごぼう唐揚げ,炸牛蒡,副餐,3500,KRW,17.9,"chicken,crab",karaage,fried,chicken+crab|karaage,158_002302.jpg
+KR,韩国,159,모짜렐라 치즈 덴푸라,モッツアレラチーズ 天ぷら,马苏里拉芝士天妇罗,副餐,3200,KRW,16.3,cheese,tempura,cheesy,cheese|tempura,159_000780.jpg
+KR,韩国,160,카라아게（S）,唐揚げ（S）,炸鸡(S),副餐,3500,KRW,17.9,"chicken,crab",karaage,fried,chicken+crab|karaage,160_001959.jpg
+KR,韩国,161,카라아게 시오다레 (S),唐揚げ塩だれ（S）,盐味酱炸鸡(S),副餐,3500,KRW,17.9,"chicken,crab",karaage,"fried,salt",chicken+crab|karaage,161_001958.jpg
+KR,韩国,162,카라아게,唐揚げ,炸鸡,副餐,4900,KRW,25,"chicken,crab",karaage,fried,chicken+crab|karaage,162_000833.jpg
+KR,韩国,163,카라아게 시오다레,唐揚げ塩だれ,盐味酱炸鸡,副餐,4900,KRW,25,"chicken,crab",karaage,"fried,salt",chicken+crab|karaage,163_000835.jpg
+KR,韩国,164,스시로 모듬 덴푸라,スシロー天ぷら盛り合わせ,寿司郎天妇罗拼盘,副餐,4900,KRW,25,,"set,tempura",,,164_000732.jpg
+KR,韩国,165,새우 모듬 덴푸라,えび天ぷら盛り合わせ,炸虾天妇罗拼盘,副餐,4900,KRW,25,shrimp,"set,tempura",,shrimp|set+tempura,165_002018.jpg
+KR,韩国,166,가리비 모듬 덴푸라,ほたて天ぷら盛り合わせ,帆立贝天妇罗拼盘,副餐,4900,KRW,25,scallop,"set,tempura",,scallop|set+tempura,166_002303.jpg
+KR,韩国,167,굴 후라이,かきフライ,炸牡蛎,副餐,4900,KRW,25,oyster,karaage,fried,oyster|karaage,167_002145.jpg
+KR,韩国,168,스시로 샐러드,スシローサラダ,寿司郎沙拉,副餐,3200,KRW,16.3,,salad,,,168_002016.jpg
+KR,韩国,169,사시미(연어 선어 참치),刺身3種盛り,刺身三拼,副餐,6500,KRW,33.2,"salmon,tuna",sashimi,,salmon+tuna|sashimi,169_001923.jpg
+KR,韩国,170,계란찜,茶碗蒸し,茶碗蒸,副餐,3200,KRW,16.3,egg,chawanmushi,,egg|chawanmushi,170_000900.jpg
+KR,韩国,171,바지락 미소시루,あさり味噌汁,蛤蜊味噌汤,副餐,2200,KRW,11.2,,"misosoup,soup",sweet,,171_000943.jpg
+KR,韩国,172,파래 미소시루,あおさ味噌汁,海菜味噌汤,副餐,2200,KRW,11.2,onion,"misosoup,soup",sweet,onion|misosoup+soup,172_000944.jpg
+KR,韩国,173,미역 우동,わかめうどん,裙带菜乌冬面,副餐,3600,KRW,18.4,seaweed,udon,,seaweed|udon,173_000888.jpg
+KR,韩国,174,새우 덴푸라 우동,えび天ぷらうどん,炸虾天妇罗乌冬面,副餐,4500,KRW,23,shrimp,"tempura,udon",,shrimp|tempura+udon,174_000905.jpg
+KR,韩国,175,유부 우동,きつねうどん,豆皮乌冬面,副餐,4500,KRW,23,inari,udon,,inari|udon,175_000930.jpg
+KR,韩国,176,우엉 아게 우동,ごぼ唐揚げうどん,炸牛蒡乌冬面,副餐,4500,KRW,23,"chicken,crab","karaage,udon",fried,chicken+crab|karaage+udon,176_002304.jpg
+KR,韩国,177,새우 바질 크림 우동,えびバジルクリームうどん,罗勒奶油虾乌冬面,副餐,5400,KRW,27.5,shrimp,udon,basil,shrimp|udon,177_001925.jpg
+KR,韩国,178,풍미가득 명란 크림 우동,明太子クリームうどん,明太子奶油乌冬面,副餐,5400,KRW,27.5,roe,udon,,roe|udon,178_001927.jpg
+KR,韩国,179,돈코츠 라멘,豚骨ラーメン,豚骨拉面,副餐,5400,KRW,27.5,pork,ramen,,pork|ramen,179_000788.jpg
+KR,韩国,180,매콤 돈코츠 라멘,ぴり辛豚骨ラーメン,微辣豚骨拉面,副餐,5400,KRW,27.5,pork,ramen,spicy,pork|ramen,180_001905.jpg
+KR,韩国,181,장어 덮밥,うな丼,鳗鱼盖饭,副餐,11900,KRW,60.7,eel,don,,eel|don,181_002155.jpg
+KR,韩国,182,연어 포케,サーモンポキ,三文鱼波奇,副餐,8900,KRW,45.4,salmon,,,salmon|,182_002156.jpg
+KR,韩国,183,더블 연어 덮밥,ダブルサーモン丼,双份三文鱼盖饭,副餐,10900,KRW,55.6,salmon,don,,salmon|don,183_002157.jpg
+KR,韩国,184,미니 참치 돈부리,ミニねぎまぐろ丼,迷你葱金枪鱼盖饭,副餐,3500,KRW,17.9,"onion,tuna",don,,onion+tuna|don,184_002252.jpg
+KR,韩国,185,미니 장어 돈부리,ミニうなたま丼,迷你鳗鱼玉子盖饭,副餐,3500,KRW,17.9,eel,don,,eel|don,185_002254.jpg
+KR,韩国,186,미니 우삼겹 돈부리,ミニ牛丼,迷你牛盖饭,副餐,3500,KRW,17.9,beef,don,,beef|don,186_002251.jpg
+KR,韩国,187,바닐라 아이스크림,バニラアイスクリーム,香草冰淇淋,甜点/饮料,2200,KRW,11.2,,icecream,,,187_000700.jpg
+KR,韩国,188,쿠앤크 아이스크림,クッキー＆クリームアイスクリーム,曲奇奶油冰淇淋,甜点/饮料,2200,KRW,11.2,,icecream,,,188_000708.jpg
+KR,韩国,189,딸기 아이스크림,いちごアイスクリーム,草莓冰淇淋,甜点/饮料,2200,KRW,11.2,,icecream,,,189_000716.jpg
+KR,韩国,190,밀크 푸딩,ミルクプリン,牛奶布丁,甜点/饮料,2800,KRW,14.3,,,,,190_001703.jpg
+KR,韩国,191,애플망고 푸딩,アップルマンゴープリン,苹果芒果布丁,甜点/饮料,2800,KRW,14.3,mango,,,mango|,191_001704.jpg
+KR,韩国,192,딸기 푸딩,いちごプリン,草莓布丁,甜点/饮料,2800,KRW,14.3,,,,,192_001713.jpg
+KR,韩国,193,달콤한 커스타드 카탈라나,カタラーナ,加泰罗尼亚焦糖布丁,甜点/饮料,3900,KRW,19.9,cod,,sweet,cod|,193_001701.jpg
+KR,韩国,194,초코 크레이프 브륄레,チョコクレープブリュレ,巧克力可丽饼焦糖布丁,甜点/饮料,3900,KRW,19.9,yellowtail,,,yellowtail|,194_002026.jpg
+KR,韩国,195,군고구마 아이스,温ったが・さつまいもバニラアイス,热红薯香草冰淇淋,甜点/饮料,3900,KRW,19.9,,icecream,,,195_000838.jpg
+KR,韩国,196,티라미수,ティラミス,提拉米苏,甜点/饮料,3500,KRW,17.9,,,,,196_002089.jpg
+KR,韩国,197,후루츠 산도,フルーツサンド,水果三明治,甜点/饮料,3900,KRW,19.9,,,,,197_002305.jpg
+KR,韩国,198,바닐라 아이스 모나카,バニラアイス最中,香草冰淇淋最中,甜点/饮料,3900,KRW,19.9,,icecream,,,198_002306.jpg
+KR,韩国,199,바닐라 아이스 초코 모나카,バニラアイスチョコ最中,香草巧克力冰淇淋最中,甜点/饮料,3900,KRW,19.9,,icecream,,,199_002307.jpg
+KR,韩国,200,티라미수 파르페,ティラミスパフェ,提拉米苏芭菲,甜点/饮料,3700,KRW,18.9,onion,parfait,,onion|parfait,200_002027.jpg
+KR,韩国,201,딸기 밀크 푸딩 파르페,いちごミルクプリンパフェ,草莓牛奶布丁芭菲,甜点/饮料,3700,KRW,18.9,onion,parfait,,onion|parfait,201_001987.jpg
+KR,韩国,202,오레오 파르페,オレオパフェ,奥利奥芭菲,甜点/饮料,3700,KRW,18.9,onion,parfait,,onion|parfait,202_001985.jpg
+KR,韩国,203,탄산 음료 무제한,ソーダ飲料飲み放題,苏打饮料畅饮,甜点/饮料,2800,KRW,14.3,,drink,,,203_000965.jpg
+KR,韩国,204,애플망고 에이드,アップルマンゴーエイド,苹果芒果果饮,甜点/饮料,3900,KRW,19.9,mango,,,mango|,204_000979.jpg
+KR,韩国,205,청포도 에이드,マスカットエイド,麝香葡萄果饮,甜点/饮料,3900,KRW,19.9,,,,,205_000980.jpg
+KR,韩国,206,돈시몬 오렌지 주스,ドンシモン オレンジ ジュース,唐西门橙汁,甜点/饮料,2200,KRW,11.2,,drink,,,206_000947.jpg
+KR,韩国,207,칠성 사이다 (캔),サイダー,汽水,甜点/饮料,2200,KRW,11.2,,,,,207_000971.jpg
+KR,韩国,208,펩시 콜라 (캔),ペプシコーラ―,百事可乐,甜点/饮料,2200,KRW,11.2,,drink,,,208_000972.jpg
+KR,韩国,209,뽀로로 보리차,ポロロ 麦茶,波乐乐麦茶,甜点/饮料,1900,KRW,9.7,,drink,,,209_000946.jpg
+KR,韩国,210,콜라 가쿠빈 하이볼,ｺｰﾗ 角ﾊｲﾎﾞｰﾙ,可乐 角瓶高球,甜点/饮料,6000,KRW,30.6,,drink,,,210_001939.jpg
+KR,韩国,211,가쿠빈 하이볼,角ハイボール,角瓶高球,甜点/饮料,6000,KRW,30.6,,drink,,,211_000961.jpg
+KR,韩国,212,가쿠빈 하이볼 스위트,角ハイボール スウィート,角瓶高球(甜),甜点/饮料,6000,KRW,30.6,,drink,,,212_000962.jpg
+KR,韩国,213,카스 생맥주,Cass 生ビール,Cass 生啤,甜点/饮料,4500,KRW,23,,drink,,,213_001990.jpg
+KR,韩国,214,처음처럼,チョウムチョロム (焼酎),初饮烧酒,甜点/饮料,5000,KRW,25.5,,,grilled,,214_000994.jpg
+KR,韩国,215,좋은데이,チョウンデイ (焼酎),初饮烧酒,甜点/饮料,5000,KRW,25.5,,,grilled,,215_000959.jpg
+KR,韩国,216,청하,チョンハ(清河酒),清河酒,甜点/饮料,5000,KRW,25.5,,,,,216_000956.jpg
+KR,韩国,217,오니 사케,日本酒 鬼,日本酒 鬼,甜点/饮料,12000,KRW,61.2,,,,,217_000963.jpg
+SG,新加坡,1,Tuna,まぐろ,金枪鱼,握寿司,2.6,SGD,12.2,tuna,nigiri,,tuna|,
+SG,新加坡,2,Tuna Marinated in Soy Sauce,漬けまぐろ,酱油渍金枪鱼,握寿司,2.6,SGD,12.2,tuna,nigiri,soysauce,tuna|,
+SG,新加坡,3,Grilled Mackerel,炙りしめさば,烤鲭鱼,握寿司,2.6,SGD,12.2,mackerel,"aburi,nigiri",grilled,mackerel|aburi,
+SG,新加坡,4,Vinegared Mackerel,しめさば,醋渍鲭鱼,握寿司,2.6,SGD,12.2,mackerel,nigiri,,mackerel|,
+SG,新加坡,5,Ark Shell,あかがい,赤贝,握寿司,2.6,SGD,12.2,arkshell,nigiri,,arkshell|,
+SG,新加坡,6,Surf Clam,ほっきがい,北极贝,握寿司,2.6,SGD,12.2,surfclam,nigiri,,surfclam|,
+SG,新加坡,7,Surf Clam with Basil Lemon,ほっきがいバジルレモン,北极贝配罗勒柠檬,握寿司,2.6,SGD,12.2,surfclam,nigiri,"basil,lemon",surfclam|,
+SG,新加坡,8,Japanese Omelette,たまご,日式玉子烧,握寿司,2.6,SGD,12.2,egg,nigiri,,egg|,
+SG,新加坡,9,Maze Eggplant,なす,拌茄子,握寿司,2.6,SGD,12.2,,nigiri,,,
+SG,新加坡,10,Shrimp,えび,虾,握寿司,2.6,SGD,12.2,shrimp,nigiri,,shrimp|,
+SG,新加坡,11,Big Red Shrimp,あまえび,大红虾,握寿司,2.6,SGD,12.2,shrimp,nigiri,,shrimp|,
+SG,新加坡,12,Sweet Shrimp,甘えび,甜虾,握寿司,2.6,SGD,12.2,shrimp,nigiri,sweet,shrimp|,
+SG,新加坡,13,Swordfish,めかじき,剑鱼,握寿司,2.6,SGD,12.2,,nigiri,,,
+SG,新加坡,14,Whole Squid,いか,整只鱿鱼,握寿司,2.6,SGD,12.2,squid,nigiri,,squid|,
+SG,新加坡,15,Squid,いか,鱿鱼,握寿司,2.6,SGD,12.2,squid,nigiri,,squid|,
+SG,新加坡,16,Salt and Sesame Oil Squid,いかごま油,盐香油鱿鱼,握寿司,2.6,SGD,12.2,squid,nigiri,"salt,sesame",squid|,
+SG,新加坡,17,Salt and Sesame Oil Shrimp,えびごま油,盐香油虾,握寿司,2.6,SGD,12.2,shrimp,nigiri,"salt,sesame",shrimp|,
+SG,新加坡,18,Engawa (Fin),えんがわ,缘边,握寿司,2.6,SGD,12.2,engawa,nigiri,,engawa|,
+SG,新加坡,19,Aburi Soy Sauce,炙り醤油,炙烤酱油风味,握寿司,2.6,SGD,12.2,,"aburi,nigiri",soysauce,,
+SG,新加坡,20,Salmon,サーモン,三文鱼,握寿司,2.6,SGD,12.2,salmon,nigiri,,salmon|,
+SG,新加坡,21,Salmon Belly,ハラス,三文鱼腩,握寿司,2.6,SGD,12.2,salmon,nigiri,,salmon|,
+SG,新加坡,22,Onion Salmon,オニオンサーモン,洋葱三文鱼,握寿司,2.6,SGD,12.2,"onion,salmon",nigiri,,onion+salmon|,
+SG,新加坡,23,Grilled Salmon Belly,炙りサーモン,烤三文鱼腩,握寿司,2.6,SGD,12.2,salmon,"aburi,nigiri",grilled,salmon|aburi,
+SG,新加坡,24,Aburi Salt and Sauce Salmon Belly,炙り塩ダレサーモン,炙烤盐味酱汁三文鱼腩,握寿司,2.6,SGD,12.2,salmon,"aburi,nigiri",salt,salmon|aburi,
+SG,新加坡,25,Aburi Salt and Sauce Shrimp,炙り塩ダレえび,炙烤盐味酱汁虾,握寿司,2.6,SGD,12.2,shrimp,"aburi,nigiri",salt,shrimp|aburi,
+SG,新加坡,26,Crab Stick Tempura,かに天ぷら,蟹柳天妇罗,握寿司,2.6,SGD,12.2,"crab,crabstick","nigiri,tempura",fried,crab+crabstick|tempura,
+SG,新加坡,27,Pork Belly,豚バラ,猪五花,握寿司,2.6,SGD,12.2,pork,nigiri,,pork|,
+SG,新加坡,28,Pork Belly with Radish,豚バラ大根,萝卜炖猪肉,握寿司,2.6,SGD,12.2,pork,nigiri,,pork|,
+SG,新加坡,29,Sea Eel with Sweet Sauce,あなご,星鳗配甜酱,握寿司,2.6,SGD,12.2,"anago,eel",nigiri,sweet,anago+eel|,
+SG,新加坡,30,Japanese Octopus,たこ,日本章鱼,握寿司,2.6,SGD,12.2,octopus,nigiri,,octopus|,
+SG,新加坡,31,Inari,いなり,稻荷寿司,握寿司,2.6,SGD,12.2,inari,nigiri,,inari|,
+SG,新加坡,32,Energy Boost Inari,いなり（スタミナ）,元气稻荷,握寿司,2.6,SGD,12.2,inari,nigiri,,inari|,
+SG,新加坡,33,Salmon Ikura Wrap,サーモンいくら包み,三文鱼鲑鱼子包,握寿司,2.6,SGD,12.2,"roe,salmon","nigiri,tsutsumi",,roe+salmon|tsutsumi,
+SG,新加坡,34,Salmon Ikura Wrap with Onion,サーモンいくら包みオニオン,洋葱三文鱼鲑鱼子包,握寿司,2.6,SGD,12.2,"onion,roe,salmon","nigiri,tsutsumi",,onion+roe+salmon|tsutsumi,
+SG,新加坡,35,Boiled Mentaiko Mackerel Wrap,明太子しめさば包み,煮鲭鱼明太子包,握寿司,2.6,SGD,12.2,"mackerel,roe","nigiri,tsutsumi",,mackerel+roe|tsutsumi,
+SG,新加坡,36,Flying Fish Roe,とびっこ,飞鱼子,握寿司,2.6,SGD,12.2,roe,nigiri,,roe|,
+SG,新加坡,37,Tuna Salad,まぐろサラダ,金枪鱼沙拉,握寿司,2.6,SGD,12.2,tuna,"nigiri,salad",,tuna|salad,
+SG,新加坡,38,Salmon Salad,サーモンサラダ,三文鱼沙拉,握寿司,2.6,SGD,12.2,salmon,"nigiri,salad",,salmon|salad,
+SG,新加坡,39,Tokyo Salad,東京サラダ,东京沙拉,握寿司,2.6,SGD,12.2,,"nigiri,salad",,,
+SG,新加坡,40,Spicy Salmon,スパイシーサーモン,三文鱼香辣,握寿司,2.6,SGD,12.2,salmon,nigiri,spicy,salmon|,
+SG,新加坡,41,Cod Roe with Mayo,たらこマヨ,鳕鱼子蛋黄酱,握寿司,2.6,SGD,12.2,"cod,mayo,roe",nigiri,mayonnaisy,cod+mayo+roe|,
+SG,新加坡,42,Surf Clam Mayo Salad,ほっきがいサラダ,北极贝蛋黄酱沙拉,握寿司,2.6,SGD,12.2,"mayo,surfclam","nigiri,salad",mayonnaisy,mayo+surfclam|salad,
+SG,新加坡,43,Sweet Shrimp Gunkan,甘えび軍艦,甜虾军舰,握寿司,2.6,SGD,12.2,shrimp,"gunkan,nigiri",sweet,shrimp|gunkan,
+SG,新加坡,44,Corn Mayo,コーン,玉米蛋黄酱,握寿司,2.6,SGD,12.2,mayo,nigiri,mayonnaisy,mayo|,
+SG,新加坡,45,Minced Tuna Gunkan,ねぎとろ,金枪鱼碎军舰,握寿司,2.6,SGD,12.2,"onion,tuna","gunkan,nigiri",,onion+tuna|gunkan,
+SG,新加坡,46,Tuna Mayo Salad,まぐろサラダ軍艦,金枪鱼蛋黄酱沙拉,握寿司,2.6,SGD,12.2,"mayo,tuna","gunkan,nigiri,salad",mayonnaisy,mayo+tuna|gunkan+salad,
+SG,新加坡,47,Natto,納豆,纳豆,握寿司,2.6,SGD,12.2,natto,nigiri,,natto|,
+SG,新加坡,48,Crab Stick Salad,カニサラダ,蟹柳沙拉,握寿司,2.6,SGD,12.2,"crab,crabstick","nigiri,salad",,crab+crabstick|salad,
+SG,新加坡,49,Tuna Roll,鉄火巻,金枪鱼卷,握寿司,2.6,SGD,12.2,tuna,"nigiri,roll",,tuna|roll,
+SG,新加坡,50,Minced Tuna Roll,ねぎとろ巻,金枪鱼碎卷,握寿司,2.6,SGD,12.2,"onion,tuna","nigiri,roll",,onion+tuna|roll,
+SG,新加坡,51,Cucumber Roll,かっぱ巻,黄瓜卷,握寿司,2.6,SGD,12.2,cucumber,"nigiri,roll",,cucumber|roll,
+SG,新加坡,52,Big Cut Fresh Salmon,大切りサーモン,厚切鲜三文鱼,握寿司,3.2,SGD,15.4,salmon,nigiri,,salmon|,
+SG,新加坡,53,Albacore Tuna,びんちょう,长鳍金枪鱼,握寿司,3.2,SGD,15.4,tuna,nigiri,,tuna|,
+SG,新加坡,54,Shin Koji Tuna,新香巻き,新麹金枪鱼,握寿司,3.2,SGD,15.4,tuna,"nigiri,roll",,tuna|roll,
+SG,新加坡,55,Shin Koji Big Red Shrimp,新香えび,新麹大红虾,握寿司,3.2,SGD,15.4,shrimp,nigiri,,shrimp|,
+SG,新加坡,56,Salmon Avocado,サーモンアボカド,三文鱼牛油果,握寿司,3.2,SGD,15.4,"avocado,salmon",nigiri,,avocado+salmon|,
+SG,新加坡,57,Salmon Avocado Chunks,サーモンアボカドぶつ,三文鱼牛油果块,握寿司,3.2,SGD,15.4,"avocado,salmon",nigiri,,avocado+salmon|,
+SG,新加坡,58,Steamed Scallop,蒸しほたて,蒸扇贝,握寿司,3.2,SGD,15.4,scallop,nigiri,,scallop|,
+SG,新加坡,59,Steamed Scallop with Basil Lemon,蒸しほたてバジルレモン,蒸扇贝配罗勒柠檬,握寿司,3.2,SGD,15.4,scallop,nigiri,"basil,lemon",scallop|,
+SG,新加坡,60,Grilled Eel,うなぎ,烤鳗鱼,握寿司,3.2,SGD,15.4,eel,"aburi,nigiri",grilled,eel|aburi,
+SG,新加坡,61,Beef Cutlet,牛カツ,炸牛排,握寿司,3.2,SGD,15.4,beef,nigiri,,beef|,
+SG,新加坡,62,Aburi Salmon Cheese,炙りサーモンチーズ,炙烤三文鱼芝士,握寿司,3.2,SGD,15.4,"cheese,salmon","aburi,nigiri",cheesy,cheese+salmon|aburi,
+SG,新加坡,63,Aburi Shrimp Mayo Cheese,炙りえびマヨチーズ,炙烤虾蛋黄酱芝士,握寿司,3.2,SGD,15.4,"cheese,mayo,shrimp","aburi,nigiri","cheesy,mayonnaisy",cheese+mayo+shrimp|aburi,
+SG,新加坡,64,Aburi Salmon Basil Cheese,炙りサーモンバジルチーズ,炙烤三文鱼罗勒芝士,握寿司,3.2,SGD,15.4,"cheese,salmon","aburi,nigiri","basil,cheesy",cheese+salmon|aburi,
+SG,新加坡,65,Shrimp Tempura,エビ天,虾天妇罗,握寿司,3.2,SGD,15.4,shrimp,"nigiri,tempura",fried,shrimp|tempura,
+SG,新加坡,66,Fairy Mackerel Okhotsk,とろさば,鄂霍次克妖精鲭鱼,握寿司,3.2,SGD,15.4,mackerel,nigiri,,mackerel|,
+SG,新加坡,67,Chicken Meat Ball,つくね,鸡肉丸,握寿司,3.2,SGD,15.4,chicken,nigiri,,chicken|,
+SG,新加坡,68,Crab Butter,かにバター,蟹肉黄油烧,握寿司,3.2,SGD,15.4,crab,nigiri,,crab|,
+SG,新加坡,69,Aburi Shrimp Cheese,炙りえびチーズ,炙烤虾芝士,握寿司,3.2,SGD,15.4,"cheese,shrimp","aburi,nigiri",cheesy,cheese+shrimp|aburi,
+SG,新加坡,70,Aburi Shrimp Mayo,炙りえびマヨ,炙烤虾蛋黄酱,握寿司,3.2,SGD,15.4,"mayo,shrimp","aburi,nigiri",mayonnaisy,mayo+shrimp|aburi,
+SG,新加坡,71,Aburi Shrimp Basil Choco,炙りえびバジルチョコ,炙烤虾罗勒巧克力,握寿司,3.2,SGD,15.4,shrimp,"aburi,nigiri",basil,shrimp|aburi,
+SG,新加坡,72,Aburi Shrimp Basil Cheese,炙りえびバジルチーズ,炙烤虾罗勒芝士,握寿司,3.2,SGD,15.4,"cheese,shrimp","aburi,nigiri","basil,cheesy",cheese+shrimp|aburi,
+SG,新加坡,73,Otoro Fatty Tuna,大とろ,大腹金枪鱼腩,握寿司,5.2,SGD,26,tuna,nigiri,,tuna|,
+SG,新加坡,74,Hon-Maguro Fatty Tuna,本まぐろ大とろ,本金枪鱼腩,握寿司,5.2,SGD,26,tuna,nigiri,,tuna|,
+SG,新加坡,75,Fresh Red Shrimp,生えび,鲜红虾,握寿司,5.2,SGD,26,shrimp,nigiri,,shrimp|,
+SG,新加坡,76,Salmon Roe Gunkan,いくら軍艦,鲑鱼子军舰,握寿司,5.2,SGD,26,"roe,salmon","gunkan,nigiri",,roe+salmon|gunkan,
+SG,新加坡,77,Jumbo Scallop,ジャンボほたて,巨型扇贝,握寿司,5.2,SGD,26,scallop,nigiri,,scallop|,
+SG,新加坡,78,Jumbo Scallop with Basil Lemon,ジャンボほたてバジルレモン,巨型扇贝配罗勒柠檬,握寿司,5.2,SGD,26,scallop,nigiri,"basil,lemon",scallop|,
+SG,新加坡,79,Big Cut Grilled Eel,大うなぎ,厚切烤鳗鱼,握寿司,5.2,SGD,26,eel,"aburi,nigiri",grilled,eel|aburi,
+SG,新加坡,80,Broiled Kurobuta Pork Nigiri,黒豚炙り,炙烤黑猪握寿司,握寿司,5.2,SGD,26,pork,"aburi,nigiri",,pork|aburi+nigiri,
+SG,新加坡,81,Salmon Avocado Roll,サーモンアボカドロール,三文鱼牛油果卷,握寿司,5.2,SGD,26,"avocado,salmon","nigiri,roll",,avocado+salmon|roll,
+SG,新加坡,82,Unagi Avocado Roll,うなぎアボカドロール,鳗鱼牛油果卷,握寿司,5.2,SGD,26,"avocado,eel","nigiri,roll",,avocado+eel|roll,
+SG,新加坡,83,Premium Beef Nigiri,プレミアムビーフ,严选牛肉握寿司,握寿司,5.2,SGD,26,beef,nigiri,,beef|nigiri,
+SG,新加坡,84,Broiled Mentaiko Okhotsk,炙り明太子とろさば,炙烤鄂霍次克明太子,握寿司,5.2,SGD,26,"mackerel,roe","aburi,nigiri",,mackerel+roe|aburi,
+SG,新加坡,85,Ikura Roe Wrap,いくら包み,鲑鱼子包,握寿司,5.2,SGD,26,roe,"nigiri,tsutsumi",,roe|tsutsumi,
+SG,新加坡,86,Crab Mentaiko,かに明太子,蟹肉明太子,握寿司,5.2,SGD,26,"crab,roe",nigiri,,crab+roe|,
+SG,新加坡,87,Crab Butter and Crab Meat,かにバターかに身,蟹肉黄油烧,握寿司,5.2,SGD,26,crab,nigiri,,crab|,
+SG,新加坡,88,Chicken Karaage,鶏の唐揚げ,炸鸡块,副餐,5.3,SGD,26.5,chicken,karaage,fried,chicken|karaage,
+SG,新加坡,89,Okonomi Sauce Karaage,のり塩からあげ,御好烧酱炸鸡块,副餐,6.1,SGD,30.7,"chicken,seaweed",karaage,"fried,salt",chicken+seaweed|karaage,
+SG,新加坡,90,Sweet Potato Tempura,さつまいも天ぷら,红薯天妇罗,副餐,4.1,SGD,20.1,potato,tempura,"fried,sweet",potato|tempura,
+SG,新加坡,91,Takoyaki,たこ焼き,章鱼烧,副餐,3.8,SGD,18.6,octopus,,grilled,octopus|,
+SG,新加坡,92,French Fries,フライドポテト,薯条,副餐,3.1,SGD,14.8,potato,karaage,fried,potato|karaage,
+SG,新加坡,93,Maguro Dash Broth Ramen with Egg,まぐろだし醤油ラーメン（玉子あり）,金枪鱼汤底拉面配鸡蛋,面类,6.6,SGD,33.4,"egg,tuna",ramen,soysauce,egg+tuna|ramen,
+SG,新加坡,94,Wishout Egg,（玉子なし）,不含鸡蛋,面类,6.6,SGD,29.7,egg,,,egg|,
+SG,新加坡,95,Hokkai Ramen with Egg,北海道ラーメン（玉子あり）,北海拉面配鸡蛋,面类,9.4,SGD,47.2,egg,ramen,,egg|ramen,
+SG,新加坡,96,Wishout Egg,（玉子なし）,不含鸡蛋,面类,7.1,SGD,36,egg,,,egg|,
+SG,新加坡,97,Rich Kotteri Ramen with Egg,濃厚こってりラーメン（玉子あり）,浓郁浓厚拉面配鸡蛋,面类,10.2,SGD,53.5,egg,ramen,,egg|ramen,
+SG,新加坡,98,Wishout Egg,（玉子なし）,不含鸡蛋,面类,7.6,SGD,38.7,egg,,,egg|,
+SG,新加坡,99,Extra Rich Kotteri Ramen with Egg,超濃厚こってりラーメン（玉子あり）,超浓郁浓厚拉面配鸡蛋,面类,9.9,SGD,50.9,egg,ramen,,egg|ramen,
+SG,新加坡,100,Wishout Egg,（玉子なし）,不含鸡蛋,面类,7.7,SGD,36,egg,,,egg|,
+SG,新加坡,101,Beef Udon,肉うどん,牛肉乌冬面,面类,6.6,SGD,36.6,beef,udon,,beef|udon,
+SG,新加坡,102,Shrimp Tempura Udon,えび天うどん,炸虾天妇罗乌冬面,面类,6.6,SGD,35,shrimp,"tempura,udon",fried,shrimp|tempura+udon,
+SG,新加坡,103,Kitsune Udon,きつねうどん,豆皮乌冬面,面类,6.6,SGD,33.4,inari,udon,,inari|udon,
+SG,新加坡,104,Clam Miso Soup,あさりの味噌汁,蛤蜊味噌汤,汤类,3.1,SGD,14.8,,"misosoup,soup",sweet,,
+SG,新加坡,105,Seaweed Miso Soup,あおさの味噌汁,海苔味噌汤,汤类,3.1,SGD,14.8,seaweed,"misosoup,soup",sweet,seaweed|misosoup+soup,
+SG,新加坡,106,Assorted Sashimi,刺身盛り合わせ,刺身拼盘,刺身,10.1,SGD,52.5,,"sashimi,set",,,
+SG,新加坡,107,Fresh Salmon Sashimi,サーモン刺身,鲜三文鱼刺身,刺身,5.3,SGD,26.5,salmon,sashimi,,salmon|sashimi,
+SG,新加坡,108,Premium Triple Tuna Plate,まぐろ盛り合わせ,严选金枪鱼三品拼盘,刺身,10.2,SGD,54.6,tuna,"sashimi,set",,tuna|set,
+SG,新加坡,109,Tuna and Aburi Salmon Sashimi,まぐろと炙りサーモン刺身,金枪鱼与炙烤三文鱼刺身,刺身,9.6,SGD,46.6,"salmon,tuna","aburi,sashimi",,salmon+tuna|aburi+sashimi,
+SG,新加坡,110,Big Red Shrimp Sashimi,ジャンボ赤えび刺身,红虾刺身,刺身,6.1,SGD,30.7,shrimp,sashimi,,shrimp|sashimi,
+SG,新加坡,111,Fresh Yellowtail and Scallop Sashimi,はまちとほたて刺身,鲜油甘鱼扇贝刺身,刺身,6.9,SGD,35.5,"scallop,yellowtail",sashimi,,scallop+yellowtail|sashimi,
+SG,新加坡,112,Chawanmushi,茶碗蒸し,茶碗蒸,副餐,3.8,SGD,18.6,,chawanmushi,,,
+SG,新加坡,113,Edamame,枝豆,毛豆,副餐,2.8,SGD,12.7,edamame,,,edamame|,
+SG,新加坡,114,In-house Kaisen Potato Salad,店内はんぺん入り海鮮ポテトサラダ,店内自制海鲜土豆沙拉,副餐,3.8,SGD,20.1,potato,salad,,potato|salad,
+SG,新加坡,115,Matcha Warabi Mochi,抹茶わらび餅,抹茶蕨饼,甜点,4.6,SGD,25.4,"matcha,warabimochi",,,matcha+warabimochi|,
+SG,新加坡,116,Mitarashi Mochi,みたらし団子,御手洗团子,甜点,4.8,SGD,23.8,cod,,,cod|,
+SG,新加坡,117,Mango Shaved Ice,マンゴーかき氷,芒果刨冰,甜点,4.8,SGD,25.4,"mango,oyster",,,mango+oyster|,
+SG,新加坡,118,Mango Shaved Ice with Soft Serve,マンゴーかき氷ソフトクリーム添え,芒果刨冰配软冰淇淋,甜点,5.8,SGD,30.7,"mango,oyster",icecream,,mango+oyster|icecream,
+SG,新加坡,119,Soft Serve,ソフトクリーム,软冰淇淋,甜点,3.5,SGD,15.9,,icecream,,,
+SG,新加坡,120,Soft Serve with Mango Sauce,ソフトクリームマンゴーソース,软冰淇淋配芒果酱,甜点,4.3,SGD,21.2,mango,icecream,,mango|icecream,
+SG,新加坡,121,Soft Serve with Strawberry Sauce,ソフトクリームストロベリーソース,软冰淇淋配草莓酱,甜点,4.3,SGD,21.2,,icecream,,,
+SG,新加坡,122,Matcha WarabiMochi Parfait,抹茶わらび餅パフェ,抹茶蕨饼芭菲,甜点,6.8,SGD,34.4,"matcha,warabimochi",parfait,,matcha+warabimochi|parfait,
+SG,新加坡,123,Macaron Parfait,マカロンパフェ,马卡龙芭菲,甜点,6.8,SGD,34.4,,parfait,,,
+SG,新加坡,124,Chocolate Cake Riche,ショコラケーキリッチ,浓郁巧克力蛋糕,甜点,5.8,SGD,28.1,,cake,,,
+SG,新加坡,125,Hokkaido Milk Cheese Cake,北海道ミルクチーズケーキ,北海道牛奶芝士蛋糕,甜点,4.6,SGD,26,cheese,cake,cheesy,cheese|cake,
+SG,新加坡,126,Caramel Milk Crepe Cake,キャラメルミルクレープケーキ,焦糖牛奶千层可丽饼,甜点,4.6,SGD,26,,cake,,,
+SG,新加坡,127,Milk Crepe Mille Merba,ミルクレープメルバ,千层可丽饼梅尔巴,甜点,5.3,SGD,26,,cake,,,
+SG,新加坡,128,Orange Juice,オレンジジュース,橙汁,饮料,2.6,SGD,13.3,,drink,,,
+SG,新加坡,129,Apple Juice,アップルジュース,苹果汁,饮料,2.6,SGD,13.3,,drink,,,
+SG,新加坡,130,KAGOME Carrot and Cape,カゴメ人参とキャベツ,KAGOME 胡萝卜果蔬汁,饮料,3.5,SGD,18.6,,,,,
+SG,新加坡,131,Yuzu Juice,ゆずジュース,柚子汁,饮料,2.8,SGD,14.8,,drink,yuzu,,
+SG,新加坡,132,Lemon Sour,レモンサワー,柠檬酸酒,饮料,6.1,SGD,31.8,,,lemon,,
+SG,新加坡,133,Dai Shogun Daiginjo 45,大吟醸 将軍45,大将大吟酿 45,饮料,65,SGD,344.5,,,,,
+SG,新加坡,134,Premium Malted,プレミアムモルツ,特级麦芽饮,饮料,8.8,SGD,46.6,,,,,
+SG,新加坡,135,Kaku Highball,角ハイボール,角瓶高球,饮料,6.8,SGD,36,,drink,,,
+SG,新加坡,136,Hakushika Junmai (180ml),白鹿純米 (180ml),白鹿纯米清酒（180ml）,饮料,9.9,SGD,52.5,,,,,
+MY,马来西亚,1,Maguro,,金枪鱼,握寿司,5.8,MYR,9.7,tuna,nigiri,,tuna|,
+MY,马来西亚,2,Maguro with Soy Sauce,,金枪鱼配酱油,握寿司,5.8,MYR,9.7,tuna,nigiri,soysauce,tuna|,
+MY,马来西亚,3,Fresh Salmon,,鲜三文鱼,握寿司,5.8,MYR,9.7,salmon,nigiri,,salmon|,
+MY,马来西亚,4,Salmon with Onion,,洋葱三文鱼,握寿司,5.8,MYR,9.7,"onion,salmon",nigiri,,onion+salmon|,
+MY,马来西亚,5,Broiled Salmon Belly,,炙烤三文鱼腩,握寿司,5.8,MYR,9.7,salmon,"aburi,nigiri",,salmon|aburi,
+MY,马来西亚,6,Broiled Salmon Belly with Grated Radish,,炙烤三文鱼腩配白萝卜泥,握寿司,5.8,MYR,9.7,salmon,"aburi,nigiri",,salmon|aburi,
+MY,马来西亚,7,Aburi Salmon Belly with Cheese,,炙烤三文鱼腩配芝士,握寿司,5.8,MYR,9.7,"cheese,salmon","aburi,nigiri",cheesy,cheese+salmon|aburi,
+MY,马来西亚,8,Horse Mackerel (Aji) with Green Onion & Ginger,,葱花生姜竹荚鱼,握寿司,5.8,MYR,9.7,"horsemackerel,mackerel,onion",nigiri,,horsemackerel+mackerel+onion|,
+MY,马来西亚,9,Horse Mackerel (Aji),,竹荚鱼,握寿司,5.8,MYR,9.7,"horsemackerel,mackerel",nigiri,,horsemackerel+mackerel|,
+MY,马来西亚,10,Vinegared Sardine (Iwashi) with Onion & Ginger,,洋葱生姜醋渍沙丁鱼,握寿司,5.8,MYR,9.7,"onion,sardine",nigiri,,onion+sardine|,
+MY,马来西亚,11,Vinegared Sardine with Green Onion,,葱花醋渍沙丁鱼,握寿司,5.8,MYR,9.7,"onion,sardine",nigiri,,onion+sardine|,
+MY,马来西亚,12,Vinegared Mackerel (Iwashi),,醋渍沙丁鱼,握寿司,5.8,MYR,9.7,"mackerel,sardine",nigiri,,mackerel+sardine|,
+MY,马来西亚,13,Vinegared Mackerel (Iwashi) with Green Onion,,醋渍沙丁鱼配葱花,握寿司,5.8,MYR,9.7,"mackerel,onion,sardine",nigiri,,mackerel+onion+sardine|,
+MY,马来西亚,14,Thick Cut Grilled Mackerel,,厚切烤鲭鱼,握寿司,5.8,MYR,9.7,mackerel,"aburi,nigiri",grilled,mackerel|aburi,
+MY,马来西亚,15,Aburi Red Shrimp with Salt & Lemon,,炙烤红虾配盐柠檬,握寿司,5.8,MYR,9.7,shrimp,"aburi,nigiri","lemon,salt",shrimp|aburi,
+MY,马来西亚,16,Red Shrimp,,红虾,握寿司,5.8,MYR,9.7,shrimp,nigiri,,shrimp|,
+MY,马来西亚,17,Raw Shrimp,,生虾,握寿司,5.8,MYR,9.7,shrimp,nigiri,,shrimp|,
+MY,马来西亚,18,Shrimp,,虾,握寿司,5.8,MYR,9.7,shrimp,nigiri,,shrimp|,
+MY,马来西亚,19,Shrimp with Avocado,,虾配牛油果,握寿司,5.8,MYR,9.7,"avocado,shrimp",nigiri,,avocado+shrimp|,
+MY,马来西亚,20,Aburi Shrimp with Cheese,,炙烤虾配芝士,握寿司,5.8,MYR,9.7,"cheese,shrimp","aburi,nigiri",cheesy,cheese+shrimp|aburi,
+MY,马来西亚,21,Squid with Salt and Lemon,,盐柠檬鱿鱼,握寿司,5.8,MYR,9.7,squid,nigiri,"lemon,salt",squid|,
+MY,马来西亚,22,Squid,,鱿鱼,握寿司,5.8,MYR,9.7,squid,nigiri,,squid|,
+MY,马来西亚,23,White Japanese Cockle,,日本白鸟贝,握寿司,5.8,MYR,9.7,,nigiri,,,
+MY,马来西亚,24,Steamed Surf Clam,,蒸北极贝,饮料,5.8,MYR,9.7,surfclam,,,surfclam|,
+MY,马来西亚,25,Yakiniku Beef (Kalbi),,烤肉牛肋肉,握寿司,5.8,MYR,9.7,beef,nigiri,,beef|,
+MY,马来西亚,26,Yakiniku Beef (Kalbi) with Cheese,,烤肉牛肋肉配芝士,握寿司,5.8,MYR,9.7,"beef,cheese",nigiri,cheesy,beef+cheese|,
+MY,马来西亚,27,Grilled Chicken,,烤鸡肉,握寿司,5.8,MYR,9.7,chicken,"aburi,nigiri",grilled,chicken|aburi,
+MY,马来西亚,28,Grilled Chicken with Cheese,,芝士烤鸡肉,握寿司,5.8,MYR,9.7,"cheese,chicken","aburi,nigiri","cheesy,grilled",cheese+chicken|aburi,
+MY,马来西亚,29,Beef Patty with Cheese,,芝士汉堡排,握寿司,5.8,MYR,9.7,"beef,cheese",nigiri,cheesy,beef+cheese|,
+MY,马来西亚,30,Tamago,,玉子烧,握寿司,5.8,MYR,9.7,egg,nigiri,,egg|,
+MY,马来西亚,31,Aburi Tamago with Cheese,,炙烤玉子烧配芝士,握寿司,5.8,MYR,9.7,"cheese,egg","aburi,nigiri",cheesy,cheese+egg|aburi,
+MY,马来西亚,32,Crab Stick Mayo,,蟹柳蛋黄酱,握寿司,5.8,MYR,9.7,"crab,crabstick,mayo",nigiri,mayonnaisy,crab+crabstick+mayo|,
+MY,马来西亚,33,Shrimp Tempura,,虾天妇罗,副餐,5.8,MYR,9.7,shrimp,tempura,fried,shrimp|tempura,
+MY,马来西亚,34,Crab Stick Tempura,,蟹柳天妇罗,副餐,5.8,MYR,9.7,"crab,crabstick",tempura,fried,crab+crabstick|tempura,
+MY,马来西亚,35,Inari,,稻荷寿司,握寿司,5.8,MYR,9.7,inari,nigiri,,inari|,
+MY,马来西亚,36,Tuna with Pickled Radish Inari,,腌萝卜金枪鱼稻荷,握寿司,5.8,MYR,9.7,"inari,tuna",nigiri,,inari+tuna|,
+MY,马来西亚,37,Tuna with Green Onion Gunkan,,葱花金枪鱼军舰,军舰,5.8,MYR,9.7,"onion,tuna",gunkan,,onion+tuna|gunkan,
+MY,马来西亚,38,Tuna with Pickled Radish Gunkan,,腌萝卜金枪鱼军舰,军舰,5.8,MYR,9.7,tuna,gunkan,,tuna|gunkan,
+MY,马来西亚,39,Sweet Shrimp Gunkan,,甜虾军舰,军舰,5.8,MYR,9.7,shrimp,gunkan,sweet,shrimp|gunkan,
+MY,马来西亚,40,Tako-Wasabi Gunkan,,章鱼芥末军舰,军舰,5.8,MYR,9.7,octopus,gunkan,,octopus|gunkan,
+MY,马来西亚,41,Beef Meatball Gunkan,,牛肉丸军舰,军舰,5.8,MYR,9.7,beef,gunkan,,beef|gunkan,
+MY,马来西亚,42,Crab Mayo Salad Gunkan,,蟹肉蛋黄酱沙拉军舰,军舰,5.8,MYR,9.7,"crab,mayo","gunkan,salad",mayonnaisy,crab+mayo|gunkan+salad,
+MY,马来西亚,43,Tuna Mayo Salad Gunkan,,金枪鱼蛋黄酱沙拉军舰,军舰,5.8,MYR,9.7,"mayo,tuna","gunkan,salad",mayonnaisy,mayo+tuna|gunkan+salad,
+MY,马来西亚,44,Corn Mayo Salad Gunkan,,玉米蛋黄酱沙拉军舰,军舰,5.8,MYR,9.7,mayo,"gunkan,salad",mayonnaisy,mayo|gunkan+salad,
+MY,马来西亚,45,Kazumoko Barako Gunkan,,鲱鱼子军舰,军舰,5.8,MYR,9.7,,gunkan,,,
+MY,马来西亚,46,Natto Gunkan,,纳豆军舰,军舰,5.8,MYR,9.7,natto,gunkan,,natto|gunkan,
+MY,马来西亚,47,Rich Kani Miso Tsutsumi,,浓郁蟹味噌包寿司,军舰,5.8,MYR,9.7,crab,"gunkan,misosoup,tsutsumi",sweet,crab|misosoup+tsutsumi,
+MY,马来西亚,48,Snow Crab and Rich Kani Miso Tsutsumi,,松叶蟹浓郁蟹味噌包寿司,军舰,5.8,MYR,9.7,crab,"gunkan,misosoup,tsutsumi",sweet,crab|misosoup+tsutsumi,
+MY,马来西亚,49,Yukke Tsutsumi,,拌生包寿司,军舰,5.8,MYR,9.7,,"gunkan,tsutsumi",,,
+MY,马来西亚,50,Tuna Yukke Tsutsumi,,金枪鱼拌生包寿司,军舰,5.8,MYR,9.7,tuna,"gunkan,tsutsumi",,tuna|tsutsumi,
+MY,马来西亚,51,Seafood Yukke Tsutsumi,,海鲜拌生包寿司,军舰,5.8,MYR,9.7,,"gunkan,tsutsumi",,,
+MY,马来西亚,52,Cucumber Roll,,黄瓜卷,卷类,5.8,MYR,9.7,cucumber,roll,,cucumber|roll,
+MY,马来西亚,53,Fresh Salmon Oshizushi (1pc),,鲜三文鱼押寿司（1 贯）,卷类,5.8,MYR,9.7,salmon,roll,,salmon|,
+MY,马来西亚,54,Jumbo Shrimp Oshizushi (1pc),,巨型虾押寿司（1 贯）,卷类,5.8,MYR,9.7,shrimp,roll,,shrimp|,
+MY,马来西亚,55,Bincho Maguro,,长鳍金枪鱼,握寿司,7.8,MYR,13.1,tuna,nigiri,,tuna|,
+MY,马来西亚,56,Katsuo,,鲣鱼,握寿司,7.8,MYR,13.1,bonito,nigiri,,bonito|,
+MY,马来西亚,57,Red Snapper (Tai),,真鲷,握寿司,7.8,MYR,13.1,seabream,nigiri,,seabream|,
+MY,马来西亚,58,Marinated Red Snapper with Yuzu Soy Sauce,,柚子酱油渍真鲷,握寿司,7.8,MYR,13.1,seabream,nigiri,"soysauce,yuzu",seabream|,
+MY,马来西亚,59,Aburi Red Snapper (Tai),,炙烤真鲷,握寿司,7.8,MYR,13.1,seabream,"aburi,nigiri",,seabream|aburi,
+MY,马来西亚,60,Engawa,,缘边,握寿司,7.8,MYR,13.1,engawa,nigiri,,engawa|,
+MY,马来西亚,61,Jumbo Salmon Belly,,巨型三文鱼腩,握寿司,7.8,MYR,13.1,salmon,nigiri,,salmon|,
+MY,马来西亚,62,Aburi Salmon Belly with Basil Cheese,,炙烤三文鱼腩配罗勒芝士,握寿司,7.8,MYR,13.1,"cheese,salmon","aburi,nigiri","basil,cheesy",cheese+salmon|aburi,
+MY,马来西亚,63,Aburi Shrimp with Basil Cheese,,炙烤虾配罗勒芝士,握寿司,7.8,MYR,13.1,"cheese,shrimp","aburi,nigiri","basil,cheesy",cheese+shrimp|aburi,
+MY,马来西亚,64,Sweet Shrimp,,甜虾,握寿司,7.8,MYR,13.1,shrimp,nigiri,sweet,shrimp|,
+MY,马来西亚,65,Grilled Eel,,烤鳗鱼,握寿司,7.8,MYR,13.1,eel,"aburi,nigiri",grilled,eel|aburi,
+MY,马来西亚,66,Cuttlefish,,墨鱼,握寿司,7.8,MYR,13.1,,nigiri,,,
+MY,马来西亚,67,Raw Octopus,,生章鱼,握寿司,7.8,MYR,13.1,octopus,nigiri,,octopus|,
+MY,马来西亚,68,Octopus,,章鱼,握寿司,7.8,MYR,13.1,octopus,nigiri,,octopus|,
+MY,马来西亚,69,Aburi Octopus with Basil Cheese,,炙烤章鱼配罗勒芝士,握寿司,7.8,MYR,13.1,"cheese,octopus","aburi,nigiri","basil,cheesy",cheese+octopus|aburi,
+MY,马来西亚,70,Whelk Shellfish,,螺贝,握寿司,7.8,MYR,13.1,whelk,nigiri,,whelk|,
+MY,马来西亚,71,Kazunoko,,鲱鱼子,握寿司,7.8,MYR,13.1,roe,nigiri,,roe|,
+MY,马来西亚,72,Fresh Salmon and Ikura Inari,,鲜三文鱼鲑鱼子稻荷,握寿司,7.8,MYR,13.1,"inari,roe,salmon",nigiri,,inari+roe+salmon|,
+MY,马来西亚,73,Fresh Salmon Avocado Yuke Inari,,鲜三文鱼牛油果拌生稻荷,握寿司,7.8,MYR,13.1,"avocado,inari,salmon",nigiri,,avocado+inari+salmon|,
+MY,马来西亚,74,Marinated Kazunoko Gunkan,,渍鲱鱼子军舰,军舰,7.8,MYR,13.1,roe,gunkan,soysauce,roe|gunkan,
+MY,马来西亚,75,Cod Fish Roe Mayo Gunkan,,鳕鱼子蛋黄酱军舰,军舰,7.8,MYR,13.1,"cod,mayo,roe",gunkan,mayonnaisy,cod+mayo+roe|gunkan,
+MY,马来西亚,76,Chilcan Marinated Sea Urchin Tsutsumi,,渍海胆包寿司,军舰,7.8,MYR,13.1,uni,"gunkan,tsutsumi",soysauce,uni|tsutsumi,
+MY,马来西亚,77,Tuna Roll,,金枪鱼卷,卷类,7.8,MYR,13.1,tuna,roll,,tuna|roll,
+MY,马来西亚,78,Tuna with Green Onion Roll,,葱花金枪鱼卷,卷类,7.8,MYR,13.1,"onion,tuna",roll,,onion+tuna|roll,
+MY,马来西亚,79,Deep Fried Shrimp with Avocado Roll,,炸虾牛油果卷,卷类,7.8,MYR,13.1,"avocado,shrimp","karaage,roll",fried,avocado+shrimp|karaage+roll,
+MY,马来西亚,80,Medium Fatty Bluefin Tuna (Chutoro),,蓝鳍金枪鱼中腹,握寿司,10.8,MYR,18.1,tuna,nigiri,,tuna|,
+MY,马来西亚,81,Aburi Medium Fatty Bluefin Tuna (Chutoro),,炙烤蓝鳍金枪鱼中腹,握寿司,10.8,MYR,18.1,tuna,"aburi,nigiri",,tuna|aburi,
+MY,马来西亚,82,Yellowtail (Hamachi),,油甘鱼,握寿司,10.8,MYR,18.1,yellowtail,nigiri,,yellowtail|,
+MY,马来西亚,83,Marinated Yellowtail with Yuzu Soy Sauce,,柚子酱油渍油甘鱼,握寿司,10.8,MYR,18.1,yellowtail,nigiri,"soysauce,yuzu",yellowtail|,
+MY,马来西亚,84,Aburi Yellowtail (Hamachi),,炙烤油甘鱼,握寿司,10.8,MYR,18.1,yellowtail,"aburi,nigiri",,yellowtail|aburi,
+MY,马来西亚,85,Jumbo Salmon Belly with Ikura,,巨型三文鱼腩配鲑鱼子,握寿司,10.8,MYR,18.1,"roe,salmon",nigiri,,roe+salmon|,
+MY,马来西亚,86,Assorted Salmon,,三文鱼拼盘,握寿司,10.8,MYR,18.1,salmon,nigiri,,salmon|,
+MY,马来西亚,87,Premium Conger Eel,,严选星鳗,握寿司,10.8,MYR,18.1,"anago,eel",nigiri,,anago+eel|,
+MY,马来西亚,88,Assorted Shrimp,,虾拼盘,握寿司,10.8,MYR,18.1,shrimp,nigiri,,shrimp|,
+MY,马来西亚,89,Raw Scallop,,生扇贝,握寿司,10.8,MYR,18.1,scallop,nigiri,,scallop|,
+MY,马来西亚,90,Aburi Raw Scallop with Soy Sauce,,炙烤生扇贝配酱油,握寿司,10.8,MYR,18.1,scallop,"aburi,nigiri",soysauce,scallop|aburi,
+MY,马来西亚,91,Ark Shell,,赤贝,握寿司,10.8,MYR,18.1,arkshell,nigiri,,arkshell|,
+MY,马来西亚,92,Ikura Tsutsumi,,鲑鱼子包寿司,军舰,10.8,MYR,18.1,roe,"gunkan,tsutsumi",,roe|tsutsumi,
+MY,马来西亚,93,Shrimp with Avocado Roll,,虾牛油果卷,卷类,10.8,MYR,18.1,"avocado,shrimp",roll,,avocado+shrimp|roll,
+MY,马来西亚,94,Fatty Bluefin Tuna (Otoro),,蓝鳍金枪鱼大腹,握寿司,15.8,MYR,26.5,tuna,nigiri,,tuna|,
+MY,马来西亚,95,Aburi Fatty Bluefin Tuna with Soy Sauce (Otoro),,炙烤蓝鳍金枪鱼腩配酱油,握寿司,15.8,MYR,26.5,tuna,"aburi,nigiri",soysauce,tuna|aburi,
+MY,马来西亚,96,Great Amberjack (Kampachi),,大油甘鱼,握寿司,15.8,MYR,26.5,,nigiri,,,
+MY,马来西亚,97,Marinated Great Amberjack with Yuzu Soy Sauce,,柚子酱油渍油甘鱼,握寿司,15.8,MYR,26.5,,nigiri,"soysauce,yuzu",,
+MY,马来西亚,98,Aburi Great Amberjack (Kampachi),,炙烤大油甘鱼,握寿司,15.8,MYR,26.5,,"aburi,nigiri",,,
+MY,马来西亚,99,Aburi Fresh Salmon with Butter,,炙烤鲜三文鱼配黄油,握寿司,15.8,MYR,26.5,salmon,"aburi,nigiri",,salmon|aburi,
+MY,马来西亚,100,Jumbo Grilled Eel,,巨型烤鳗鱼,握寿司,15.8,MYR,26.5,eel,"aburi,nigiri",grilled,eel|aburi,
+MY,马来西亚,101,Dragon Roll,,龙卷,卷类,15.8,MYR,26.5,,roll,,,
+MY,马来西亚,102,Deep Fried Soft Shell Crab,,油炸软壳蟹,握寿司,15.8,MYR,26.5,crab,"karaage,nigiri",fried,crab|karaage,
+MY,马来西亚,103,Salmon with Avocado Roll,,三文鱼牛油果卷,卷类,15.8,MYR,26.5,"avocado,salmon",roll,,avocado+salmon|roll,
+MY,马来西亚,104,Bincho Maguro Sashimi,,长鳍金枪鱼刺身,刺身,12,MYR,20.2,tuna,sashimi,,tuna|sashimi,
+MY,马来西亚,105,Sweet Shrimp Sashimi,,甜虾刺身,刺身,12,MYR,20.2,shrimp,sashimi,sweet,shrimp|sashimi,
+MY,马来西亚,106,Squid Sashimi,,鱿鱼刺身,刺身,12,MYR,20.2,squid,sashimi,,squid|sashimi,
+MY,马来西亚,107,Fresh Salmon Sashimi,,鲜三文鱼刺身,刺身,15.8,MYR,26.5,salmon,sashimi,,salmon|sashimi,
+MY,马来西亚,108,Red Shrimp Sashimi,,红虾刺身,刺身,24,MYR,40.3,shrimp,sashimi,,shrimp|sashimi,
+MY,马来西亚,109,Assorted Sashimi (Premium Selection),,刺身拼盘（严选）,刺身,28,MYR,47,,sashimi,,,
+MY,马来西亚,110,Kitsune Udon,,豆皮乌冬面,面类,13.8,MYR,23.2,inari,udon,,inari|udon,
+MY,马来西亚,111,Takoyaki Udon,,章鱼烧乌冬面,面类,13.8,MYR,23.2,,udon,,,
+MY,马来西亚,112,Beef Udon,,牛肉乌冬面,面类,15.8,MYR,26.5,beef,udon,,beef|udon,
+MY,马来西亚,113,Shrimp Tempura Udon,,炸虾天妇罗乌冬面,面类,15.8,MYR,26.5,shrimp,"tempura,udon",fried,shrimp|tempura+udon,
+MY,马来西亚,114,Ramen in Shrimp Miso Chicken Broth,,虾味噌鸡汤拉面,面类,15.8,MYR,26.5,"chicken,shrimp","misosoup,ramen",sweet,chicken+shrimp|misosoup+ramen,
+MY,马来西亚,115,Ramen in Red Snapper Chicken Broth,,真鲷鸡汤拉面,面类,15.8,MYR,26.5,"chicken,seabream",ramen,,chicken+seabream|ramen,
+MY,马来西亚,116,Ramen in Tuna Soy Sauce Chicken Broth,,金枪鱼酱油鸡汤拉面,面类,15.8,MYR,26.5,"chicken,tuna",ramen,soysauce,chicken+tuna|ramen,
+MY,马来西亚,117,Chawanmushi,,茶碗蒸,汤类,8,MYR,13.4,,"chawanmushi,soup",,,
+MY,马来西亚,118,Cold Chawanmushi,,冷茶碗蒸,汤类,8,MYR,13.4,,"chawanmushi,soup",,,
+MY,马来西亚,119,Miso Soup with Seaweed,,海苔味噌汤,汤类,8,MYR,13.4,seaweed,"misosoup,soup",sweet,seaweed|misosoup+soup,
+MY,马来西亚,120,Miso Soup with Clam,,蛤蜊味噌汤,汤类,8,MYR,13.4,,"misosoup,soup",sweet,,
+MY,马来西亚,121,Miso Soup with Clam and Seaweed,,蛤蜊海苔味噌汤,汤类,8,MYR,13.4,seaweed,"misosoup,soup",sweet,seaweed|misosoup+soup,
+MY,马来西亚,122,French Fries,,薯条,副餐,6,MYR,10.1,potato,,,potato|,
+MY,马来西亚,123,Pumpkin Tempura,,南瓜天妇罗,副餐,6,MYR,10.1,pumpkin,tempura,fried,pumpkin|tempura,
+MY,马来西亚,124,Edamame,,毛豆,副餐,6,MYR,10.1,edamame,,,edamame|,
+MY,马来西亚,125,Mini Grilled Chicken Salad,,迷你烤鸡肉沙拉,副餐,8,MYR,13.4,chicken,"aburi,salad",grilled,chicken|aburi+salad,
+MY,马来西亚,126,Mini Fresh Salmon Salad,,迷你鲜三文鱼沙拉,副餐,8,MYR,13.4,salmon,salad,,salmon|salad,
+MY,马来西亚,127,Mini Tempura Platter,,迷你天妇罗拼盘,副餐,8,MYR,13.4,,"set,tempura",fried,,
+MY,马来西亚,128,Chicken Breast Tempura,,鸡肉天妇罗,副餐,10.8,MYR,18.1,chicken,tempura,fried,chicken|tempura,
+MY,马来西亚,129,Isobe-age Chicken Breast Tempura,,磯边炸鸡肉天妇罗,副餐,10.8,MYR,18.1,chicken,tempura,fried,chicken|tempura,
+MY,马来西亚,130,Vegetable Tempura Platter,,蔬菜天妇罗拼盘,副餐,10.8,MYR,18.1,,"set,tempura",fried,,
+MY,马来西亚,131,Assorted Shrimp Tempura,,炸虾拼盘,副餐,15.8,MYR,26.5,shrimp,tempura,fried,shrimp|tempura,
+MY,马来西亚,132,Takoyaki (Amadare with Mayonnaise),,章鱼烧（甜酱·蛋黄酱）,副餐,12.8,MYR,21.5,mayo,,,mayo|,
+MY,马来西亚,133,Deep Fried Octopus,,油炸章鱼,副餐,15.8,MYR,26.5,octopus,karaage,fried,octopus|karaage,
+MY,马来西亚,134,Deep Fried Whole Shrimp with Yuzu Pepper,,柚子胡椒炸整只虾,握寿司,15.8,MYR,26.5,shrimp,"karaage,nigiri","fried,yuzu",shrimp|karaage,
+MY,马来西亚,135,Vanilla Ice Cream,,香草冰淇淋,甜点,6,MYR,10.1,,icecream,,,
+MY,马来西亚,136,Chocolate Ice Cream,,巧克力冰淇淋,甜点,6,MYR,10.1,,icecream,,,
+MY,马来西亚,137,Classic Melon Sherbet,,怀旧蜜瓜雪葩,甜点,6,MYR,10.1,,icecream,,,
+MY,马来西亚,138,Frozen Mango,,冷冻芒果,甜点,6,MYR,10.1,mango,,,mango|,
+MY,马来西亚,139,Warabi Mochi,,蕨饼,甜点,6,MYR,10.1,warabimochi,,,warabimochi|,
+MY,马来西亚,140,House Specialty Panna Cotta,,店内特制意式奶冻,甜点,10.8,MYR,18.1,,,,,
+MY,马来西亚,141,Vanilla & Chocolate Ice Cream,,香草巧克力双色冰淇淋,甜点,10.8,MYR,18.1,,icecream,,,
+MY,马来西亚,142,Catalana Ice Brulee,,烤布蕾,甜点,10.8,MYR,18.1,,,,,
+MY,马来西亚,143,Matcha Tiramisu,,抹茶提拉米苏,甜点,10.8,MYR,18.1,matcha,,,matcha|,
+MY,马来西亚,144,Hokkaido Mille Crepe,,北海道千层可丽饼,甜点,12.8,MYR,21.5,,cake,,,
+MY,马来西亚,145,Gateau Chocolate Cake with Whipped Cream,,巧克力加托蛋糕配鲜奶油,甜点,12.8,MYR,21.5,,cake,,,
+MY,马来西亚,146,Gateau Chocolate Cake with Vanilla Ice Cream,,巧克力加托蛋糕配香草冰淇淋,甜点,15.8,MYR,26.5,,"cake,icecream",,,
+MY,马来西亚,147,Hokkaido Mille Crepe Melba,,北海道千层可丽饼梅尔巴,甜点,15.8,MYR,26.5,,cake,,,
+MY,马来西亚,148,Chocolate Parfait,,巧克力芭菲,甜点,15.8,MYR,26.5,,parfait,,,
+MY,马来西亚,149,Strawberry Parfait,,草莓芭菲,甜点,15.8,MYR,26.5,,parfait,,,
+MY,马来西亚,150,Vida,,Vida 气泡饮,饮料,6,MYR,10.1,,,,,
+MY,马来西亚,151,Coffee,,咖啡,饮料,6,MYR,10.1,,drink,,,
+MY,马来西亚,152,Drink Bar (Free Refills),,饮料吧（无限续杯）,饮料,6,MYR,10.1,,drink,,,
+ID,印尼,1,Fresh Salmon,,鲜三文鱼,握寿司,19000,IDR,8.5,salmon,nigiri,,salmon|,
+ID,印尼,2,Mekajiki,,剑鱼,握寿司,19000,IDR,8.5,,nigiri,,,
+ID,印尼,3,Ika Tempura,,鱿鱼天妇罗,握寿司,19000,IDR,8.5,squid,"nigiri,tempura",fried,squid|tempura,
+ID,印尼,4,Natto,,纳豆,握寿司,19000,IDR,8.5,natto,nigiri,,natto|,
+ID,印尼,5,Ebi with Avocado,,虾配牛油果,握寿司,19000,IDR,8.5,"avocado,shrimp",nigiri,,avocado+shrimp|,
+ID,印尼,6,Seared Ebi with Cheese,,炙烤虾配芝士,握寿司,19000,IDR,8.5,"cheese,shrimp","aburi,nigiri",cheesy,cheese+shrimp|aburi,
+ID,印尼,7,Seared Ebi with Basil Cheese,,炙烤虾配罗勒芝士,握寿司,19000,IDR,8.5,"cheese,shrimp","aburi,nigiri","basil,cheesy",cheese+shrimp|aburi,
+ID,印尼,8,Ika,,鱿鱼,握寿司,19000,IDR,8.5,squid,nigiri,,squid|,
+ID,印尼,9,Ika Shio with Lemon,,盐柠檬鱿鱼,握寿司,19000,IDR,8.5,squid,nigiri,lemon,squid|,
+ID,印尼,10,Tamago,,玉子烧,握寿司,19000,IDR,8.5,egg,nigiri,,egg|,
+ID,印尼,11,Kanikama,,蟹柳,握寿司,19000,IDR,8.5,,nigiri,,,
+ID,印尼,12,Kanikama Tempura,,蟹柳天妇罗,握寿司,19000,IDR,8.5,,"nigiri,tempura",fried,,
+ID,印尼,13,Tuna Minced with Green Onion Gunkan,,葱花金枪鱼泥军舰,军舰,19000,IDR,8.5,"onion,tuna",gunkan,,onion+tuna|gunkan,
+ID,印尼,14,Minced Swordfish Gunkan,,剑鱼碎军舰,军舰,19000,IDR,8.5,,gunkan,,,
+ID,印尼,15,Kaisen Yukke Gunkan,,海鲜拌生军舰,军舰,19000,IDR,8.5,,gunkan,,,
+ID,印尼,16,Corn Mayo Salad,,玉米蛋黄酱沙拉,副餐,19000,IDR,8.5,mayo,salad,mayonnaisy,mayo|salad,
+ID,印尼,17,Kanikama Mayo Salad,,蟹柳蛋黄酱沙拉,副餐,19000,IDR,8.5,mayo,salad,mayonnaisy,mayo|salad,
+ID,印尼,18,Tuna Mayo Salad,,金枪鱼蛋黄酱沙拉,副餐,19000,IDR,8.5,"mayo,tuna",salad,mayonnaisy,mayo+tuna|salad,
+ID,印尼,19,Ebi Mayo Salad,,虾蛋黄酱沙拉,副餐,19000,IDR,8.5,"mayo,shrimp",salad,mayonnaisy,mayo+shrimp|salad,
+ID,印尼,20,Maguro with Pickled Radish Roll,,腌萝卜金枪鱼卷,卷类,19000,IDR,8.5,tuna,roll,,tuna|roll,
+ID,印尼,21,Tobiko,,飞鱼子,握寿司,19000,IDR,8.5,roe,nigiri,,roe|,
+ID,印尼,22,Steamed Chicken Garlic Sauce,,蒜酱蒸鸡肉,饮料,19000,IDR,8.5,chicken,,garlic,chicken|,
+ID,印尼,23,Chicken Skin Gunkan,,鸡皮军舰,军舰,19000,IDR,8.5,chicken,gunkan,,chicken|gunkan,
+ID,印尼,24,Karaage Mayo Gunkan,,炸鸡块蛋黄酱军舰,军舰,19000,IDR,8.5,"chicken,mayo","gunkan,karaage","fried,mayonnaisy",chicken+mayo|gunkan+karaage,
+ID,印尼,25,Beef Inari Topped Fried Shallot,,炸葱酥牛肉稻荷,握寿司,19000,IDR,8.5,"beef,inari","karaage,nigiri",fried,beef+inari|karaage,
+ID,印尼,26,Beef Inari Topped Spring Onions,,葱花牛肉稻荷,握寿司,19000,IDR,8.5,"beef,inari",nigiri,,beef+inari|,
+ID,印尼,27,Inari (Ebi Avocado),,稻荷寿司（虾·牛油果）,握寿司,19000,IDR,8.5,"avocado,inari,shrimp",nigiri,,avocado+inari+shrimp|,
+ID,印尼,28,Mix Inari Tamago,,玉子烧稻荷,握寿司,19000,IDR,8.5,"egg,inari",nigiri,,egg+inari|,
+ID,印尼,29,Inari,,稻荷寿司,握寿司,19000,IDR,8.5,inari,nigiri,,inari|,
+ID,印尼,30,Chuka Idako,,中华小章鱼,握寿司,19000,IDR,8.5,,nigiri,,,
+ID,印尼,31,Fresh Maguro,,鲜金枪鱼,握寿司,25000,IDR,11.3,tuna,nigiri,,tuna|,
+ID,印尼,32,Seared Tuna,,炙烤金枪鱼,握寿司,25000,IDR,11.3,tuna,"aburi,nigiri",,tuna|aburi,
+ID,印尼,33,Fresh Salmon Belly,,鲜三文鱼腩,握寿司,25000,IDR,11.3,salmon,nigiri,,salmon|,
+ID,印尼,34,Fresh Salmon Soy Sauce Marinated,,酱油渍鲜三文鱼,握寿司,25000,IDR,11.3,salmon,nigiri,soysauce,salmon|,
+ID,印尼,35,Fresh Salmon with Mala Sauce,,鲜三文鱼配麻辣酱,握寿司,25000,IDR,11.3,salmon,nigiri,spicy,salmon|,
+ID,印尼,36,Fresh Salmon with Tartar Sauce,,鲜三文鱼配塔塔酱,握寿司,25000,IDR,11.3,salmon,nigiri,tartar,salmon|,
+ID,印尼,37,Jumbo Salmon Belly,,巨型三文鱼腩,握寿司,25000,IDR,11.3,salmon,nigiri,,salmon|,
+ID,印尼,38,Salmon with Onion,,洋葱三文鱼,握寿司,25000,IDR,11.3,"onion,salmon",nigiri,,onion+salmon|,
+ID,印尼,39,Seared Salmon Belly,,炙烤三文鱼腩,握寿司,25000,IDR,11.3,salmon,"aburi,nigiri",,salmon|aburi,
+ID,印尼,40,Salmon with Cheese,,三文鱼配芝士,握寿司,25000,IDR,11.3,"cheese,salmon",nigiri,cheesy,cheese+salmon|,
+ID,印尼,41,Salmon with Basil Cheese,,三文鱼配罗勒芝士,握寿司,25000,IDR,11.3,"cheese,salmon",nigiri,"basil,cheesy",cheese+salmon|,
+ID,印尼,42,Seared Salmon with Mentai Mayo,,炙烤三文鱼配明太子蛋黄酱,握寿司,25000,IDR,11.3,"mayo,roe,salmon","aburi,nigiri",mayonnaisy,mayo+roe+salmon|aburi,
+ID,印尼,43,Seared Fresh Salmon,,炙烤鲜三文鱼,握寿司,25000,IDR,11.3,salmon,"aburi,nigiri",,salmon|aburi,
+ID,印尼,44,Luncheon Meat,,午餐肉,握寿司,25000,IDR,11.3,,nigiri,,,
+ID,印尼,45,Marinated Mackerel,,醋渍鲭鱼,握寿司,25000,IDR,11.3,mackerel,nigiri,soysauce,mackerel|,
+ID,印尼,46,Seared Mackerel w/Grated Ginger,,炙烤鲭鱼配生姜泥,握寿司,25000,IDR,11.3,mackerel,"aburi,nigiri",,mackerel|aburi,
+ID,印尼,47,Seared Mackerel w/Pickled G,,炙烤鲭鱼配腌姜,握寿司,25000,IDR,11.3,mackerel,"aburi,nigiri",,mackerel|aburi,
+ID,印尼,48,Akaebi,,红虾,握寿司,25000,IDR,11.3,shrimp,nigiri,,shrimp|,
+ID,印尼,49,Ebi,,虾,握寿司,25000,IDR,11.3,shrimp,nigiri,,shrimp|,
+ID,印尼,50,Engawa,,缘边,握寿司,25000,IDR,11.3,engawa,nigiri,,engawa|,
+ID,印尼,51,Seared Engawa,,炙烤缘边,握寿司,25000,IDR,11.3,engawa,"aburi,nigiri",,engawa|aburi,
+ID,印尼,52,Ebi Tempura,,虾天妇罗,握寿司,25000,IDR,11.3,shrimp,"nigiri,tempura",fried,shrimp|tempura,
+ID,印尼,53,Salmon Belly Kimbap,,三文鱼腩紫菜包饭,卷类,25000,IDR,11.3,salmon,roll,,salmon|,
+ID,印尼,54,Salmon Yukke,,三文鱼拌生,握寿司,25000,IDR,11.3,salmon,nigiri,,salmon|,
+ID,印尼,55,Mentai Mayo Tsutsumi,,明太子蛋黄酱包寿司,军舰,25000,IDR,11.3,"mayo,roe","gunkan,tsutsumi",mayonnaisy,mayo+roe|tsutsumi,
+ID,印尼,56,Seared Mentai with Cheese Tsutsumi,,炙烤明太子芝士包寿司,军舰,25000,IDR,11.3,"cheese,roe","aburi,gunkan,tsutsumi",cheesy,cheese+roe|aburi+tsutsumi,
+ID,印尼,57,Maguro Yukke,,金枪鱼拌生,握寿司,25000,IDR,11.3,tuna,nigiri,,tuna|,
+ID,印尼,58,Tako Wasabi Gunkan,,章鱼芥末军舰,军舰,25000,IDR,11.3,octopus,gunkan,,octopus|gunkan,
+ID,印尼,59,Negi Maguro Roll,,葱花金枪鱼卷,卷类,25000,IDR,11.3,tuna,roll,,tuna|roll,
+ID,印尼,60,Maguro Roll,,金枪鱼卷,卷类,25000,IDR,11.3,tuna,roll,,tuna|roll,
+ID,印尼,61,Ebi Roll,,虾卷,卷类,25000,IDR,11.3,shrimp,roll,,shrimp|roll,
+ID,印尼,62,California Roll,,加州卷,卷类,25000,IDR,11.3,,roll,,,
+ID,印尼,63,Kalbi Shio,,盐味牛肋肉,握寿司,25000,IDR,11.3,,nigiri,,,
+ID,印尼,64,Yakiniku Kalbi,,烤肉牛肋肉,握寿司,25000,IDR,11.3,,nigiri,,,
+ID,印尼,65,Kanikama Salad with Tobiko,,蟹柳沙拉配飞鱼子,副餐,25000,IDR,11.3,roe,salad,,roe|salad,
+ID,印尼,66,Katsuo Tataki,,鲣鱼拍烧,握寿司,25000,IDR,11.3,bonito,nigiri,,bonito|,
+ID,印尼,67,Crispy Chicken,,脆皮炸鸡,握寿司,25000,IDR,11.3,chicken,nigiri,,chicken|,
+ID,印尼,68,Maguro with Soy Sauce Marinated,,酱油渍金枪鱼,握寿司,33000,IDR,14.9,tuna,nigiri,soysauce,tuna|,
+ID,印尼,69,Maguro with Avocado,,金枪鱼配牛油果,握寿司,33000,IDR,14.9,"avocado,tuna",nigiri,,avocado+tuna|,
+ID,印尼,70,Red Sea Bream,,真鲷,握寿司,33000,IDR,14.9,seabream,nigiri,,seabream|,
+ID,印尼,71,Kanpachi,,间八,握寿司,33000,IDR,14.9,,nigiri,,,
+ID,印尼,72,Kanpachi with Sesame Marinated,,芝麻渍间八,握寿司,33000,IDR,14.9,,nigiri,"sesame,soysauce",,
+ID,印尼,73,Seared Kanpachi,,炙烤间八,握寿司,33000,IDR,14.9,,"aburi,nigiri",,,
+ID,印尼,74,Akaebi with Soy Sauce Marinated,,酱油渍红虾,握寿司,33000,IDR,14.9,shrimp,nigiri,soysauce,shrimp|,
+ID,印尼,75,Seared Akaebi with Salt & Lemon,,炙烤红虾配盐柠檬,握寿司,33000,IDR,14.9,shrimp,"aburi,nigiri","lemon,salt",shrimp|aburi,
+ID,印尼,76,Akaebi with Shrimp Sauce,,红虾配虾酱,握寿司,33000,IDR,14.9,shrimp,nigiri,,shrimp|,
+ID,印尼,77,Akaebi with Mala Sauce,,红虾配麻辣酱,握寿司,33000,IDR,14.9,shrimp,nigiri,spicy,shrimp|,
+ID,印尼,78,Amaebi,,甜虾,握寿司,33000,IDR,14.9,shrimp,nigiri,,shrimp|,
+ID,印尼,79,Tsubugai,,螺贝,握寿司,33000,IDR,14.9,whelk,nigiri,,whelk|,
+ID,印尼,80,Jumbo Unagi,,巨型鳗鱼,握寿司,33000,IDR,14.9,eel,nigiri,,eel|,
+ID,印尼,81,Maguro Avocado Roll,,金枪鱼牛油果卷,卷类,33000,IDR,14.9,"avocado,tuna",roll,,avocado+tuna|roll,
+ID,印尼,82,Fresh Salmon with Avocado Roll,,鲜三文鱼牛油果卷,卷类,33000,IDR,14.9,"avocado,salmon",roll,,avocado+salmon|roll,
+ID,印尼,83,Fried Ebi and Avocado Roll,,炸虾牛油果卷,卷类,33000,IDR,14.9,"avocado,shrimp","karaage,roll",fried,avocado+shrimp|karaage+roll,
+ID,印尼,84,Dragon Roll,,龙卷,卷类,33000,IDR,14.9,,roll,,,
+ID,印尼,85,Ikura,,鲑鱼子,握寿司,33000,IDR,14.9,roe,nigiri,,roe|,
+ID,印尼,86,Uni,,海胆,握寿司,33000,IDR,14.9,uni,nigiri,,uni|,
+ID,印尼,87,Jumbo Anago,,巨型星鳗,握寿司,33000,IDR,14.9,anago,nigiri,,anago|,
+ID,印尼,88,Tokuneta Ootoro (1 pc),,特级大腹（1 贯）,握寿司,44000,IDR,19.8,,nigiri,,,
+ID,印尼,89,Seared Tokuneta Ootoro with Shoyu,,炙烤特级大腹配酱油,握寿司,44000,IDR,19.8,,"aburi,nigiri",,,
+ID,印尼,90,Red Sea Bream with Sesame Marinated,,芝麻渍真鲷,握寿司,44000,IDR,19.8,seabream,nigiri,"sesame,soysauce",seabream|,
+ID,印尼,91,Hotate,,扇贝,握寿司,44000,IDR,19.8,scallop,nigiri,,scallop|,
+ID,印尼,92,Seared Hotate with Cheese,,炙烤扇贝配芝士,握寿司,44000,IDR,19.8,"cheese,scallop","aburi,nigiri",cheesy,cheese+scallop|aburi,
+ID,印尼,93,Sashimi (Tuna),,金枪鱼刺身,刺身,44000,IDR,19.8,tuna,sashimi,,tuna|sashimi,
+ID,印尼,94,Sashimi (Salmon),,三文鱼刺身,刺身,44000,IDR,19.8,salmon,sashimi,,salmon|sashimi,
+ID,印尼,95,Maguro Chicken Broth Ramen (Maguro Katsu),,金枪鱼鸡汤拉面（金枪鱼排）,面类,44000,IDR,19.8,"chicken,tuna",ramen,,chicken+tuna|ramen,
+ID,印尼,96,Maguro Chicken Broth Ramen (Chicken Slice),,金枪鱼鸡汤拉面（鸡肉片）,面类,44000,IDR,19.8,"chicken,tuna",ramen,,chicken+tuna|ramen,
+ID,印尼,97,Red Sea Bream & Chicken Broth Ramen (Chicken Slice),,真鲷鸡汤拉面（鸡肉片）,面类,44000,IDR,19.8,"chicken,seabream",ramen,,chicken+seabream|ramen,
+ID,印尼,98,Ebi Miso Broth Ramen (Chicken Slice),,虾味噌拉面（鸡肉片）,面类,44000,IDR,19.8,"chicken,shrimp","misosoup,ramen",sweet,chicken+shrimp|misosoup+ramen,
+ID,印尼,99,Ebi Salt Broth Ramen,,虾盐味拉面,面类,44000,IDR,19.8,shrimp,ramen,salt,shrimp|ramen,
+ID,印尼,100,Ebi Tempura Udon,,虾天妇罗乌冬面,面类,44000,IDR,19.8,shrimp,"tempura,udon",fried,shrimp|tempura+udon,
+ID,印尼,101,Kitsune Udon,,豆皮乌冬面,面类,44000,IDR,19.8,inari,udon,,inari|udon,
+ID,印尼,102,Beef Udon,,牛肉乌冬面,面类,44000,IDR,19.8,beef,udon,,beef|udon,
+ID,印尼,103,Curry Udon,,咖喱乌冬面,面类,44000,IDR,19.8,,udon,,,
+ID,印尼,104,Ontama Maze Udon,,温泉蛋拌乌冬面,面类,44000,IDR,19.8,,udon,,,
+ID,印尼,105,Asari Miso Soup,,蛤蜊味噌汤,汤类,25000,IDR,11.3,,"misosoup,soup",sweet,,
+ID,印尼,106,Asari & Seaweed Miso Soup,,蛤蜊海苔味噌汤,汤类,25000,IDR,11.3,seaweed,"misosoup,soup",sweet,seaweed|misosoup+soup,
+ID,印尼,107,Seaweed Miso Soup,,海苔味噌汤,汤类,25000,IDR,11.3,seaweed,"misosoup,soup",sweet,seaweed|misosoup+soup,
+ID,印尼,108,Wakame Miso Soup,,裙带菜味噌汤,汤类,25000,IDR,11.3,seaweed,"misosoup,soup",sweet,seaweed|misosoup+soup,
+ID,印尼,109,Chawanmushi,,茶碗蒸,副餐,25000,IDR,11.3,,chawanmushi,,,
+ID,印尼,110,Fried Potato,,炸薯条,副餐,19000,IDR,8.5,potato,karaage,fried,potato|karaage,
+ID,印尼,111,Fried Potato with Salt Lemon Flavor,,盐柠檬味炸薯条,副餐,25000,IDR,11.3,potato,karaage,"fried,lemon,salt",potato|karaage,
+ID,印尼,112,Fried Potato with Strong Garlic Flavor,,蒜香味炸薯条,副餐,25000,IDR,11.3,potato,karaage,"fried,garlic",potato|karaage,
+ID,印尼,113,Pumpkin Tempura,,南瓜天妇罗,副餐,19000,IDR,8.5,pumpkin,tempura,fried,pumpkin|tempura,
+ID,印尼,114,Marugoto Ebi Tempura,,整只虾天妇罗,副餐,44000,IDR,19.8,shrimp,tempura,fried,shrimp|tempura,
+ID,印尼,115,Tempura Moriawase,,天妇罗拼盘,副餐,44000,IDR,19.8,,"set,tempura",fried,,
+ID,印尼,116,Jumbo Fried Ebi,,巨型炸虾,副餐,44000,IDR,19.8,shrimp,karaage,fried,shrimp|karaage,
+ID,印尼,117,Chicken Karaage,,炸鸡块,副餐,44000,IDR,19.8,chicken,karaage,fried,chicken|karaage,
+ID,印尼,118,Mentai Cheese Ball,,明太子芝士球,副餐,25000,IDR,11.3,"cheese,roe",,cheesy,cheese+roe|,
+ID,印尼,119,Edamame,,毛豆,副餐,19000,IDR,8.5,edamame,,,edamame|,
+ID,印尼,120,Strawberry Parfait,,草莓芭菲,甜点,44000,IDR,19.8,,parfait,,,
+ID,印尼,121,Japanese Ocha Parfait,,日式茶芭菲,甜点,55000,IDR,24.8,,parfait,,,
+ID,印尼,122,Mille Crepe Ichigo Melba,,草莓梅尔巴千层可丽饼,甜点,44000,IDR,19.8,,cake,,,
+ID,印尼,123,Hokkaido Mille Crepe,,北海道千层可丽饼,甜点,44000,IDR,19.8,,cake,,,
+ID,印尼,124,Chocolate Cake,,巧克力蛋糕,甜点,44000,IDR,19.8,,cake,,,
+ID,印尼,125,Catalana Ice Brule,,烤布蕾,甜点,44000,IDR,19.8,,,,,
+ID,印尼,126,Fondant Chocolate,,熔岩巧克力,甜点,33000,IDR,14.9,,,,,
+ID,印尼,127,Mini Taiyaki,,迷你鲷鱼烧,甜点,19000,IDR,8.5,,,,,
+ID,印尼,128,Vanilla Ice Cream,,香草冰淇淋,甜点,33000,IDR,14.9,,icecream,,,
+ID,印尼,129,Soft Served Vanilla with Chocolate Syrup,,香草软冰淇淋配巧克力糖浆,甜点,25000,IDR,11.3,,,,,
+ID,印尼,130,Soft Served Vanilla with Strawberry Syrup,,香草软冰淇淋配草莓糖浆,甜点,25000,IDR,11.3,,,,,
+ID,印尼,131,Soft Serve Matcha,,抹茶软冰淇淋,甜点,25000,IDR,11.3,matcha,,,matcha|,
+ID,印尼,132,Soft Serve Vanilla,,香草软冰淇淋,甜点,25000,IDR,11.3,,,,,
+ID,印尼,133,Soft Served Mix,,双色软冰淇淋,甜点,25000,IDR,11.3,,,,,
+ID,印尼,134,Warabimochi,,蕨饼,甜点,33000,IDR,14.9,warabimochi,,,warabimochi|,
+ID,印尼,135,Melon Sherbet,,蜜瓜雪葩,甜点,33000,IDR,14.9,,icecream,,,
+ID,印尼,136,Drink Bar (Refill),,饮料吧（续杯）,饮料,19000,IDR,8.5,,drink,,,
+ID,印尼,137,Iced Cafe Latte (with Syrup),,冰拿铁（配糖浆）,饮料,19000,IDR,8.5,,drink,,,
+ID,印尼,138,Ice Black Coffee,,冰美式,饮料,19000,IDR,8.5,,drink,,,
+ID,印尼,139,Hot Black Coffee,,热美式,饮料,19000,IDR,8.5,,drink,,,
+ID,印尼,140,Carbonated Malt 300 ml,,碳酸麦芽饮 300ml,饮料,35000,IDR,15.8,,,,,
+ID,印尼,141,Sapporo Can 330 ml,,札幌啤酒罐装 330ml,饮料,90000,IDR,40.5,,,,,
+ID,印尼,142,Sapporo Can 500 ml,,札幌啤酒罐装 500ml,饮料,120000,IDR,54,,,,,
+ID,印尼,143,Sapporo Bottle 330 ml,,札幌啤酒瓶装 330ml,饮料,95000,IDR,42.8,,,,,
+ID,印尼,144,Bali Hai Bottle 620 ml,,Bali Hai 啤酒瓶装 620ml,饮料,95000,IDR,42.8,,,,,
+ID,印尼,145,Bali Hai Bottle 330 ml,,Bali Hai 啤酒瓶装 330ml,饮料,55000,IDR,24.8,,,,,
+ID,印尼,146,Bintang Beer Pint 330 ml,,Bintang 啤酒 330ml,饮料,55000,IDR,24.8,,drink,,,
+ID,印尼,147,Asahi Super Dry Bottle 334 ml,,朝日超爽瓶装 334ml,饮料,120000,IDR,54,,,,,
+ID,印尼,148,Aburi Thick Cut Salmon,,炙烤厚切三文鱼,握寿司,14000,IDR,6.3,salmon,"aburi,nigiri",,salmon|aburi,
+ID,印尼,149,Ebi,,虾,握寿司,14000,IDR,6.3,shrimp,nigiri,,shrimp|,
+ID,印尼,150,Raw Shrimp,,生虾,握寿司,14000,IDR,6.3,shrimp,nigiri,,shrimp|,
+ID,印尼,151,Aburi Raw Shrimp,,炙烤生虾,握寿司,14000,IDR,6.3,shrimp,"aburi,nigiri",,shrimp|aburi,
+ID,印尼,152,In-Store Boiled Octopus (Sweet Sauce),,店内煮章鱼（甜酱）,握寿司,14000,IDR,6.3,octopus,nigiri,sweet,octopus|,
+ID,印尼,153,In-Store Boiled Octopus (Salt & Sesame Oil),,店内煮章鱼（盐·香油）,握寿司,14000,IDR,6.3,octopus,nigiri,"salt,sesame",octopus|,
+ID,印尼,154,Vinegared Mackerel,,醋渍鲭鱼,握寿司,14000,IDR,6.3,mackerel,nigiri,,mackerel|,
+ID,印尼,155,Aburi Vinegared Mackerel w/ Ginger,,炙烤醋渍鲭鱼配生姜,握寿司,14000,IDR,6.3,mackerel,"aburi,nigiri",,mackerel|aburi,
+ID,印尼,156,Horse Mackerel (Aji),,竹荚鱼,握寿司,14000,IDR,6.3,"horsemackerel,mackerel",nigiri,,horsemackerel+mackerel|,
+ID,印尼,157,Luncheon Meat,,午餐肉,握寿司,14000,IDR,6.3,,nigiri,,,
+ID,印尼,158,Luncheon Meat (Tamago & Mentai Mayo),,午餐肉（玉子烧·明太子蛋黄酱）,握寿司,14000,IDR,6.3,"egg,mayo,roe",nigiri,mayonnaisy,egg+mayo+roe|,
+ID,印尼,159,Salty Beef Kalbi,,盐味牛肋肉,握寿司,14000,IDR,6.3,beef,nigiri,,beef|,
+ID,印尼,160,Fried Eggplant w/ Curry & Cheese,,咖喱芝士炸茄子,握寿司,14000,IDR,6.3,cheese,"karaage,nigiri","cheesy,fried",cheese|karaage,
+ID,印尼,161,Ebi Tempura,,虾天妇罗,握寿司,14000,IDR,6.3,shrimp,"nigiri,tempura",fried,shrimp|tempura,
+ID,印尼,162,Hokkaido Flounder Tempura,,北海道比目鱼天妇罗,握寿司,14000,IDR,6.3,,"nigiri,tempura",fried,,
+ID,印尼,163,All Star Salad Gunkan,,全明星沙拉军舰,军舰,14000,IDR,6.3,,"gunkan,salad",,,
+ID,印尼,164,Minced Tuna Tsutsumi,,金枪鱼碎包寿司,军舰,14000,IDR,6.3,tuna,"gunkan,tsutsumi",,tuna|tsutsumi,
+ID,印尼,165,Minced Mekajiki Tsutsumi,,剑鱼碎包寿司,军舰,14000,IDR,6.3,,"gunkan,tsutsumi",,,
+ID,印尼,166,Chuka Idako Tsutsumi,,中华小章鱼包寿司,军舰,14000,IDR,6.3,,"gunkan,tsutsumi",,,
+ID,印尼,167,Kanikama Mayo Salad Tsutsumi,,蟹柳蛋黄酱沙拉包寿司,军舰,14000,IDR,6.3,mayo,"gunkan,salad,tsutsumi",mayonnaisy,mayo|salad+tsutsumi,
+ID,印尼,168,Corn Mayo Salad Tsutsumi,,玉米蛋黄酱沙拉包寿司,军舰,14000,IDR,6.3,mayo,"gunkan,salad,tsutsumi",mayonnaisy,mayo|salad+tsutsumi,
+ID,印尼,169,Tuna Mayo Salad Tsutsumi,,金枪鱼蛋黄酱沙拉包寿司,军舰,14000,IDR,6.3,"mayo,tuna","gunkan,salad,tsutsumi",mayonnaisy,mayo+tuna|salad+tsutsumi,
+ID,印尼,170,Hokkaido Natto Tsutsumi,,北海道纳豆包寿司,军舰,14000,IDR,6.3,natto,"gunkan,tsutsumi",,natto|tsutsumi,
+ID,印尼,171,Aburi Chicken Chashu Tsutsumi,,炙烤鸡叉烧包寿司,军舰,14000,IDR,6.3,chicken,"aburi,gunkan,tsutsumi",,chicken|aburi+tsutsumi,
+ID,印尼,172,Karaage Mayo Tsutsumi,,炸鸡块蛋黄酱包寿司,军舰,14000,IDR,6.3,"chicken,mayo","gunkan,karaage,tsutsumi","fried,mayonnaisy",chicken+mayo|karaage+tsutsumi,
+ID,印尼,173,Fresh Salmon w/ Cream Cheese & Basil,,鲜三文鱼配奶油芝士与罗勒,握寿司,19000,IDR,8.5,"cheese,salmon",nigiri,"basil,cheesy",cheese+salmon|,
+ID,印尼,174,Aburi Tuna Salt & Pepper w/ Lemon,,炙烤金枪鱼盐胡椒配柠檬,握寿司,19000,IDR,8.5,tuna,"aburi,nigiri","lemon,salt",tuna|aburi,
+ID,印尼,175,Fatty Swordfish,,剑鱼,握寿司,19000,IDR,8.5,,nigiri,,,
+ID,印尼,176,Barramundi,,金目鲈,握寿司,19000,IDR,8.5,,nigiri,,,
+ID,印尼,177,Special Okonomiyaki,,特制御好烧,副餐,19000,IDR,8.5,,,,,
+ID,印尼,178,Arabiki Hamburg Steak,,汉堡排,饮料,19000,IDR,8.5,,,,,
+ID,印尼,179,Ebi & Kanikama Tempura,,虾蟹柳天妇罗,握寿司,19000,IDR,8.5,shrimp,"nigiri,tempura",fried,shrimp|tempura,
+ID,印尼,180,Tobiko Tsutsumi,,飞鱼子包寿司,军舰,19000,IDR,8.5,roe,"gunkan,tsutsumi",,roe|tsutsumi,
+ID,印尼,181,Ebi Mayo Salad Tsutsumi,,虾蛋黄酱沙拉包寿司,军舰,19000,IDR,8.5,"mayo,shrimp","gunkan,salad,tsutsumi",mayonnaisy,mayo+shrimp|salad+tsutsumi,
+ID,印尼,182,Kaisen Yukke Tsutsumi,,海鲜拌生包寿司,军舰,19000,IDR,8.5,,"gunkan,tsutsumi",,,
+ID,印尼,183,Tako & Wasabi Tsutsumi,,章鱼芥末包寿司,军舰,19000,IDR,8.5,octopus,"gunkan,tsutsumi",,octopus|tsutsumi,
+ID,印尼,184,Ebi & Kanikama Salad Gunkan,,虾蟹柳沙拉军舰,军舰,19000,IDR,8.5,shrimp,"gunkan,salad",,shrimp|gunkan+salad,
+ID,印尼,185,Triple Neba-Neba,,三重黏黏组合,握寿司,19000,IDR,8.5,,nigiri,,,
+ID,印尼,186,Beef Inari Topped Negi,,葱花牛肉稻荷,握寿司,19000,IDR,8.5,"beef,inari",nigiri,,beef+inari|,
+ID,印尼,187,Beef Inari Topped Fried Onion,,炸洋葱牛肉稻荷,握寿司,19000,IDR,8.5,"beef,inari,onion","karaage,nigiri",fried,beef+inari+onion|karaage,
+ID,印尼,188,Inari & Tamago,,稻荷寿司与玉子烧,握寿司,19000,IDR,8.5,"egg,inari",nigiri,,egg+inari|,
+ID,印尼,189,Fresh Fatty Salmon,,鲜三文鱼,握寿司,25000,IDR,11.3,salmon,nigiri,,salmon|,
+ID,印尼,190,Aburi Salmon w/ Cheese,,炙烤三文鱼配芝士,握寿司,25000,IDR,11.3,"cheese,salmon","aburi,nigiri",cheesy,cheese+salmon|aburi,
+ID,印尼,191,Yellowtail (Hamachi),,油甘鱼,握寿司,25000,IDR,11.3,yellowtail,nigiri,,yellowtail|,
+ID,印尼,192,Aburi Yellowtail (Hamachi),,炙烤油甘鱼,握寿司,25000,IDR,11.3,yellowtail,"aburi,nigiri",,yellowtail|aburi,
+ID,印尼,193,Yellowtail (Hamachi) Sesame Marinated,,芝麻渍油甘鱼,握寿司,25000,IDR,11.3,yellowtail,nigiri,"sesame,soysauce",yellowtail|,
+ID,印尼,194,Sea Bream,,真鲷,握寿司,25000,IDR,11.3,seabream,nigiri,,seabream|,
+ID,印尼,195,Sea Bream Sesame Marinated,,芝麻渍真鲷,握寿司,25000,IDR,11.3,seabream,nigiri,"sesame,soysauce",seabream|,
+ID,印尼,196,Scallop (Hotate),,扇贝,握寿司,25000,IDR,11.3,scallop,nigiri,,scallop|,
+ID,印尼,197,Aburi Scallop (Hotate) w/ Cheese,,炙烤扇贝配芝士,握寿司,25000,IDR,11.3,"cheese,scallop","aburi,nigiri",cheesy,cheese+scallop|aburi,
+ID,印尼,198,Yaki-zaru Ebi,,烤虾,握寿司,25000,IDR,11.3,shrimp,nigiri,,shrimp|,
+ID,印尼,199,Shishamo,,柳叶鱼,握寿司,25000,IDR,11.3,,nigiri,,,
+ID,印尼,200,Mentai Mayo,,明太子蛋黄酱,握寿司,25000,IDR,11.3,"mayo,roe",nigiri,mayonnaisy,mayo+roe|,
+ID,印尼,201,Aburi Mentai,,炙烤明太子,握寿司,25000,IDR,11.3,roe,"aburi,nigiri",,roe|aburi,
+ID,印尼,202,Salmon Spicy Mayo Thin Roll,,三文鱼香辣蛋黄酱细卷,卷类,25000,IDR,11.3,"mayo,salmon",roll,"mayonnaisy,spicy",mayo+salmon|roll,
+ID,印尼,203,Salmon Mayo Thin Roll,,三文鱼蛋黄酱细卷,卷类,25000,IDR,11.3,"mayo,salmon",roll,mayonnaisy,mayo+salmon|roll,
+ID,印尼,204,Hokkaido Hikiwari Natto Thin Roll,,北海道碎纳豆细卷,卷类,25000,IDR,11.3,natto,roll,,natto|roll,
+ID,印尼,205,Hokkaido Hikiwari Natto Negi Thin Roll,,北海道碎纳豆葱花细卷,卷类,25000,IDR,11.3,natto,roll,,natto|roll,
+ID,印尼,206,Tuna Thin Roll,,金枪鱼细卷,卷类,25000,IDR,11.3,tuna,roll,,tuna|roll,
+ID,印尼,207,Chopped Tuna & Negi Thin Roll,,葱花金枪鱼泥细卷,卷类,25000,IDR,11.3,tuna,roll,,tuna|roll,
+ID,印尼,208,Chopped Tuna & Pickled Radish Thin Roll,,腌萝卜金枪鱼泥细卷,卷类,25000,IDR,11.3,tuna,roll,,tuna|roll,
+ID,印尼,209,Fatty Tuna Special,,特制金枪鱼腩,握寿司,33000,IDR,14.9,tuna,nigiri,,tuna|,
+ID,印尼,210,Aburi Fatty Tuna Special w/ Soy Sauce,,炙烤金枪鱼腩特制配酱油,握寿司,33000,IDR,14.9,tuna,"aburi,nigiri",soysauce,tuna|aburi,
+ID,印尼,211,Aburi Thick Cut Eel (Unagi),,炙烤厚切鳗鱼,握寿司,33000,IDR,14.9,eel,"aburi,nigiri",,eel|aburi,
+ID,印尼,212,Blanched Shrimp,,焯水虾,握寿司,33000,IDR,14.9,shrimp,nigiri,,shrimp|,
+ID,印尼,213,Red Shrimp (Akaebi) Soy Marinated,,酱油渍红虾,握寿司,33000,IDR,14.9,shrimp,nigiri,soysauce,shrimp|,
+ID,印尼,214,Akaebi w/ Shrimp Sauce,,红虾配虾酱,握寿司,33000,IDR,14.9,shrimp,nigiri,,shrimp|,
+ID,印尼,215,Ikura Tsutsumi,,鲑鱼子包寿司,军舰,33000,IDR,14.9,roe,"gunkan,tsutsumi",,roe|tsutsumi,
+ID,印尼,216,Marinated Uni Tsutsumi,,渍海胆包寿司,军舰,33000,IDR,14.9,uni,"gunkan,tsutsumi",soysauce,uni|tsutsumi,
+ID,印尼,217,Salmon Yukke Onsen Tamago,,三文鱼拌生配温泉蛋,握寿司,55000,IDR,24.8,"egg,salmon",nigiri,,egg+salmon|,
+ID,印尼,218,Yakiniku Kalbi Onsen Tamago,,烤肉牛肋肉配温泉蛋,握寿司,55000,IDR,24.8,egg,nigiri,,egg|,
+ID,印尼,219,Salty Beef Kalbi Onsen Tamago,,盐味牛肋肉配温泉蛋,握寿司,55000,IDR,24.8,"beef,egg",nigiri,,beef+egg|,
+ID,印尼,220,Giga Unagi Roll,,超大鳗鱼卷,卷类,280000,IDR,126,eel,roll,,eel|roll,
+ID,印尼,221,Giga Salmon Roll,,超大三文鱼卷,卷类,170000,IDR,76.5,salmon,roll,,salmon|roll,
+ID,印尼,222,Giga Aburi Salmon Roll,,超大炙烤三文鱼卷,卷类,170000,IDR,76.5,salmon,"aburi,roll",,salmon|aburi+roll,
+ID,印尼,223,Rich Chicken Paitan Ramen,,浓郁鸡肉白汤拉面,面类,65000,IDR,29.3,chicken,ramen,,chicken|ramen,
+ID,印尼,224,Tuna & Chicken Broth Ramen,,金枪鱼鸡汤拉面,面类,44000,IDR,19.8,"chicken,tuna",ramen,,chicken+tuna|ramen,
+ID,印尼,225,Sea Bream & Chicken Broth Ramen,,真鲷鸡汤拉面,面类,44000,IDR,19.8,"chicken,seabream",ramen,,chicken+seabream|ramen,
+ID,印尼,226,Ebi & Chicken Broth Miso Ramen,,虾鸡汤味噌拉面,面类,44000,IDR,19.8,"chicken,shrimp","misosoup,ramen",sweet,chicken+shrimp|misosoup+ramen,
+ID,印尼,227,Chicken Paitan Broth Curry Ramen,,鸡汤白汤咖喱拉面,面类,44000,IDR,19.8,chicken,ramen,,chicken|ramen,
+ID,印尼,228,Tuna Broth Abura Soba w/ Onsen Tamago,,金枪鱼汤油拌面配温泉蛋,面类,44000,IDR,19.8,"egg,tuna",,,egg+tuna|,
+ID,印尼,229,Tuna Broth Abura Soba,,金枪鱼汤油拌面,面类,33000,IDR,14.9,tuna,,,tuna|,
+ID,印尼,230,Ebi Broth Abura Soba w/ Ontama Onsen Tamago,,虾汤油拌面配温泉蛋,面类,44000,IDR,19.8,"egg,shrimp",,,egg+shrimp|,
+ID,印尼,231,Ebi Broth Abura Soba,,虾汤油拌面,面类,33000,IDR,14.9,shrimp,,,shrimp|,
+ID,印尼,232,Spicy Japanese Tsukemen w/ Onsen Tamago,,香辣日式蘸面配温泉蛋,面类,44000,IDR,19.8,egg,,spicy,egg|,
+ID,印尼,233,Kake Udon,,清汤乌冬面,面类,30000,IDR,13.5,,udon,,,
+ID,印尼,234,Topping: Negi,,加料：葱花,加料,3000,IDR,1.3,,,,,
+ID,印尼,235,Topping: Tenkasu,,加料：天妇罗碎,加料,3000,IDR,1.3,,,,,
+ID,印尼,236,Topping: Wakame,,加料：裙带菜,加料,5000,IDR,2.3,seaweed,,,seaweed|,
+ID,印尼,237,Topping: Nasu Tempura,,加料：炸茄子,加料,5000,IDR,2.3,,tempura,fried,,
+ID,印尼,238,Topping: Kitsune,,加料：豆皮,加料,8000,IDR,3.6,inari,,,inari|,
+ID,印尼,239,Topping: Chicken Tempura,,加料：炸鸡天妇罗,加料,8000,IDR,3.6,chicken,tempura,fried,chicken|tempura,
+ID,印尼,240,Topping: Ebi Tempura,,加料：炸虾天妇罗,加料,14000,IDR,6.3,shrimp,tempura,fried,shrimp|tempura,
+ID,印尼,241,Topping: Onsen Tamago,,加料：温泉蛋,加料,15000,IDR,6.8,egg,,,egg|,
+ID,印尼,242,Topping: Jumbo Kanikama,,加料：巨型蟹柳,加料,15000,IDR,6.8,,,,,
+ID,印尼,243,Topping: Gyudon Beef,,加料：牛肉,加料,20000,IDR,9,beef,,,beef|,
+ID,印尼,244,Miso Soup (Molokhiya),,秋葵味噌汤,汤类,25000,IDR,11.3,,"misosoup,soup",sweet,,
+ID,印尼,245,Tempura (Assorted),,天妇罗拼盘,握寿司,33000,IDR,14.9,,"nigiri,tempura",fried,,
+ID,印尼,246,Whole Ebi Tempura (Mentai Mayo Dip),,整只虾天妇罗（明太子蛋黄酱）,握寿司,33000,IDR,14.9,"mayo,roe,shrimp","nigiri,tempura","fried,mayonnaisy",mayo+roe+shrimp|tempura,
+ID,印尼,247,Karage,,炸鸡块,副餐,33000,IDR,14.9,,,,,
+ID,印尼,248,Shishamo Tempura,,柳叶鱼天妇罗,副餐,44000,IDR,19.8,,tempura,fried,,
+ID,印尼,249,French Fries w/ Garlic Flavor,,蒜香味薯条,副餐,25000,IDR,11.3,potato,,garlic,potato|,
+ID,印尼,250,French Fries,,薯条,副餐,19000,IDR,8.5,potato,,,potato|,
+ID,印尼,251,Mozarella Cheese Tempura,,马苏里拉芝士天妇罗,副餐,19000,IDR,8.5,cheese,tempura,"cheesy,fried",cheese|tempura,
+ID,印尼,252,Sashimi (Assorted),,刺身拼盘,刺身,70000,IDR,31.5,,sashimi,,,
+ID,印尼,253,Sashimi Salmon,,三文鱼刺身,刺身,70000,IDR,31.5,salmon,sashimi,,salmon|sashimi,
+ID,印尼,254,Sashimi Tuna (Maguro),,金枪鱼刺身,刺身,44000,IDR,19.8,tuna,sashimi,,tuna|sashimi,
+ID,印尼,255,Salmon Lettuce Salad,,三文鱼生菜沙拉,副餐,25000,IDR,11.3,salmon,salad,,salmon|salad,
+ID,印尼,256,Ebi Lettuce Salad,,虾生菜沙拉,副餐,19000,IDR,8.5,shrimp,salad,,shrimp|salad,
+ID,印尼,257,Sushi Rice (3pcs),,醋饭（3 贯）,副餐,10000,IDR,4.5,,,,,
+ID,印尼,258,Whole Anago,,整条星鳗,握寿司,70000,IDR,31.5,anago,nigiri,,anago|,
+ID,印尼,259,Sushiro Kids Meal,,寿司郎儿童套餐,套餐,80000,IDR,36,,set,,,
+ID,印尼,260,Tsukuro Kids Menu,,儿童套餐,套餐,80000,IDR,36,,set,,,
+ID,印尼,261,Strawberry Melba Mille Crepe,,草莓梅尔巴千层可丽饼,甜点,44000,IDR,19.8,,cake,,,
+ID,印尼,262,Hokkaido Mille Crepe Cake,,北海道千层可丽饼,甜点,44000,IDR,19.8,,cake,,,
+ID,印尼,263,Dark Chocolate Cake,,黑巧克力蛋糕,饮料,30000,IDR,13.5,,cake,,,
+ID,印尼,264,Bitter Caramel Pudding,,微苦焦糖布丁,甜点,25000,IDR,11.3,,,,,
+ID,印尼,265,Ocha Panacotta,,茶味意式奶冻,握寿司,25000,IDR,11.3,,nigiri,,,
+ID,印尼,266,Green Sorbet,,青苹果雪葩,甜点,19000,IDR,8.5,,icecream,,,
+ID,印尼,267,Strawberry Ice,,草莓冰,握寿司,25000,IDR,11.3,,nigiri,,,
+ID,印尼,268,Creme Brulee,,焦糖布丁,甜点,25000,IDR,11.3,,,,,
+ID,印尼,269,Hokkaido Vanilla Ice Cream,,北海道香草冰淇淋,甜点,33000,IDR,14.9,,icecream,,,
+ID,印尼,270,Melon Sorbet,,蜜瓜雪葩,甜点,44000,IDR,19.8,,icecream,,,
+ID,印尼,271,Iced Black Coffee,,冰美式,饮料,19000,IDR,8.5,,drink,,,
+ID,印尼,272,Iced Latte,,冰拿铁,饮料,19000,IDR,8.5,,drink,,,
+HK,香港,1,玉子燒,,玉子燒,握壽司,12,HKD,11.1,egg,nigiri,grilled,egg|,images/001_1695892639fJnCb.png
+HK,香港,2,蟹柳天婦羅,,蟹柳天婦羅,握壽司,12,HKD,11.1,crab,"nigiri,tempura",fried,crab|tempura,images/002_16958926518xzms.png
+HK,香港,3,稻烤拖羅鰹魚,,稻烤拖羅鰹魚,握壽司,12,HKD,11.1,bonito,nigiri,grilled,bonito|,images/003_1695891650VsgNE.png
+HK,香港,4,海鰻,,海鰻,握壽司,12,HKD,11.1,eel,nigiri,,eel|,images/004_1726409730EhJRg.png
+HK,香港,5,海松食貝,,海松食貝,握壽司,12,HKD,11.1,,nigiri,,,images/005_1695891604hL8fn.png
+HK,香港,6,吞拿魚,,吞拿魚,握壽司,12,HKD,11.1,tuna,nigiri,,tuna|,images/006_16958926314kg8Z.png
+HK,香港,7,白鳥貝,,白鳥貝,握壽司,12,HKD,11.1,,nigiri,,,images/007_1695891577ySqkj.png
+HK,香港,8,拖羅池魚,,拖羅池魚,握壽司,12,HKD,11.1,,nigiri,,,images/008_1781843595KXmJf.png
+HK,香港,9,三文魚腩,,三文魚腩,握壽司,12,HKD,11.1,salmon,nigiri,,salmon|,images/009_1690536295YcgvU.png
+HK,香港,10,鹽醋漬鯖魚,,鹽醋漬鯖魚,握壽司,12,HKD,11.1,mackerel,nigiri,"salt,soysauce",mackerel|,images/010_1695891545l8DqE.png
+HK,香港,11,壽喜燒牛排,,壽喜燒牛排,握壽司,12,HKD,11.1,beef,nigiri,grilled,beef|,images/011_1695891429LR6An.png
+HK,香港,12,蟹柳沙律醬,,蟹柳沙律醬,握壽司,12,HKD,11.1,crab,nigiri,,crab|,images/012_1695891279FCbYO.png
+HK,香港,13,香蔥赤蝦,,香蔥赤蝦,握壽司,12,HKD,11.1,"onion,shrimp",nigiri,,onion+shrimp|,images/013_1695891246dRO1P.png
+HK,香港,14,北寄貝,,北寄貝,握壽司,12,HKD,11.1,surfclam,nigiri,,surfclam|,images/014_1695891230gPUAG.png
+HK,香港,15,生八爪魚,,生八爪魚,握壽司,12,HKD,11.1,octopus,nigiri,,octopus|,images/015_1695891214lWLak.png
+HK,香港,16,魷魚,,魷魚,握壽司,12,HKD,11.1,squid,nigiri,,squid|,images/016_1695891197h8pqA.png
+HK,香港,17,甜蝦,,甜蝦,握壽司,12,HKD,11.1,shrimp,nigiri,sweet,shrimp|,images/017_1695890784xHPky.png
+HK,香港,18,炙燒羅勒鮮蝦,,炙燒羅勒鮮蝦,握壽司,12,HKD,11.1,shrimp,"aburi,nigiri","basil,grilled",shrimp|aburi,images/018_16958907444am1v.png
+HK,香港,19,炙燒芝士鮮蝦,,炙燒芝士鮮蝦,握壽司,12,HKD,11.1,"cheese,shrimp","aburi,nigiri",grilled,cheese+shrimp|aburi,images/019_1695890722FnkBT.png
+HK,香港,20,長鰭吞拿魚,,長鰭吞拿魚,握壽司,12,HKD,11.1,tuna,nigiri,,tuna|,images/020_1697617535Z9St4.png
+HK,香港,21,炙燒芝士三文魚,,炙燒芝士三文魚,握壽司,12,HKD,11.1,"cheese,salmon","aburi,nigiri",grilled,cheese+salmon|aburi,images/021_1697617574QpMAw.png
+HK,香港,22,熟蝦,,熟蝦,握壽司,12,HKD,11.1,shrimp,nigiri,,shrimp|,images/022_1697617683PbajW.png
+HK,香港,23,蘿蔔蓉炙燒三文魚腩,,蘿蔔蓉炙燒三文魚腩,握壽司,12,HKD,11.1,salmon,"aburi,nigiri",grilled,salmon|aburi,images/023_1697617798PMxyR.png
+HK,香港,24,炙燒三文魚腩,,炙燒三文魚腩,握壽司,12,HKD,11.1,salmon,"aburi,nigiri",grilled,salmon|aburi,images/024_1697617820TK4vT.png
+HK,香港,25,厚切燒鯖魚,,厚切燒鯖魚,握壽司,12,HKD,11.1,mackerel,nigiri,grilled,mackerel|,images/025_1697617847slghM.png
+HK,香港,26,赤蝦,,赤蝦,握壽司,12,HKD,11.1,shrimp,nigiri,,shrimp|,images/026_1697617897smIJQ.png
+HK,香港,27,鰈魚鰭邊,,鰈魚鰭邊,握壽司,12,HKD,11.1,engawa,nigiri,,engawa|,images/027_1697617924kNsJP.png
+HK,香港,28,醬烤鰈魚鰭邊,,醬烤鰈魚鰭邊,握壽司,12,HKD,11.1,engawa,nigiri,grilled,engawa|,images/028_1697617938syk5r.png
+HK,香港,29,鮮蝦天婦羅,,鮮蝦天婦羅,握壽司,12,HKD,11.1,shrimp,"nigiri,tempura",fried,shrimp|tempura,images/029_1697618009OPmgq.png
+HK,香港,30,炙燒赤蝦,,炙燒赤蝦,握壽司,12,HKD,11.1,shrimp,"aburi,nigiri",grilled,shrimp|aburi,images/030_1697618308gJjuC.png
+HK,香港,31,炙燒羅勒三文魚,,炙燒羅勒三文魚,握壽司,12,HKD,11.1,salmon,"aburi,nigiri","basil,grilled",salmon|aburi,images/031_1697619822U2mdq.png
+HK,香港,32,海螺,,海螺,握壽司,12,HKD,11.1,whelk,nigiri,,whelk|,images/032_1697620414bQ5qO.png
+HK,香港,33,炙燒芝士玉子,,炙燒芝士玉子,握壽司,12,HKD,11.1,"cheese,egg","aburi,nigiri",grilled,cheese+egg|aburi,images/033_1718846430h6Mwg.png
+HK,香港,34,炙燒羅勒玉子,,炙燒羅勒玉子,握壽司,12,HKD,11.1,egg,"aburi,nigiri","basil,grilled",egg|aburi,images/034_1714469887uB6vo.png
+HK,香港,35,珍寶魷魚天婦羅,,珍寶魷魚天婦羅,握壽司,12,HKD,11.1,squid,"nigiri,tempura",fried,squid|tempura,images/035_17588469953vH7A.png
+HK,香港,36,珍寶魷魚天婦羅配蒜味沙津醬,,珍寶魷魚天婦羅配蒜味沙津醬,握壽司,12,HKD,11.1,squid,"nigiri,tempura","fried,garlic",squid|tempura,images/036_1758847016ViWMs.png
+HK,香港,37,蟹柳天婦羅配蒜味沙津醬,,蟹柳天婦羅配蒜味沙津醬,握壽司,12,HKD,11.1,crab,"nigiri,tempura","fried,garlic",crab|tempura,images/037_1758851247coodi.png
+HK,香港,38,炙燒芝士明太子三文魚,,炙燒芝士明太子三文魚,握壽司,12,HKD,11.1,"cheese,roe,salmon","aburi,nigiri",grilled,cheese+roe+salmon|aburi,images/038_1761180750ngvlv.png
+HK,香港,39,炙燒芝士明太子蝦,,炙燒芝士明太子蝦,握壽司,12,HKD,11.1,"cheese,roe,shrimp","aburi,nigiri",grilled,cheese+roe+shrimp|aburi,images/039_17611808224DhyN.png
+HK,香港,40,炙燒芝士明太子玉子燒,,炙燒芝士明太子玉子燒,握壽司,12,HKD,11.1,"cheese,egg,roe","aburi,nigiri",grilled,cheese+egg+roe|aburi,images/040_17611808499NYFO.png
+HK,香港,41,醬油漬吞拿魚,,醬油漬吞拿魚,握壽司,12,HKD,11.1,tuna,nigiri,soysauce,tuna|,images/041_1764562849m9MRt.png
+HK,香港,42,迷你漢堡扒,,迷你漢堡扒,握壽司,12,HKD,11.1,,nigiri,,,images/042_1782953774Kc6kc.png
+HK,香港,43,小肌,,小肌,握壽司,12,HKD,11.1,,nigiri,,,images/043_1770875362PFgX5.png
+HK,香港,44,八爪魚,,八爪魚,握壽司,17,HKD,15.73,octopus,nigiri,,octopus|,images/044_16958917176lSqn.png
+HK,香港,45,三文魚半敲燒,,三文魚半敲燒,握壽司,17,HKD,15.73,salmon,nigiri,grilled,salmon|,images/045_1772066947hj5mp.png
+HK,香港,46,生三文魚配檸檬羅勒,,生三文魚配檸檬羅勒,握壽司,17,HKD,15.73,salmon,nigiri,"basil,lemon",salmon|,images/046_1714469664LSupc.png
+HK,香港,47,蝦三味,,蝦三味,握壽司,17,HKD,15.73,shrimp,nigiri,,shrimp|,images/047_1697613048TsuOg.png
+HK,香港,48,貝三味(赤貝・北寄貝・海螺),,貝三味(赤貝・北寄貝・海螺),握壽司,17,HKD,15.73,"arkshell,surfclam,whelk",nigiri,,arkshell+surfclam+whelk|,images/048_1697613202ePxdE.png
+HK,香港,49,醬烤特選中吞拿魚腩,,醬烤特選中吞拿魚腩,握壽司,17,HKD,15.73,tuna,nigiri,grilled,tuna|,images/049_16976184042leJC.png
+HK,香港,50,特選中吞拿魚腩,,特選中吞拿魚腩,握壽司,17,HKD,15.73,tuna,nigiri,,tuna|,images/050_1697618097DTHOs.png
+HK,香港,51,油甘魚,,油甘魚,握壽司,17,HKD,15.73,yellowtail,nigiri,sweet,yellowtail|,images/051_16976181304A3MI.png
+HK,香港,52,生三文魚,,生三文魚,握壽司,17,HKD,15.73,salmon,nigiri,,salmon|,images/052_1764563107isKOm.png
+HK,香港,53,赤貝,,赤貝,握壽司,17,HKD,15.73,arkshell,nigiri,,arkshell|,images/053_16976186416AqHy.png
+HK,香港,54,日式叉燒,,日式叉燒,握壽司,17,HKD,15.73,,nigiri,grilled,,images/054_1714470220UKkt9.jpg
+HK,香港,55,炙燒油甘魚配柚子醋蘿蔔蓉,,炙燒油甘魚配柚子醋蘿蔔蓉,握壽司,17,HKD,15.73,yellowtail,"aburi,nigiri","grilled,sweet,yuzu",yellowtail|aburi,images/055_17778572035riko.png
+HK,香港,56,炙燒芝士叉燒,,炙燒芝士叉燒,握壽司,17,HKD,15.73,cheese,"aburi,nigiri",grilled,cheese|aburi,images/056_1714469790v3UtB.png
+HK,香港,57,蒜香叉燒,,蒜香叉燒,握壽司,17,HKD,15.73,,nigiri,"garlic,grilled",,images/057_171446998396HVC.png
+HK,香港,58,油甘魚腩,,油甘魚腩,握壽司,17,HKD,15.73,yellowtail,nigiri,sweet,yellowtail|,images/058_1761919771qLfSx.png
+HK,香港,59,炙燒鹽味生三文魚,,炙燒鹽味生三文魚,握壽司,17,HKD,15.73,salmon,"aburi,nigiri","grilled,salt",salmon|aburi,images/059_1762737573Ok85O.png
+HK,香港,60,炙燒生三文魚田樂味噌,,炙燒生三文魚田樂味噌,握壽司,17,HKD,15.73,salmon,"aburi,nigiri","grilled,sweet",salmon|aburi,images/060_1768875095Kj0BD.png
+HK,香港,61,香蔥生三文魚,,香蔥生三文魚,握壽司,17,HKD,15.73,"onion,salmon",nigiri,,onion+salmon|,images/061_1773368543NPhms.png
+HK,香港,62,日本產帆立貝,,日本產帆立貝,握壽司,17,HKD,15.73,scallop,nigiri,,scallop|,images/062_1775115608vrReB.png
+HK,香港,63,大海螺配檸檬羅勒,,大海螺配檸檬羅勒,握壽司,22,HKD,20.35,whelk,nigiri,"basil,lemon",whelk|,images/063_1714469698p25mn.png
+HK,香港,64,日本真鯛,,日本真鯛,握壽司,22,HKD,20.35,seabream,nigiri,,seabream|,images/064_1696433583waqbx.png
+HK,香港,65,忌廉芝士極上鰻魚,,忌廉芝士極上鰻魚,握壽司,22,HKD,20.35,"cheese,eel",nigiri,,cheese+eel|,images/065_17264096628hWhT.png
+HK,香港,66,海螺雙味,,海螺雙味,握壽司,22,HKD,20.35,whelk,nigiri,,whelk|,images/066_1696433620Qx54f.png
+HK,香港,67,鯖魚押壽司,,鯖魚押壽司,握壽司,22,HKD,20.35,mackerel,nigiri,,mackerel|,images/067_1696433679vMdaR.png
+HK,香港,68,炙燒天然金目鯛,,炙燒天然金目鯛,握壽司,22,HKD,20.35,seabream,"aburi,nigiri",grilled,seabream|aburi,images/068_1772067024xBMv7.png
+HK,香港,69,極上鰻魚,,極上鰻魚,握壽司,22,HKD,20.35,eel,nigiri,,eel|,images/069_1726409684TYqZH.png
+HK,香港,70,大海螺,,大海螺,握壽司,22,HKD,20.35,whelk,nigiri,,whelk|,images/070_1714469683dqgGW.png
+HK,香港,71,炙燒真鯛配柚子醋蘿蔔蓉,,炙燒真鯛配柚子醋蘿蔔蓉,握壽司,22,HKD,20.35,seabream,"aburi,nigiri","grilled,yuzu",seabream|aburi,images/071_1714469849b4miZ.png
+HK,香港,72,醬烤大海螺,,醬烤大海螺,握壽司,22,HKD,20.35,whelk,nigiri,grilled,whelk|,images/072_1714469995d9LXi.png
+HK,香港,73,忌廉芝士生三文魚,,忌廉芝士生三文魚,握壽司,22,HKD,20.35,"cheese,salmon",nigiri,,cheese+salmon|,images/073_1762737589zNh3Q.png
+HK,香港,74,生三文魚腩,,生三文魚腩,握壽司,22,HKD,20.35,salmon,nigiri,,salmon|,images/074_1777022214wxd3Z.png
+HK,香港,75,炸軟殼蟹配飛魚子,,炸軟殼蟹配飛魚子,握壽司,27,HKD,24.98,crab,"karaage,nigiri",fried,crab|karaage,images/075_1696433463wBwHJ.png
+HK,香港,76,原條海鰻,,原條海鰻,握壽司,27,HKD,24.98,eel,nigiri,,eel|,images/076_1726409788Y0DhE.png
+HK,香港,77,特大草蝦天婦羅(淡路島藻鹽),,特大草蝦天婦羅(淡路島藻鹽),握壽司,27,HKD,24.98,shrimp,"nigiri,tempura","fried,salt",shrimp|tempura,images/077_1696433517aRLuy.png
+HK,香港,78,特選大吞拿魚腩,,特選大吞拿魚腩,握壽司,27,HKD,24.98,tuna,nigiri,,tuna|,images/078_1696433529DltJy.png
+HK,香港,79,醬烤特選大吞拿魚腩,,醬烤特選大吞拿魚腩,握壽司,27,HKD,24.98,tuna,nigiri,grilled,tuna|,images/079_1696433544CUcIk.png
+HK,香港,80,炙燒特選大吞拿魚腩配柚子醋蘿蔔蓉,,炙燒特選大吞拿魚腩配柚子醋蘿蔔蓉,握壽司,27,HKD,24.98,tuna,"aburi,nigiri","grilled,yuzu",tuna|aburi,images/080_1714469832kriZF.png
+HK,香港,81,炙燒鹽味特選大吞拿魚腩,,炙燒鹽味特選大吞拿魚腩,握壽司,27,HKD,24.98,tuna,"aburi,nigiri","grilled,salt",tuna|aburi,images/081_1714469904lYd3m.png
+HK,香港,82,特大草蝦天婦羅配蒜味沙律醬,,特大草蝦天婦羅配蒜味沙律醬,握壽司,27,HKD,24.98,shrimp,"nigiri,tempura","fried,garlic",shrimp|tempura,images/082_1714469966EXl6I.png
+HK,香港,83,炸軟殼蟹,,炸軟殼蟹,握壽司,27,HKD,24.98,crab,"karaage,nigiri",fried,crab|karaage,images/083_1758850701JTQRT.png
+HK,香港,84,日本產原隻帆立貝,,日本產原隻帆立貝,握壽司,27,HKD,24.98,scallop,nigiri,,scallop|,images/084_1775115683zfO43.png
+HK,香港,85,生三文魚配三文魚子,,生三文魚配三文魚子,握壽司,27,HKD,24.98,salmon,nigiri,,salmon|,images/085_1777022278OoYon.png
+HK,香港,86,醬烤日本產帆立貝,,醬烤日本產帆立貝,握壽司,27,HKD,24.98,scallop,nigiri,grilled,scallop|,images/086_1775115790v0LyX.png
+HK,香港,87,甜蝦軍艦,,甜蝦軍艦,軍艦・卷物,12,HKD,11.1,shrimp,"gunkan,roll",sweet,shrimp|gunkan,images/087_1695893463XfTst.png
+HK,香港,88,芥末章魚軍艦,,芥末章魚軍艦,軍艦・卷物,12,HKD,11.1,octopus,"gunkan,roll",,octopus|gunkan,images/088_16958934752zDWL.png
+HK,香港,89,蔥花吞拿魚軍艦,,蔥花吞拿魚軍艦,軍艦・卷物,12,HKD,11.1,"onion,tuna","gunkan,roll",,onion+tuna|gunkan,images/089_1695893493yfZ2l.png
+HK,香港,90,生拌海鮮軍艦,,生拌海鮮軍艦,軍艦・卷物,12,HKD,11.1,,"gunkan,roll",,,images/090_1697131411PI2j8.png
+HK,香港,91,炸蝦牛油果卷,,炸蝦牛油果卷,軍艦・卷物,12,HKD,11.1,"avocado,beef,shrimp","gunkan,karaage,roll",fried,avocado+beef+shrimp|karaage+roll,images/091_169589356523fXH.png
+HK,香港,92,海鮮紫菜卷,,海鮮紫菜卷,軍艦・卷物,12,HKD,11.1,,"gunkan,roll",,,images/092_1695894249kmfik.png
+HK,香港,93,飛魚子軍艦,,飛魚子軍艦,軍艦・卷物,12,HKD,11.1,,"gunkan,roll",,,images/093_1695893438ZN41d.png
+HK,香港,94,生拌生三文魚軍艦,,生拌生三文魚軍艦,軍艦・卷物,12,HKD,11.1,salmon,"gunkan,roll",,salmon|gunkan,images/094_1695893420UsQuD.png
+HK,香港,95,腐皮壽司,,腐皮壽司,軍艦・卷物,12,HKD,11.1,,"gunkan,roll",,,images/095_1695893394wVWgK.png
+HK,香港,96,燒鱈魚子配忌廉芝士軍艦,,燒鱈魚子配忌廉芝士軍艦,軍艦・卷物,12,HKD,11.1,"cheese,cod","gunkan,roll",grilled,cheese+cod|gunkan,images/096_1695894270S29lk.png
+HK,香港,97,蟹柳沙律軍艦,,蟹柳沙律軍艦,軍艦・卷物,12,HKD,11.1,crab,"gunkan,roll",,crab|gunkan,images/097_1691479242VzXRX.png
+HK,香港,98,粟米沙律軍艦,,粟米沙律軍艦,軍艦・卷物,12,HKD,11.1,,"gunkan,roll",,,images/098_169148368001ukB.png
+HK,香港,99,松前漬鯡魚卵軍艦,,松前漬鯡魚卵軍艦,軍艦・卷物,12,HKD,11.1,"egg,herring,roe","gunkan,roll",soysauce,egg+herring+roe|gunkan,images/099_17818435023x0CF.png
+HK,香港,100,吞拿魚沙律軍艦,,吞拿魚沙律軍艦,軍艦・卷物,12,HKD,11.1,tuna,"gunkan,roll",,tuna|gunkan,images/100_1697619503QxDWS.png
+HK,香港,101,青瓜卷,,青瓜卷,軍艦・卷物,12,HKD,11.1,,"gunkan,roll",,,images/101_16958935834XkeA.png
+HK,香港,102,鐵火卷(吞拿魚卷),,鐵火卷(吞拿魚卷),軍艦・卷物,12,HKD,11.1,tuna,"gunkan,roll",,tuna|roll,images/102_1691479182aFJ6r.png
+HK,香港,103,吞拿魚蓉新香卷,,吞拿魚蓉新香卷,軍艦・卷物,12,HKD,11.1,tuna,"gunkan,roll",,tuna|roll,images/103_1691479199XX90y.png
+HK,香港,104,蟹柳卷,,蟹柳卷,軍艦・卷物,12,HKD,11.1,crab,"gunkan,roll",,crab|roll,images/104_1791249145VT8Ei.png
+HK,香港,105,花之戀,,花之戀,軍艦・卷物,17,HKD,15.73,,"gunkan,roll",,,images/105_1695891786dOObh.png
+HK,香港,106,松葉蟹軍艦,,松葉蟹軍艦,軍艦・卷物,17,HKD,15.73,crab,"gunkan,roll",,crab|gunkan,images/106_1691482670EtlA0.png
+HK,香港,107,生拌吞拿魚軍艦,,生拌吞拿魚軍艦,軍艦・卷物,17,HKD,15.73,tuna,"gunkan,roll",,tuna|gunkan,images/107_1696433272wBGT8.png
+HK,香港,108,螢光魷魚沖漬軍艦,,螢光魷魚沖漬軍艦,軍艦・卷物,17,HKD,15.73,squid,"gunkan,roll",soysauce,squid|gunkan,images/108_1697613512cZXhM.png
+HK,香港,109,海膽魷魚軍艦,,海膽魷魚軍艦,軍艦・卷物,17,HKD,15.73,"squid,uni","gunkan,roll",,squid+uni|gunkan,images/109_1768875159C9FLa.png
+HK,香港,110,生三文魚牛油果卷,,生三文魚牛油果卷,軍艦・卷物,22,HKD,20.35,"avocado,beef,salmon","gunkan,roll",,avocado+beef+salmon|roll,images/110_1695894412DrF7k.png
+HK,香港,111,鮮蝦牛油果卷,,鮮蝦牛油果卷,軍艦・卷物,22,HKD,20.35,"avocado,beef,shrimp","gunkan,roll",,avocado+beef+shrimp|roll,images/111_1695894425ST80Z.png
+HK,香港,112,三文魚子軍艦,,三文魚子軍艦,軍艦・卷物,22,HKD,20.35,salmon,"gunkan,roll",,salmon|gunkan,images/112_1743557986DCMou.png
+HK,香港,113,鰻魚卷,,鰻魚卷,軍艦・卷物,27,HKD,24.98,eel,"gunkan,roll",,eel|roll,images/113_1726409804A3itd.png
+HK,香港,114,特大虎蝦天婦羅卷,,特大虎蝦天婦羅卷,軍艦・卷物,27,HKD,24.98,shrimp,"gunkan,roll,tempura",fried,shrimp|roll+tempura,images/114_16958943604aCeM.png
+HK,香港,115,極上海膽海苔包,,極上海膽海苔包,軍艦・卷物,27,HKD,24.98,"seaweed,uni","gunkan,roll,tsutsumi",,seaweed+uni|tsutsumi,images/115_1696434009tOm5N.png
+HK,香港,116,明太子沙律醬,,明太子沙律醬,副餐類,3,HKD,2.78,roe,,,roe|,images/116_1772067422tAxe0.png
+HK,香港,117,溫泉蛋,,溫泉蛋,副餐類,6,HKD,5.55,egg,,,egg|,images/117_1777022329BkOG5.png
+HK,香港,118,脆脆炸雞塊 1塊,,脆脆炸雞塊 1塊,副餐類,12,HKD,11.1,chicken,karaage,fried,chicken|karaage,images/118_1773804997m9o34.png
+HK,香港,119,黃金脆薯,,黃金脆薯,副餐類,13,HKD,12.03,,,,,images/119_1697131383De17n.png
+HK,香港,120,日本產蕃薯天婦羅,,日本產蕃薯天婦羅,副餐類,18,HKD,16.65,,tempura,fried,,images/120_17913376727uV3T.png
+HK,香港,121,蕃薯炸蝦天婦羅拼盤(半份),,蕃薯炸蝦天婦羅拼盤(半份),副餐類,18,HKD,16.65,shrimp,"karaage,set,tempura",fried,shrimp|karaage+set+tempura,images/121_1791337635LB72l.png
+HK,香港,122,炸蝦天婦羅,,炸蝦天婦羅,副餐類,18,HKD,16.65,shrimp,"karaage,tempura",fried,shrimp|karaage+tempura,images/122_17645666315mSPj.png
+HK,香港,123,蟹柳天婦羅,,蟹柳天婦羅,副餐類,18,HKD,16.65,crab,tempura,fried,crab|tempura,images/123_1791249352HFkjd.png
+HK,香港,124,珍寶魷魚天婦羅,,珍寶魷魚天婦羅,副餐類,18,HKD,16.65,squid,tempura,fried,squid|tempura,images/124_17912493743fTn3.png
+HK,香港,125,炸三寶,,炸三寶,副餐類,18,HKD,16.65,,karaage,fried,,images/125_1791249392aqtPa.png
+HK,香港,126,炸雞軟骨,,炸雞軟骨,副餐類,19,HKD,17.58,chicken,karaage,fried,chicken|karaage,images/126_1692694218sPIh5.png
+HK,香港,127,茶碗蒸,,茶碗蒸,副餐類,19,HKD,17.58,,chawanmushi,,,images/127_1697619007fkiLa.png
+HK,香港,128,蕃薯炸蝦天婦羅拼盤,,蕃薯炸蝦天婦羅拼盤,副餐類,28,HKD,25.9,shrimp,"karaage,set,tempura",fried,shrimp|karaage+set+tempura,images/128_1791337616BpwIo.png
+HK,香港,129,脆脆炸雞塊 2塊,,脆脆炸雞塊 2塊,副餐類,22,HKD,20.35,chicken,karaage,fried,chicken|karaage,images/129_17738051288x6R8.png
+HK,香港,130,店內特製鰻魚茶碗蒸,,店內特製鰻魚茶碗蒸,副餐類,22,HKD,20.35,eel,chawanmushi,,eel|chawanmushi,images/130_1774416639Leu0t.png
+HK,香港,131,北寄貝刺身,,北寄貝刺身,副餐類,22,HKD,20.35,surfclam,sashimi,,surfclam|sashimi,images/131_1774416673Axupi.png
+HK,香港,132,甜蝦刺身,,甜蝦刺身,副餐類,22,HKD,20.35,shrimp,sashimi,sweet,shrimp|sashimi,images/132_1774416699nTU4I.png
+HK,香港,133,海螺刺身,,海螺刺身,副餐類,22,HKD,20.35,whelk,sashimi,,whelk|sashimi,images/133_1774416721wViXq.png
+HK,香港,134,吞拿魚2種刺身,,吞拿魚2種刺身,副餐類,22,HKD,20.35,tuna,sashimi,,tuna|sashimi,images/134_1774416937FilgB.png
+HK,香港,135,生三文魚刺身盛,,生三文魚刺身盛,副餐類,39,HKD,36.08,salmon,sashimi,,salmon|sashimi,images/135_1696432977WB8Oz.png
+HK,香港,136,日本產帆立貝刺身,,日本產帆立貝刺身,副餐類,42,HKD,38.85,scallop,sashimi,,scallop|sashimi,images/136_17818323468Xs2E.png
+HK,香港,137,赤蝦刺身,,赤蝦刺身,副餐類,39,HKD,36.08,shrimp,sashimi,,shrimp|sashimi,images/137_1716976032N8wgz.png
+HK,香港,138,生三文魚腩刺身,,生三文魚腩刺身,副餐類,48,HKD,44.4,salmon,sashimi,,salmon|sashimi,images/138_1768875277Nqz8I.png
+HK,香港,139,生三文魚腩刺身・油甘魚腩刺身,,生三文魚腩刺身・油甘魚腩刺身,副餐類,48,HKD,44.4,"salmon,yellowtail",sashimi,sweet,salmon+yellowtail|sashimi,images/139_1773805220Rr6XC.png
+HK,香港,140,蜜瓜味雪葩,,蜜瓜味雪葩,甜品・飲料,13,HKD,12.03,,,sweet,,images/140_1696434287iw20P.png
+HK,香港,141,冷凍芒果,,冷凍芒果,甜品・飲料,13,HKD,12.03,mango,,,mango|,images/141_1754271501h8tZr.png
+HK,香港,142,黃豆粉蕨餅,,黃豆粉蕨餅,甜品・飲料,13,HKD,12.03,warabimochi,,,warabimochi|,images/142_1770003464Eoaou.png
+HK,香港,143,朱古力蒙布朗蛋糕,,朱古力蒙布朗蛋糕,甜品・飲料,17,HKD,15.73,egg,cake,,egg|cake,images/143_1782953365S8Cii.png
+HK,香港,144,牛奶味軟雪糕(有曲奇),,牛奶味軟雪糕(有曲奇),甜品・飲料,18,HKD,16.65,beef,,,beef|,images/144_1696464485UhQw7.png
+HK,香港,145,牛奶味軟雪糕,,牛奶味軟雪糕,甜品・飲料,18,HKD,16.65,beef,,,beef|,images/145_17216257433XfhA.png
+HK,香港,146,卡達拉娜,,卡達拉娜,甜品・飲料,22,HKD,20.35,,,,,images/146_1695892114UTHgZ.png
+HK,香港,147,壽司郎經典布甸,,壽司郎經典布甸,甜品・飲料,22,HKD,20.35,,,,,images/147_1696434256zINUB.png
+HK,香港,148,千層蛋糕,,千層蛋糕,甜品・飲料,22,HKD,20.35,egg,cake,,egg|cake,images/148_1695892668oNipL.png
+HK,香港,149,黃豆粉蕨餅芭菲,,黃豆粉蕨餅芭菲,甜品・飲料,27,HKD,24.98,warabimochi,parfait,,warabimochi|parfait,images/149_1774416844z0TY1.png
+HK,香港,150,朱古力香莓芭菲,,朱古力香莓芭菲,甜品・飲料,27,HKD,24.98,,parfait,,,images/150_1695892710QYFA6.png
+HK,香港,151,百事可樂(無糖),,百事可樂(無糖),甜品・飲料,8,HKD,7.4,,drink,,,images/151_1720510820xgwdf.png
+HK,香港,152,百事可樂,,百事可樂,甜品・飲料,8,HKD,7.4,,drink,,,images/152_1720510881YzO9h.jpg
+HK,香港,153,美年達橙汁,,美年達橙汁,甜品・飲料,8,HKD,7.4,,soup,,,images/153_1720510936Lrjc2.jpg
+HK,香港,154,七喜,,七喜,甜品・飲料,8,HKD,7.4,,,,,images/154_1697131428pEKSV.png
+HK,香港,155,維他氣泡檸檬茶,,維他氣泡檸檬茶,甜品・飲料,8,HKD,7.4,,,lemon,,images/155_1696434599y7g29.png
+HK,香港,156,100％蘋果汁,,100％蘋果汁,甜品・飲料,8,HKD,7.4,,"drink,soup",,,images/156_1696434690xJvQH.png
+HK,香港,157,可爾必思,,可爾必思,甜品・飲料,8,HKD,7.4,,,,,images/157_1773368844YHuCj.png
+HK,香港,158,纖解茶,,纖解茶,甜品・飲料,9,HKD,8.33,,,,,images/158_1756975872bh4Ka.png
+HK,香港,159,菊正宗,,菊正宗,甜品・飲料,17,HKD,15.73,,,,,images/159_1696434777O9uzi.png
+HK,香港,160,Horoyoi(葡萄味),,Horoyoi(葡萄味),甜品・飲料,19,HKD,17.58,,,,,images/160_1791248898ksjBc.png
+HK,香港,161,Horoyoi(檸檬蜜柑味),,Horoyoi(檸檬蜜柑味),甜品・飲料,19,HKD,17.58,,,"lemon,sweet",,images/161_1788252374n6MTY.png
+HK,香港,162,三得利頂級啤酒,,三得利頂級啤酒,甜品・飲料,24,HKD,22.2,,drink,,,images/162_1770171923ceJCf.png
+HK,香港,163,梅酒(含梅子),,梅酒(含梅子),甜品・飲料,27,HKD,24.98,,,,,images/163_1696434732w1Zr0.png
+HK,香港,164,威士忌梳打,,威士忌梳打,甜品・飲料,27,HKD,24.98,,,,,images/164_1696434714RjIk0.png
+HK,香港,165,菊正宗(大吟釀),,菊正宗(大吟釀),甜品・飲料,59,HKD,54.58,,,,,images/165_1696434756mm4We.png
+HK,香港,166,A超人氣盛合 一人前,,A超人氣盛合 一人前,外賣自取,88,HKD,81.4,,set,,,images/166_17194501638rrcW.png
+HK,香港,167,A超人氣盛合 二人前,,A超人氣盛合 二人前,外賣自取,176,HKD,162.8,,set,,,images/167_1696433298qqlnN.png
+HK,香港,168,A超人氣盛合 三人前,,A超人氣盛合 三人前,外賣自取,264,HKD,244.2,,set,,,images/168_1719450242r8NVn.png
+HK,香港,169,A 超人氣盛合 四人前,,A 超人氣盛合 四人前,外賣自取,352,HKD,325.6,,set,,,images/169_17194504097r2Y2.png
+HK,香港,170,B壽司郎特製盛合 一人前,,B壽司郎特製盛合 一人前,外賣自取,88,HKD,81.4,,set,,,images/170_1719450178CGGqF.png
+HK,香港,171,B壽司郎特製盛合 二人前,,B壽司郎特製盛合 二人前,外賣自取,176,HKD,162.8,,set,,,images/171_17194502350Z2Nk.png
+HK,香港,172,B壽司郎特製盛合 三人前,,B壽司郎特製盛合 三人前,外賣自取,264,HKD,244.2,,set,,,images/172_1719450250NDNCC.png
+HK,香港,173,B 壽司郎特製盛合 四人前,,B 壽司郎特製盛合 四人前,外賣自取,352,HKD,325.6,,set,,,images/173_1719450435Cfx7I.png
+HK,香港,174,C超值三文魚盛合 一人前,,C超值三文魚盛合 一人前,外賣自取,56,HKD,51.8,salmon,set,,salmon|set,images/174_1719450142OnpZB.png
+HK,香港,175,C超值三文魚盛合 二人前,,C超值三文魚盛合 二人前,外賣自取,112,HKD,103.6,salmon,set,,salmon|set,images/175_17194502052B24e.png
+HK,香港,176,C 超值三文魚盛合(三人前),,C 超值三文魚盛合(三人前),外賣自取,168,HKD,155.4,salmon,set,,salmon|set,images/176_1721281292ca0bF.png
+HK,香港,177,C 超值三文魚盛合 四人前,,C 超值三文魚盛合 四人前,外賣自取,224,HKD,207.2,salmon,set,,salmon|set,images/177_1719450461Qjiyg.png
+HK,香港,178,兒童盛合,,兒童盛合,外賣自取,48,HKD,44.4,,set,,,images/178_1700020266BQGZu.png
+HK,香港,179,特選吞拿魚腩(六貫),,特選吞拿魚腩(六貫),外賣自取,132,HKD,122.1,tuna,,,tuna|,images/179_1697131969Wjd3m.png
+HK,香港,180,迷你飯外賣盛合,,迷你飯外賣盛合,外賣自取,49,HKD,45.33,,set,,,images/180_1788274996UnhzV.png
+HK,香港,181,炸蝦牛油果卷(四貫),,炸蝦牛油果卷(四貫),外賣自取,24,HKD,22.2,"avocado,beef,shrimp","karaage,roll",fried,avocado+beef+shrimp|karaage+roll,images/181_1788275069BKtTa.png
+HK,香港,182,海鮮紫菜卷(四貫),,海鮮紫菜卷(四貫),外賣自取,24,HKD,22.2,,roll,,,images/182_1788275140w21ZQ.png
+HK,香港,183,炸蝦牛油果卷(二貫)+海鮮紫菜卷(二貫),,炸蝦牛油果卷(二貫)+海鮮紫菜卷(二貫),外賣自取,24,HKD,22.2,"avocado,beef,shrimp","karaage,roll",fried,avocado+beef+shrimp|karaage+roll,images/183_17882751673ASxk.png
+HK,香港,184,生三文魚卷(六貫) + 生三文魚牛油果卷(六貫),,生三文魚卷(六貫) + 生三文魚牛油果卷(六貫),外賣自取,61,HKD,56.43,"avocado,beef,salmon",roll,,avocado+beef+salmon|roll,images/184_1788275191lJHym.png
+HK,香港,185,鮮蝦牛油果卷(三貫)+特大虎蝦天婦羅卷(三貫),,鮮蝦牛油果卷(三貫)+特大虎蝦天婦羅卷(三貫),外賣自取,51,HKD,47.18,"avocado,beef,shrimp","roll,tempura",fried,avocado+beef+shrimp|roll+tempura,images/185_1788275221av99L.png
+HK,香港,186,日本產原隻帆立貝(六貫,,日本產原隻帆立貝(六貫,外賣自取,81,HKD,74.93,scallop,,,scallop|,images/186_1775115891WJDd1.png
+HK,香港,187,赤蝦(六貫),,赤蝦(六貫),外賣自取,72,HKD,66.6,shrimp,,,shrimp|,images/187_1697131913wZzEA.png
+HK,香港,188,特選中吞拿魚腩(六貫),,特選中吞拿魚腩(六貫),外賣自取,102,HKD,94.35,tuna,,,tuna|,images/188_1697131952kSxP4.png
+HK,香港,189,生三文魚(六貫),,生三文魚(六貫),外賣自取,51,HKD,47.18,salmon,,,salmon|,images/189_1697131817Oq2Ei.png
+HK,香港,190,油甘魚(六貫),,油甘魚(六貫),外賣自取,51,HKD,47.18,yellowtail,,sweet,yellowtail|,images/190_16971319320IrG2.png
+HK,香港,191,蝦三味(六貫),,蝦三味(六貫),外賣自取,48,HKD,44.4,shrimp,,,shrimp|,images/191_1697131990yH80l.png
+HK,香港,192,玉子燒(六貫),,玉子燒(六貫),外賣自取,36,HKD,33.3,egg,,grilled,egg|,images/192_1697131867CABvO.png
+HK,香港,193,吞拿魚蓉軍艦(六貫),,吞拿魚蓉軍艦(六貫),外賣自取,36,HKD,33.3,tuna,gunkan,,tuna|gunkan,images/193_1697131892myA2k.png
+HK,香港,194,魷魚(六貫),,魷魚(六貫),外賣自取,36,HKD,33.3,squid,,,squid|,images/194_17870246044Hqs6.png
+HK,香港,195,腐皮壽司(六貫),,腐皮壽司(六貫),外賣自取,36,HKD,33.3,,,,,images/195_1787024590BHiwQ.png
+HK,香港,196,生拌生三文魚軍艦(六貫),,生拌生三文魚軍艦(六貫),外賣自取,36,HKD,33.3,salmon,gunkan,,salmon|gunkan,images/196_1787024621OdBDr.png
+HK,香港,197,北寄貝(六貫),,北寄貝(六貫),外賣自取,36,HKD,33.3,surfclam,,,surfclam|,images/197_1787024647txYPN.png
+HK,香港,198,壽司郎6點刺身盛合,,壽司郎6點刺身盛合,外賣自取,88,HKD,81.4,,"sashimi,set",,,images/198_1767661167cZu33.png
+HK,香港,199,香蔥赤蝦(六貫),,香蔥赤蝦(六貫),外賣自取,72,HKD,66.6,"onion,shrimp",,,onion+shrimp|,images/199_1787024677BJ63p.png
+HK,香港,200,油甘魚腩(六貫),,油甘魚腩(六貫),外賣自取,102,HKD,94.35,yellowtail,,sweet,yellowtail|,images/200_17870247276KjRM.png
+HK,香港,201,壽司郎4點刺身盛合,,壽司郎4點刺身盛合,外賣自取,58,HKD,53.65,,"sashimi,set",,,images/201_1767661139syIpT.png
+HK,香港,202,特選大吞拿魚腩刺身,,特選大吞拿魚腩刺身,外賣自取,81,HKD,74.93,tuna,sashimi,,tuna|sashimi,images/202_1697159772IcCeT.png
+HK,香港,203,日本產原隻帆立貝刺身,,日本產原隻帆立貝刺身,外賣自取,54,HKD,49.95,scallop,sashimi,,scallop|sashimi,images/203_1775115955KbUVi.png
+HK,香港,204,赤蝦刺身,,赤蝦刺身,外賣自取,48,HKD,44.4,shrimp,sashimi,,shrimp|sashimi,images/204_1697159735ARjww.png
+HK,香港,205,生三文魚刺身,,生三文魚刺身,外賣自取,34,HKD,31.45,salmon,sashimi,,salmon|sashimi,images/205_1697159695apQxV.png
+HK,香港,206,北寄貝刺身,,北寄貝刺身,外賣自取,22,HKD,20.35,surfclam,sashimi,,surfclam|sashimi,images/206_1787024549SphmN.png
+HK,香港,207,甜蝦刺身,,甜蝦刺身,外賣自取,22,HKD,20.35,shrimp,sashimi,sweet,shrimp|sashimi,images/207_1787024561tlwI9.png
+HK,香港,208,茶碗蒸,,茶碗蒸,外賣自取,22,HKD,20.35,,chawanmushi,,,images/208_1700618337YQIOd.png
+HK,香港,209,千層蛋糕,,千層蛋糕,外賣自取,22,HKD,20.35,egg,cake,,egg|cake,images/209_1791249605hmvpB.png
+HK,香港,210,卡達拉娜,,卡達拉娜,外賣自取,22,HKD,20.35,,,,,images/210_179124962062Xx4.png
+HK,香港,211,壽司郎經典布甸,,壽司郎經典布甸,外賣自取,22,HKD,20.35,,,,,images/211_1791249634cqvH3.png
+HK,香港,212,三文魚腩．玉子燒,,三文魚腩．玉子燒,嚴選二貫,12,HKD,11.1,"egg,salmon",,grilled,egg+salmon|,images/212_1726411364m9F8K.png
+HK,香港,213,三文魚腩．炙燒三文魚腩,,三文魚腩．炙燒三文魚腩,嚴選二貫,12,HKD,11.1,salmon,aburi,grilled,salmon|aburi,images/213_1726411383xY1Wo.png
+HK,香港,214,三文魚腩．魷魚,,三文魚腩．魷魚,嚴選二貫,12,HKD,11.1,"salmon,squid",,,salmon+squid|,images/214_1726411402F6KV6.png
+HK,香港,215,熟蝦．三文魚腩,,熟蝦．三文魚腩,嚴選二貫,12,HKD,11.1,"salmon,shrimp",,,salmon+shrimp|,images/215_1726411419HJGks.png
+HK,香港,216,熟蝦．玉子燒,,熟蝦．玉子燒,嚴選二貫,12,HKD,11.1,"egg,shrimp",,grilled,egg+shrimp|,images/216_1726411434o7i76.png
+HK,香港,217,吞拿魚沙律．粟米沙律軍艦,,吞拿魚沙律．粟米沙律軍艦,嚴選二貫,12,HKD,11.1,tuna,gunkan,,tuna|gunkan,images/217_1726411452iCTCW.png
+HK,香港,218,蟹柳沙律．吞拿魚沙律軍艦,,蟹柳沙律．吞拿魚沙律軍艦,嚴選二貫,12,HKD,11.1,"crab,tuna",gunkan,,crab+tuna|gunkan,images/218_1726411465NSCCO.png
+HK,香港,219,蟹柳沙律．粟米沙律軍艦,,蟹柳沙律．粟米沙律軍艦,嚴選二貫,12,HKD,11.1,crab,gunkan,,crab|gunkan,images/219_1726411479jSFlp.png
+HK,香港,220,白鳥貝．北寄貝,,白鳥貝．北寄貝,嚴選二貫,12,HKD,11.1,surfclam,,,surfclam|,images/220_1727402227aRGDp.png
+HK,香港,221,漬鯡魚卵・飛魚子軍艦,,漬鯡魚卵・飛魚子軍艦,嚴選二貫,12,HKD,11.1,"egg,herring,roe",gunkan,soysauce,egg+herring+roe|gunkan,images/221_17912494959z2Uc.png
+HK,香港,222,腐皮壽司．吞拿魚沙律軍艦,,腐皮壽司．吞拿魚沙律軍艦,嚴選二貫,12,HKD,11.1,tuna,gunkan,,tuna|gunkan,images/222_1727402254ufK67.png
+HK,香港,223,腐皮壽司．粟米沙律軍艦,,腐皮壽司．粟米沙律軍艦,嚴選二貫,12,HKD,11.1,,gunkan,,,images/223_1727402269PIly1.png
+HK,香港,224,腐皮壽司．蟹柳沙律軍艦,,腐皮壽司．蟹柳沙律軍艦,嚴選二貫,12,HKD,11.1,crab,gunkan,,crab|gunkan,images/224_1727402284SRLDe.png
+HK,香港,225,熟蝦．甜蝦,,熟蝦．甜蝦,嚴選二貫,12,HKD,11.1,shrimp,,sweet,shrimp|,images/225_1727402300sDSRj.png
+HK,香港,226,鰻魚．海鰻,,鰻魚．海鰻,嚴選二貫,12,HKD,11.1,eel,,,eel|,images/226_17274023159ee99.png
+HK,香港,227,油甘魚．生三文魚,,油甘魚．生三文魚,嚴選二貫,17,HKD,15.73,"salmon,yellowtail",,sweet,salmon+yellowtail|,images/227_1727402336ALHbl.png

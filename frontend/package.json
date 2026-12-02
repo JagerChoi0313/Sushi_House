@@ -1,10 +1,33 @@
 {
-  "name": "sushi-house-frontend",
+  "name": "sushi-mate-frontend",
   "version": "1.0.0",
   "private": true,
-  "description": "Sushi Mate · H5 本地预览用（HBuilderX 项目本体不含 package.json）",
+  "description": "Sushi Mate 寿司管家 · uni-app + Vue3 前端（H5 预览 / 微信小程序构建）",
   "type": "module",
   "scripts": {
-    "dev:h5": "node _hxdev.mjs 5199"
+    "dev:h5": "node _hxdev.mjs 5199",
+    "build:h5": "node scripts/uni-build.cjs h5",
+    "dev:mp-weixin": "node scripts/uni-build.cjs mp-weixin --watch",
+    "build:mp-weixin": "node scripts/uni-build.cjs mp-weixin",
+    "build:app": "node scripts/uni-build.cjs app"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "3.0.0-alpha-5020720260921001",
+    "@dcloudio/uni-app-plus": "3.0.0-alpha-5020720260921001",
+    "@dcloudio/uni-components": "3.0.0-alpha-5020720260921001",
+    "@dcloudio/uni-h5": "3.0.0-alpha-5020720260921001",
+    "@dcloudio/uni-mp-weixin": "3.0.0-alpha-5020720260921001",
+    "vue": "3.4.21"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-cli-shared": "3.0.0-alpha-5020720260921001",
+    "@dcloudio/uni-h5-vite": "3.0.0-alpha-5020720260921001",
+    "@dcloudio/uni-shared": "3.0.0-alpha-5020720260921001",
+    "@dcloudio/vite-plugin-uni": "3.0.0-alpha-5020720260921001",
+    "sass": "^1.107.1",
+    "vite": "5.2.8"
+  },
+  "engines": {
+    "node": ">=22.5.0"
   }
 }

@@ -1,0 +1,5766 @@
+{
+  "generated_at": "2026-11-07T08:32:31.781Z",
+  "total_dishes": 1298,
+  "annotated": 1134,
+  "groups": [
+    {
+      "ingredients": [
+        "egg"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 6,
+      "sites": {
+        "TW": [
+          {
+            "name": "玉子",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          },
+          {
+            "name": "玉子",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          }
+        ],
+        "JP": [
+          {
+            "name": "たまご",
+            "nameJa": "",
+            "price": 120,
+            "cny": 6,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "계란말이",
+            "nameJa": "たまご",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "肉类/其他"
+          },
+          {
+            "name": "스팸 계란말이",
+            "nameJa": "スパム玉子",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "肉类/其他"
+          },
+          {
+            "name": "계란찜",
+            "nameJa": "茶碗蒸し",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "副餐"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Japanese Omelette",
+            "nameJa": "たまご",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Wishout Egg",
+            "nameJa": "（玉子なし）",
+            "price": 6.6,
+            "cny": 29.7,
+            "cat": "面类"
+          },
+          {
+            "name": "Wishout Egg",
+            "nameJa": "（玉子なし）",
+            "price": 7.1,
+            "cny": 36,
+            "cat": "面类"
+          },
+          {
+            "name": "Wishout Egg",
+            "nameJa": "（玉子なし）",
+            "price": 7.6,
+            "cny": 38.7,
+            "cat": "面类"
+          },
+          {
+            "name": "Wishout Egg",
+            "nameJa": "（玉子なし）",
+            "price": 7.7,
+            "cny": 36,
+            "cat": "面类"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Tamago",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Tamago",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Yakiniku Kalbi Onsen Tamago",
+            "nameJa": "",
+            "price": 55000,
+            "cny": 24.8,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Topping: Onsen Tamago",
+            "nameJa": "",
+            "price": 15000,
+            "cny": 6.8,
+            "cat": "加料"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "onion",
+        "salmon"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 6,
+      "sites": {
+        "TW": [
+          {
+            "name": "洋蔥鮭魚",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "握壽司"
+          }
+        ],
+        "JP": [
+          {
+            "name": "オニオンサーモン",
+            "nameJa": "",
+            "price": 140,
+            "cny": 7,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "연어 양파",
+            "nameJa": "サーモンオニオン",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Onion Salmon",
+            "nameJa": "オニオンサーモン",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Salmon with Onion",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Salmon with Onion",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "salmon"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 6,
+      "sites": {
+        "TW": [
+          {
+            "name": "鮭魚",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          },
+          {
+            "name": "鮭魚腹",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          },
+          {
+            "name": "蕃茄鮭魚生菜包",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "握壽司"
+          },
+          {
+            "name": "生鮭魚",
+            "nameJa": "",
+            "price": 60,
+            "cny": 14,
+            "cat": "握壽司"
+          },
+          {
+            "name": "鮭魚",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "鮭魚腹",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "生鮭魚",
+            "nameJa": "",
+            "price": 60,
+            "cny": 14,
+            "cat": "外帶菜單"
+          }
+        ],
+        "JP": [
+          {
+            "name": "サーモン",
+            "nameJa": "",
+            "price": 120,
+            "cny": 6,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "생연어",
+            "nameJa": "生サーモン",
+            "price": 3900,
+            "cny": 19.9,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          },
+          {
+            "name": "생연어 대뱃살",
+            "nameJa": "生サ-モン大とろ",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          },
+          {
+            "name": "연어 포케",
+            "nameJa": "サーモンポキ",
+            "price": 8900,
+            "cny": 45.4,
+            "cat": "副餐"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Salmon",
+            "nameJa": "サーモン",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Salmon Belly",
+            "nameJa": "ハラス",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Big Cut Fresh Salmon",
+            "nameJa": "大切りサーモン",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Fresh Salmon",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Fresh Salmon Oshizushi (1pc)",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "卷类"
+          },
+          {
+            "name": "Jumbo Salmon Belly",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Assorted Salmon",
+            "nameJa": "",
+            "price": 10.8,
+            "cny": 18.1,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Fresh Salmon",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Fresh Salmon Belly",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Jumbo Salmon Belly",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Salmon Belly Kimbap",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "卷类"
+          },
+          {
+            "name": "Salmon Yukke",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Fresh Fatty Salmon",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "shrimp"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 6,
+      "sites": {
+        "TW": [
+          {
+            "name": "赤蝦",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          },
+          {
+            "name": "鮮蝦",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          },
+          {
+            "name": "生鮮蝦",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          },
+          {
+            "name": "番茄鮮蝦生菜包",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "握壽司"
+          },
+          {
+            "name": "鮮蝦雙拼",
+            "nameJa": "",
+            "price": 60,
+            "cny": 14,
+            "cat": "握壽司"
+          },
+          {
+            "name": "鮮蝦3貫",
+            "nameJa": "",
+            "price": 80,
+            "cny": 18,
+            "cat": "握壽司"
+          },
+          {
+            "name": "赤蝦",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "鮮蝦",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "生鮮蝦",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "鮮蝦雙拼",
+            "nameJa": "",
+            "price": 60,
+            "cny": 14,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "鮮蝦3貫",
+            "nameJa": "",
+            "price": 80,
+            "cny": 18,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "鮮蝦天滿滿",
+            "nameJa": "",
+            "price": 100,
+            "cny": 23,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "鮮蝦天滿滿",
+            "nameJa": "",
+            "price": 100,
+            "cny": 23,
+            "cat": "副餐類"
+          }
+        ],
+        "JP": [
+          {
+            "name": "えび",
+            "nameJa": "",
+            "price": 120,
+            "cny": 6,
+            "cat": "握寿司"
+          },
+          {
+            "name": "生えび",
+            "nameJa": "",
+            "price": 140,
+            "cny": 7,
+            "cat": "握寿司"
+          },
+          {
+            "name": "大えび",
+            "nameJa": "",
+            "price": 180,
+            "cny": 9,
+            "cat": "握寿司"
+          },
+          {
+            "name": "店内仕込み 天然大えび",
+            "nameJa": "",
+            "price": 310,
+            "cny": 15,
+            "cat": "握寿司"
+          },
+          {
+            "name": "赤えび",
+            "nameJa": "",
+            "price": 120,
+            "cny": 6,
+            "cat": "握寿司"
+          },
+          {
+            "name": "特大赤えび 頭付き",
+            "nameJa": "",
+            "price": 280,
+            "cny": 13,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "초새우",
+            "nameJa": "すしえび",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "虾/贝/鱿鱼"
+          },
+          {
+            "name": "생새우",
+            "nameJa": "生えび",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "虾/贝/鱿鱼"
+          },
+          {
+            "name": "단새우",
+            "nameJa": "甘えび",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "虾/贝/鱿鱼"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Shrimp",
+            "nameJa": "えび",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Big Red Shrimp",
+            "nameJa": "あまえび",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Shin Koji Big Red Shrimp",
+            "nameJa": "新香えび",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Fresh Red Shrimp",
+            "nameJa": "生えび",
+            "price": 5.2,
+            "cny": 26,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Red Shrimp",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Raw Shrimp",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Shrimp",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Jumbo Shrimp Oshizushi (1pc)",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "卷类"
+          },
+          {
+            "name": "Assorted Shrimp",
+            "nameJa": "",
+            "price": 10.8,
+            "cny": 18.1,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Akaebi",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Ebi",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Akaebi with Shrimp Sauce",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Amaebi",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Ebi",
+            "nameJa": "",
+            "price": 14000,
+            "cny": 6.3,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Raw Shrimp",
+            "nameJa": "",
+            "price": 14000,
+            "cny": 6.3,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Yaki-zaru Ebi",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Blanched Shrimp",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Akaebi w/ Shrimp Sauce",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Ebi Broth Abura Soba",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "面类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "squid"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 6,
+      "sites": {
+        "TW": [
+          {
+            "name": "花枝",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          },
+          {
+            "name": "烏賊",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          },
+          {
+            "name": "沖繩縣產菱鰭烏賊",
+            "nameJa": "",
+            "price": 60,
+            "cny": 14,
+            "cat": "握壽司"
+          },
+          {
+            "name": "花枝",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "烏賊",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          }
+        ],
+        "JP": [
+          {
+            "name": "コウイカ",
+            "nameJa": "",
+            "price": 140,
+            "cny": 7,
+            "cat": "握寿司"
+          },
+          {
+            "name": "大切りムラサキいか食べ比べ",
+            "nameJa": "",
+            "price": 110,
+            "cny": 5,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "오징어",
+            "nameJa": "まいか",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "虾/贝/鱿鱼"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Whole Squid",
+            "nameJa": "いか",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Squid",
+            "nameJa": "いか",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Squid",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Ika",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "tuna"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 6,
+      "sites": {
+        "TW": [
+          {
+            "name": "橙醋蘿蔔泥長鰭鮪腹",
+            "nameJa": "",
+            "price": 60,
+            "cny": 14,
+            "cat": "期間限定"
+          },
+          {
+            "name": "鮪魚雙饗",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          },
+          {
+            "name": "鮪魚",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          },
+          {
+            "name": "黑鮪魚中腹",
+            "nameJa": "",
+            "price": 70,
+            "cny": 16,
+            "cat": "握壽司"
+          },
+          {
+            "name": "黑鮪魚大腹",
+            "nameJa": "",
+            "price": 100,
+            "cny": 23,
+            "cat": "握壽司"
+          },
+          {
+            "name": "鮪魚",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "黑鮪魚中腹",
+            "nameJa": "",
+            "price": 70,
+            "cny": 16,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "黑鮪魚大腹",
+            "nameJa": "",
+            "price": 100,
+            "cny": 23,
+            "cat": "外帶菜單"
+          }
+        ],
+        "JP": [
+          {
+            "name": "厳選 天然本鮪大とろ",
+            "nameJa": "",
+            "price": 470,
+            "cny": 23,
+            "cat": "握寿司"
+          },
+          {
+            "name": "厳選まぐろ赤身",
+            "nameJa": "",
+            "price": 150,
+            "cny": 7,
+            "cat": "握寿司"
+          },
+          {
+            "name": "厳選 天然本鮪赤身",
+            "nameJa": "",
+            "price": 310,
+            "cny": 15,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "참치 속살",
+            "nameJa": "まぐろ",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          },
+          {
+            "name": "혼마구로 중뱃살",
+            "nameJa": "本まぐろ中とろ",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          },
+          {
+            "name": "빈도로 타다키 시오다레",
+            "nameJa": "びんちょうたたき塩だれ",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          },
+          {
+            "name": "빈도로 타다키 폰즈무즙",
+            "nameJa": "びんちょうたたきおろしポン酢",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          },
+          {
+            "name": "혼마구로 대뱃살",
+            "nameJa": "本まぐろ大とろ",
+            "price": 5000,
+            "cny": 25.5,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          },
+          {
+            "name": "미니 참치 돈부리",
+            "nameJa": "ミニねぎまぐろ丼",
+            "price": 3500,
+            "cny": 17.9,
+            "cat": "副餐"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Tuna",
+            "nameJa": "まぐろ",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Albacore Tuna",
+            "nameJa": "びんちょう",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Shin Koji Tuna",
+            "nameJa": "新香巻き",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Otoro Fatty Tuna",
+            "nameJa": "大とろ",
+            "price": 5.2,
+            "cny": 26,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Hon-Maguro Fatty Tuna",
+            "nameJa": "本まぐろ大とろ",
+            "price": 5.2,
+            "cny": 26,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Premium Triple Tuna Plate",
+            "nameJa": "まぐろ盛り合わせ",
+            "price": 10.2,
+            "cny": 54.6,
+            "cat": "刺身"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Maguro",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Bincho Maguro",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Medium Fatty Bluefin Tuna (Chutoro)",
+            "nameJa": "",
+            "price": 10.8,
+            "cny": 18.1,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Fatty Bluefin Tuna (Otoro)",
+            "nameJa": "",
+            "price": 15.8,
+            "cny": 26.5,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Fresh Maguro",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Maguro Yukke",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Fatty Tuna Special",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Tuna Broth Abura Soba",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "面类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "tuna"
+      ],
+      "form": null,
+      "flavor": "soysauce",
+      "site_count": 6,
+      "sites": {
+        "TW": [
+          {
+            "name": "醃漬鮪魚",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "握壽司"
+          },
+          {
+            "name": "醃漬鮪魚",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "外帶菜單"
+          }
+        ],
+        "JP": [
+          {
+            "name": "厳選 天然本鮪大とろ焦がし醤油",
+            "nameJa": "",
+            "price": 470,
+            "cny": 23,
+            "cat": "握寿司"
+          },
+          {
+            "name": "厳選まぐろ赤身 煮切り醤油漬け",
+            "nameJa": "",
+            "price": 180,
+            "cny": 9,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "즈케 참치 속살",
+            "nameJa": "漬けまぐろ",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Tuna Marinated in Soy Sauce",
+            "nameJa": "漬けまぐろ",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Maguro with Soy Sauce",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Maguro with Soy Sauce Marinated",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "avocado",
+        "shrimp"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 5,
+      "sites": {
+        "TW": [
+          {
+            "name": "酪梨鮮蝦",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          },
+          {
+            "name": "酪梨鮮蝦",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          }
+        ],
+        "JP": [
+          {
+            "name": "えびアボカド",
+            "nameJa": "",
+            "price": 140,
+            "cny": 7,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "새우 아보카도",
+            "nameJa": "えびアボカド",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "虾/贝/鱿鱼"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Shrimp with Avocado",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Ebi with Avocado",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "inari"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 5,
+      "sites": {
+        "TW": [
+          {
+            "name": "豆皮壽司",
+            "nameJa": "",
+            "price": 30,
+            "cny": 7,
+            "cat": "握壽司"
+          },
+          {
+            "name": "豆皮壽司",
+            "nameJa": "",
+            "price": 30,
+            "cny": 7,
+            "cat": "卷類"
+          }
+        ],
+        "KR": [
+          {
+            "name": "유부 초밥",
+            "nameJa": "いなり",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "肉类/其他"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Inari",
+            "nameJa": "いなり",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Energy Boost Inari",
+            "nameJa": "いなり（スタミナ）",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Inari",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Inari",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Topping: Kitsune",
+            "nameJa": "",
+            "price": 8000,
+            "cny": 3.6,
+            "cat": "加料"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "inari"
+      ],
+      "form": "udon",
+      "flavor": null,
+      "site_count": 5,
+      "sites": {
+        "TW": [
+          {
+            "name": "豆皮烏龍麵",
+            "nameJa": "",
+            "price": 110,
+            "cny": 25,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "豆皮烏龍麵",
+            "nameJa": "",
+            "price": 110,
+            "cny": 25,
+            "cat": "麵類"
+          }
+        ],
+        "KR": [
+          {
+            "name": "유부 우동",
+            "nameJa": "きつねうどん",
+            "price": 4500,
+            "cny": 23,
+            "cat": "副餐"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Kitsune Udon",
+            "nameJa": "きつねうどん",
+            "price": 6.6,
+            "cny": 33.4,
+            "cat": "面类"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Kitsune Udon",
+            "nameJa": "",
+            "price": 13.8,
+            "cny": 23.2,
+            "cat": "面类"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Kitsune Udon",
+            "nameJa": "",
+            "price": 44000,
+            "cny": 19.8,
+            "cat": "面类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "mango"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 5,
+      "sites": {
+        "TW": [
+          {
+            "name": "芒果雪花冰",
+            "nameJa": "",
+            "price": 110,
+            "cny": 25,
+            "cat": "甜點"
+          }
+        ],
+        "JP": [
+          {
+            "name": "フローズンマンゴー",
+            "nameJa": "",
+            "price": 170,
+            "cny": 8,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "애플망고 푸딩",
+            "nameJa": "アップルマンゴープリン",
+            "price": 2800,
+            "cny": 14.3,
+            "cat": "甜点/饮料"
+          },
+          {
+            "name": "애플망고 에이드",
+            "nameJa": "アップルマンゴーエイド",
+            "price": 3900,
+            "cny": 19.9,
+            "cat": "甜点/饮料"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Mango Shaved Ice",
+            "nameJa": "マンゴーかき氷",
+            "price": 4.8,
+            "cny": 25.4,
+            "cat": "甜点"
+          },
+          {
+            "name": "Mango Shaved Ice with Soft Serve",
+            "nameJa": "マンゴーかき氷ソフトクリーム添え",
+            "price": 5.8,
+            "cny": 30.7,
+            "cat": "甜点"
+          },
+          {
+            "name": "Soft Serve with Mango Sauce",
+            "nameJa": "ソフトクリームマンゴーソース",
+            "price": 4.3,
+            "cny": 21.2,
+            "cat": "甜点"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Frozen Mango",
+            "nameJa": "",
+            "price": 6,
+            "cny": 10.1,
+            "cat": "甜点"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "octopus"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 5,
+      "sites": {
+        "TW": [
+          {
+            "name": "番茶煮水章魚",
+            "nameJa": "",
+            "price": 70,
+            "cny": 16,
+            "cat": "期間限定"
+          },
+          {
+            "name": "橙醋果凍生章魚",
+            "nameJa": "",
+            "price": 60,
+            "cny": 14,
+            "cat": "握壽司"
+          },
+          {
+            "name": "北海道產水章魚",
+            "nameJa": "",
+            "price": 60,
+            "cny": 14,
+            "cat": "握壽司"
+          }
+        ],
+        "JP": [
+          {
+            "name": "たこ",
+            "nameJa": "",
+            "price": 180,
+            "cny": 9,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "문어",
+            "nameJa": "たこ",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "虾/贝/鱿鱼"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Japanese Octopus",
+            "nameJa": "たこ",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Raw Octopus",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Octopus",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "scallop"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 5,
+      "sites": {
+        "JP": [
+          {
+            "name": "ほたて3貫盛り",
+            "nameJa": "",
+            "price": 660,
+            "cny": 32,
+            "cat": "套餐"
+          },
+          {
+            "name": "国産ほたて貝柱 1貫",
+            "nameJa": "",
+            "price": 110,
+            "cny": 5,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "찐가리비",
+            "nameJa": "蒸し帆立",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "虾/贝/鱿鱼"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Steamed Scallop",
+            "nameJa": "蒸しほたて",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Jumbo Scallop",
+            "nameJa": "ジャンボほたて",
+            "price": 5.2,
+            "cny": 26,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Raw Scallop",
+            "nameJa": "",
+            "price": 10.8,
+            "cny": 18.1,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Hotate",
+            "nameJa": "",
+            "price": 44000,
+            "cny": 19.8,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Scallop (Hotate)",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "seabream"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 5,
+      "sites": {
+        "TW": [
+          {
+            "name": "金目鯛雙味",
+            "nameJa": "",
+            "price": 70,
+            "cny": 16,
+            "cat": "握壽司"
+          }
+        ],
+        "JP": [
+          {
+            "name": "店内仕込み 活〆真鯛",
+            "nameJa": "",
+            "price": 310,
+            "cny": 15,
+            "cat": "握寿司"
+          },
+          {
+            "name": "活〆真鯛",
+            "nameJa": "",
+            "price": 200,
+            "cny": 10,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "도미",
+            "nameJa": "鯛",
+            "price": 5000,
+            "cny": 25.5,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Red Snapper (Tai)",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Red Sea Bream",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Sea Bream",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "seaweed"
+      ],
+      "form": "misosoup+soup",
+      "flavor": "sweet",
+      "site_count": 5,
+      "sites": {
+        "TW": [
+          {
+            "name": "海苔味噌湯",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "海苔味噌湯",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "湯類"
+          }
+        ],
+        "JP": [
+          {
+            "name": "あおさと海苔の味噌汁",
+            "nameJa": "",
+            "price": 240,
+            "cny": 12,
+            "cat": "汤类"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Seaweed Miso Soup",
+            "nameJa": "あおさの味噌汁",
+            "price": 3.1,
+            "cny": 14.8,
+            "cat": "汤类"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Miso Soup with Seaweed",
+            "nameJa": "",
+            "price": 8,
+            "cny": 13.4,
+            "cat": "汤类"
+          },
+          {
+            "name": "Miso Soup with Clam and Seaweed",
+            "nameJa": "",
+            "price": 8,
+            "cny": 13.4,
+            "cat": "汤类"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Asari & Seaweed Miso Soup",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "汤类"
+          },
+          {
+            "name": "Seaweed Miso Soup",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "汤类"
+          },
+          {
+            "name": "Wakame Miso Soup",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "汤类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "tuna"
+      ],
+      "form": "roll",
+      "flavor": null,
+      "site_count": 5,
+      "sites": {
+        "TW": [
+          {
+            "name": "鮪魚泥細卷",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "卷類"
+          },
+          {
+            "name": "鮪魚泥細卷",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          }
+        ],
+        "JP": [
+          {
+            "name": "まぐたく巻",
+            "nameJa": "",
+            "price": 180,
+            "cny": 9,
+            "cat": "卷类"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Tuna Roll",
+            "nameJa": "鉄火巻",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Minced Tuna Roll",
+            "nameJa": "ねぎとろ巻",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Tuna Roll",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "卷类"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Maguro with Pickled Radish Roll",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "卷类"
+          },
+          {
+            "name": "Negi Maguro Roll",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "卷类"
+          },
+          {
+            "name": "Maguro Roll",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "卷类"
+          },
+          {
+            "name": "Tuna Thin Roll",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "卷类"
+          },
+          {
+            "name": "Chopped Tuna & Negi Thin Roll",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "卷类"
+          },
+          {
+            "name": "Chopped Tuna & Pickled Radish Thin Roll",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "卷类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "avocado",
+        "salmon"
+      ],
+      "form": "roll",
+      "flavor": null,
+      "site_count": 4,
+      "sites": {
+        "JP": [
+          {
+            "name": "生サーモンアボカドすしロール",
+            "nameJa": "",
+            "price": 570,
+            "cny": 27,
+            "cat": "握寿司"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Salmon Avocado Roll",
+            "nameJa": "サーモンアボカドロール",
+            "price": 5.2,
+            "cny": 26,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Salmon with Avocado Roll",
+            "nameJa": "",
+            "price": 15.8,
+            "cny": 26.5,
+            "cat": "卷类"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Fresh Salmon with Avocado Roll",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "卷类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "beef"
+      ],
+      "form": "udon",
+      "flavor": null,
+      "site_count": 4,
+      "sites": {
+        "TW": [
+          {
+            "name": "牛肉烏龍麵",
+            "nameJa": "",
+            "price": 110,
+            "cny": 25,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "牛肉烏龍麵",
+            "nameJa": "",
+            "price": 110,
+            "cny": 25,
+            "cat": "麵類"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Beef Udon",
+            "nameJa": "肉うどん",
+            "price": 6.6,
+            "cny": 36.6,
+            "cat": "面类"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Beef Udon",
+            "nameJa": "",
+            "price": 15.8,
+            "cny": 26.5,
+            "cat": "面类"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Beef Udon",
+            "nameJa": "",
+            "price": 44000,
+            "cny": 19.8,
+            "cat": "面类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "crab"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 4,
+      "sites": {
+        "TW": [
+          {
+            "name": "極上蟹味棒",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          },
+          {
+            "name": "極上蟹味棒",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          }
+        ],
+        "JP": [
+          {
+            "name": "大型生本ずわい蟹",
+            "nameJa": "",
+            "price": 360,
+            "cny": 17,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "게살 크런치 데마끼",
+            "nameJa": "カニコロッケ風手巻き",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "军舰/卷类"
+          },
+          {
+            "name": "게살 크림 이쿠라 모나카",
+            "nameJa": "カニクリームといくら最中",
+            "price": 5000,
+            "cny": 25.5,
+            "cat": "军舰/卷类"
+          },
+          {
+            "name": "우엉 아게",
+            "nameJa": "ごぼう唐揚げ",
+            "price": 3500,
+            "cny": 17.9,
+            "cat": "副餐"
+          },
+          {
+            "name": "카라아게（S）",
+            "nameJa": "唐揚げ（S）",
+            "price": 3500,
+            "cny": 17.9,
+            "cat": "副餐"
+          },
+          {
+            "name": "카라아게 시오다레 (S)",
+            "nameJa": "唐揚げ塩だれ（S）",
+            "price": 3500,
+            "cny": 17.9,
+            "cat": "副餐"
+          },
+          {
+            "name": "카라아게",
+            "nameJa": "唐揚げ",
+            "price": 4900,
+            "cny": 25,
+            "cat": "副餐"
+          },
+          {
+            "name": "카라아게 시오다레",
+            "nameJa": "唐揚げ塩だれ",
+            "price": 4900,
+            "cny": 25,
+            "cat": "副餐"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Crab Butter",
+            "nameJa": "かにバター",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Crab Mentaiko",
+            "nameJa": "かに明太子",
+            "price": 5.2,
+            "cny": 26,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Crab Butter and Crab Meat",
+            "nameJa": "かにバターかに身",
+            "price": 5.2,
+            "cny": 26,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "cucumber"
+      ],
+      "form": "roll",
+      "flavor": null,
+      "site_count": 4,
+      "sites": {
+        "TW": [
+          {
+            "name": "小黃瓜卷",
+            "nameJa": "",
+            "price": 30,
+            "cny": 7,
+            "cat": "卷類"
+          },
+          {
+            "name": "小黃瓜卷",
+            "nameJa": "",
+            "price": 30,
+            "cny": 7,
+            "cat": "外帶菜單"
+          }
+        ],
+        "JP": [
+          {
+            "name": "きゅうり巻",
+            "nameJa": "",
+            "price": 120,
+            "cny": 6,
+            "cat": "卷类"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Cucumber Roll",
+            "nameJa": "かっぱ巻",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Cucumber Roll",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "卷类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "edamame"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 4,
+      "sites": {
+        "TW": [
+          {
+            "name": "毛豆",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Edamame",
+            "nameJa": "枝豆",
+            "price": 2.8,
+            "cny": 12.7,
+            "cat": "副餐"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Edamame",
+            "nameJa": "",
+            "price": 6,
+            "cny": 10.1,
+            "cat": "副餐"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Edamame",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "副餐"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "eel"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 4,
+      "sites": {
+        "TW": [
+          {
+            "name": "極上鰻魚",
+            "nameJa": "",
+            "price": 80,
+            "cny": 18,
+            "cat": "握壽司"
+          },
+          {
+            "name": "極上鰻魚",
+            "nameJa": "",
+            "price": 80,
+            "cny": 18,
+            "cat": "外帶菜單"
+          }
+        ],
+        "JP": [
+          {
+            "name": "店内切りうなぎ",
+            "nameJa": "",
+            "price": 310,
+            "cny": 15,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "장어",
+            "nameJa": "うなぎ",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "肉类/其他"
+          },
+          {
+            "name": "미니 장어 돈부리",
+            "nameJa": "ミニうなたま丼",
+            "price": 3500,
+            "cny": 17.9,
+            "cat": "副餐"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Jumbo Unagi",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "engawa"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 4,
+      "sites": {
+        "JP": [
+          {
+            "name": "えんがわ",
+            "nameJa": "",
+            "price": 180,
+            "cny": 9,
+            "cat": "握寿司"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Engawa (Fin)",
+            "nameJa": "えんがわ",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Engawa",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Engawa",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "onion",
+        "tuna"
+      ],
+      "form": "gunkan",
+      "flavor": null,
+      "site_count": 4,
+      "sites": {
+        "TW": [
+          {
+            "name": "蔥花鮪魚軍艦",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "軍艦"
+          },
+          {
+            "name": "蔥花鮪魚軍艦",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          }
+        ],
+        "JP": [
+          {
+            "name": "ねぎまぐろ軍艦",
+            "nameJa": "",
+            "price": 120,
+            "cny": 6,
+            "cat": "军舰"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Tuna with Green Onion Gunkan",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "军舰"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Tuna Minced with Green Onion Gunkan",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "军舰"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "potato"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 4,
+      "sites": {
+        "TW": [
+          {
+            "name": "地瓜薯條",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "地瓜薯條",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "副餐類"
+          }
+        ],
+        "SG": [
+          {
+            "name": "French Fries",
+            "nameJa": "フライドポテト",
+            "price": 3.1,
+            "cny": 14.8,
+            "cat": "副餐"
+          }
+        ],
+        "MY": [
+          {
+            "name": "French Fries",
+            "nameJa": "",
+            "price": 6,
+            "cny": 10.1,
+            "cat": "副餐"
+          }
+        ],
+        "ID": [
+          {
+            "name": "French Fries",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "副餐"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "roe"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 4,
+      "sites": {
+        "JP": [
+          {
+            "name": "数の子",
+            "nameJa": "",
+            "price": 180,
+            "cny": 9,
+            "cat": "握寿司"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Flying Fish Roe",
+            "nameJa": "とびっこ",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Ikura Roe Wrap",
+            "nameJa": "いくら包み",
+            "price": 5.2,
+            "cny": 26,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Kazunoko",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Tobiko",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Ikura",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "salmon"
+      ],
+      "form": "sashimi",
+      "flavor": null,
+      "site_count": 4,
+      "sites": {
+        "TW": [
+          {
+            "name": "鮭魚刺身",
+            "nameJa": "",
+            "price": 120,
+            "cny": 27,
+            "cat": "副餐類"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Fresh Salmon Sashimi",
+            "nameJa": "サーモン刺身",
+            "price": 5.3,
+            "cny": 26.5,
+            "cat": "刺身"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Fresh Salmon Sashimi",
+            "nameJa": "",
+            "price": 15.8,
+            "cny": 26.5,
+            "cat": "刺身"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Sashimi (Salmon)",
+            "nameJa": "",
+            "price": 44000,
+            "cny": 19.8,
+            "cat": "刺身"
+          },
+          {
+            "name": "Sashimi Salmon",
+            "nameJa": "",
+            "price": 70000,
+            "cny": 31.5,
+            "cat": "刺身"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "salmon"
+      ],
+      "form": "salad",
+      "flavor": null,
+      "site_count": 4,
+      "sites": {
+        "JP": [
+          {
+            "name": "サーモンのサラダ寿司",
+            "nameJa": "",
+            "price": 160,
+            "cny": 8,
+            "cat": "副餐"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Salmon Salad",
+            "nameJa": "サーモンサラダ",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Mini Fresh Salmon Salad",
+            "nameJa": "",
+            "price": 8,
+            "cny": 13.4,
+            "cat": "副餐"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Salmon Lettuce Salad",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "副餐"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "shrimp"
+      ],
+      "form": null,
+      "flavor": "sweet",
+      "site_count": 4,
+      "sites": {
+        "TW": [
+          {
+            "name": "甜蝦",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "握壽司"
+          },
+          {
+            "name": "甜蝦",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "外帶菜單"
+          }
+        ],
+        "JP": [
+          {
+            "name": "甘えび",
+            "nameJa": "",
+            "price": 140,
+            "cny": 7,
+            "cat": "握寿司"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Sweet Shrimp",
+            "nameJa": "甘えび",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Sweet Shrimp",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "shrimp"
+      ],
+      "form": "tempura",
+      "flavor": "fried",
+      "site_count": 4,
+      "sites": {
+        "TW": [
+          {
+            "name": "鮮蝦天婦羅",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "握壽司"
+          },
+          {
+            "name": "鮮蝦天婦羅",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "外帶菜單"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Shrimp Tempura",
+            "nameJa": "エビ天",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Shrimp Tempura",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "副餐"
+          },
+          {
+            "name": "Assorted Shrimp Tempura",
+            "nameJa": "",
+            "price": 15.8,
+            "cny": 26.5,
+            "cat": "副餐"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Ebi Tempura",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Marugoto Ebi Tempura",
+            "nameJa": "",
+            "price": 44000,
+            "cny": 19.8,
+            "cat": "副餐"
+          },
+          {
+            "name": "Ebi Tempura",
+            "nameJa": "",
+            "price": 14000,
+            "cny": 6.3,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Ebi & Kanikama Tempura",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Topping: Ebi Tempura",
+            "nameJa": "",
+            "price": 14000,
+            "cny": 6.3,
+            "cat": "加料"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "tuna"
+      ],
+      "form": "gunkan",
+      "flavor": null,
+      "site_count": 4,
+      "sites": {
+        "JP": [
+          {
+            "name": "まぐたく軍艦",
+            "nameJa": "",
+            "price": 120,
+            "cny": 6,
+            "cat": "军舰"
+          },
+          {
+            "name": "まぐろとろろ軍艦",
+            "nameJa": "",
+            "price": 120,
+            "cny": 6,
+            "cat": "军舰"
+          }
+        ],
+        "KR": [
+          {
+            "name": "참치 단무지 군함",
+            "nameJa": "まぐたく軍艦",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "军舰/卷类"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Minced Tuna Gunkan",
+            "nameJa": "ねぎとろ",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Tuna with Pickled Radish Gunkan",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "军舰"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "whelk"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 4,
+      "sites": {
+        "JP": [
+          {
+            "name": "つぶ貝",
+            "nameJa": "",
+            "price": 220,
+            "cny": 11,
+            "cat": "握寿司"
+          },
+          {
+            "name": "つぶ貝食べ比べ",
+            "nameJa": "",
+            "price": 240,
+            "cny": 12,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "백골뱅이",
+            "nameJa": "つぶ貝",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "虾/贝/鱿鱼"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Whelk Shellfish",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Tsubugai",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "yellowtail"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 4,
+      "sites": {
+        "TW": [
+          {
+            "name": "鰤魚2貫",
+            "nameJa": "",
+            "price": 80,
+            "cny": 18,
+            "cat": "握壽司"
+          },
+          {
+            "name": "大切鰤魚腹",
+            "nameJa": "",
+            "price": 80,
+            "cny": 18,
+            "cat": "握壽司"
+          }
+        ],
+        "JP": [
+          {
+            "name": "活〆はまち",
+            "nameJa": "",
+            "price": 160,
+            "cny": 8,
+            "cat": "握寿司"
+          },
+          {
+            "name": "店内仕込み 活〆はまち",
+            "nameJa": "",
+            "price": 260,
+            "cny": 12,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Yellowtail (Hamachi)",
+            "nameJa": "",
+            "price": 10.8,
+            "cny": 18.1,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Yellowtail (Hamachi)",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "anago"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 3,
+      "sites": {
+        "JP": [
+          {
+            "name": "上穴子",
+            "nameJa": "",
+            "price": 180,
+            "cny": 9,
+            "cat": "握寿司"
+          },
+          {
+            "name": "煮あなご",
+            "nameJa": "",
+            "price": 140,
+            "cny": 7,
+            "cat": "握寿司"
+          },
+          {
+            "name": "ふっくら煮穴子 江戸前煮詰めがけ",
+            "nameJa": "",
+            "price": 440,
+            "cny": 21,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "후와토로 大아나고 아마다레",
+            "nameJa": "ふわとろ大穴子甘だれ",
+            "price": 5000,
+            "cny": 25.5,
+            "cat": "肉类/其他"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Jumbo Anago",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Whole Anago",
+            "nameJa": "",
+            "price": 70000,
+            "cny": 31.5,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "arkshell"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 3,
+      "sites": {
+        "JP": [
+          {
+            "name": "店内仕込み 活赤貝",
+            "nameJa": "",
+            "price": 620,
+            "cny": 30,
+            "cat": "握寿司"
+          },
+          {
+            "name": "赤貝2枚のせ",
+            "nameJa": "",
+            "price": 120,
+            "cny": 6,
+            "cat": "握寿司"
+          },
+          {
+            "name": "赤貝",
+            "nameJa": "",
+            "price": 170,
+            "cny": 8,
+            "cat": "握寿司"
+          },
+          {
+            "name": "ジャンボ赤貝1貫",
+            "nameJa": "",
+            "price": 260,
+            "cny": 12,
+            "cat": "握寿司"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Ark Shell",
+            "nameJa": "あかがい",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Ark Shell",
+            "nameJa": "",
+            "price": 10.8,
+            "cny": 18.1,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "avocado",
+        "salmon"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 3,
+      "sites": {
+        "JP": [
+          {
+            "name": "サーモンアボカド",
+            "nameJa": "",
+            "price": 180,
+            "cny": 9,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "연어 아보카도",
+            "nameJa": "サーモンアボカド",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Salmon Avocado",
+            "nameJa": "サーモンアボカド",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Salmon Avocado Chunks",
+            "nameJa": "サーモンアボカドぶつ",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "avocado",
+        "shrimp"
+      ],
+      "form": "roll+karaage",
+      "flavor": "fried",
+      "site_count": 3,
+      "sites": {
+        "TW": [
+          {
+            "name": "炸蝦酪梨卷",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "卷類"
+          },
+          {
+            "name": "炸蝦酪梨卷",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Deep Fried Shrimp with Avocado Roll",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "卷类"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Fried Ebi and Avocado Roll",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "卷类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "beef"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 3,
+      "sites": {
+        "SG": [
+          {
+            "name": "Beef Cutlet",
+            "nameJa": "牛カツ",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Yakiniku Beef (Kalbi)",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Salty Beef Kalbi",
+            "nameJa": "",
+            "price": 14000,
+            "cny": 6.3,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Topping: Gyudon Beef",
+            "nameJa": "",
+            "price": 20000,
+            "cny": 9,
+            "cat": "加料"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "cheese",
+        "mayo",
+        "shrimp"
+      ],
+      "form": "aburi",
+      "flavor": "cheesy+mayonnaisy",
+      "site_count": 3,
+      "sites": {
+        "JP": [
+          {
+            "name": "えび チーズマヨ炙り",
+            "nameJa": "",
+            "price": 140,
+            "cny": 7,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "새우 치즈 마요 아부리",
+            "nameJa": "えびチーズマヨ炙り",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "虾/贝/鱿鱼"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Aburi Shrimp Mayo Cheese",
+            "nameJa": "炙りえびマヨチーズ",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "cheese",
+        "salmon"
+      ],
+      "form": "aburi",
+      "flavor": "cheesy",
+      "site_count": 3,
+      "sites": {
+        "SG": [
+          {
+            "name": "Aburi Salmon Cheese",
+            "nameJa": "炙りサーモンチーズ",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Aburi Salmon Belly with Cheese",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Aburi Salmon w/ Cheese",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "cheese",
+        "shrimp"
+      ],
+      "form": "aburi",
+      "flavor": "cheesy",
+      "site_count": 3,
+      "sites": {
+        "SG": [
+          {
+            "name": "Aburi Shrimp Cheese",
+            "nameJa": "炙りえびチーズ",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Aburi Shrimp with Cheese",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Seared Ebi with Cheese",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "cheese",
+        "shrimp"
+      ],
+      "form": "aburi",
+      "flavor": "basil+cheesy",
+      "site_count": 3,
+      "sites": {
+        "SG": [
+          {
+            "name": "Aburi Shrimp Basil Cheese",
+            "nameJa": "炙りえびバジルチーズ",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Aburi Shrimp with Basil Cheese",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Seared Ebi with Basil Cheese",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "chicken"
+      ],
+      "form": "karaage",
+      "flavor": "fried",
+      "site_count": 3,
+      "sites": {
+        "TW": [
+          {
+            "name": "炸雞塊",
+            "nameJa": "",
+            "price": 80,
+            "cny": 18,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "炸雞塊",
+            "nameJa": "",
+            "price": 80,
+            "cny": 18,
+            "cat": "副餐類"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Chicken Karaage",
+            "nameJa": "鶏の唐揚げ",
+            "price": 5.3,
+            "cny": 26.5,
+            "cat": "副餐"
+          },
+          {
+            "name": "Okonomi Sauce Karaage",
+            "nameJa": "のり塩からあげ",
+            "price": 6.1,
+            "cny": 30.7,
+            "cat": "副餐"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Chicken Karaage",
+            "nameJa": "",
+            "price": 44000,
+            "cny": 19.8,
+            "cat": "副餐"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "chicken"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 3,
+      "sites": {
+        "JP": [
+          {
+            "name": "グリルチキン",
+            "nameJa": "",
+            "price": 140,
+            "cny": 7,
+            "cat": "副餐"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Chicken Meat Ball",
+            "nameJa": "つくね",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Crispy Chicken",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "horsemackerel"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 3,
+      "sites": {
+        "TW": [
+          {
+            "name": "竹筴魚",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "握壽司"
+          },
+          {
+            "name": "竹筴魚",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "外帶菜單"
+          }
+        ],
+        "JP": [
+          {
+            "name": "店内仕込み 活〆しまあじ",
+            "nameJa": "",
+            "price": 430,
+            "cny": 21,
+            "cat": "握寿司"
+          },
+          {
+            "name": "店内酢〆あじ",
+            "nameJa": "",
+            "price": 280,
+            "cny": 13,
+            "cat": "握寿司"
+          },
+          {
+            "name": "メアジ",
+            "nameJa": "",
+            "price": 120,
+            "cny": 6,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "전갱이 (초생강)",
+            "nameJa": "あじ（ガリ）",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "mackerel"
+      ],
+      "form": "aburi",
+      "flavor": "grilled",
+      "site_count": 3,
+      "sites": {
+        "TW": [
+          {
+            "name": "九州產炙燒時令鯖魚",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "期間限定"
+          },
+          {
+            "name": "炙烤鯖魚押壽司",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "握壽司"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Grilled Mackerel",
+            "nameJa": "炙りしめさば",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Thick Cut Grilled Mackerel",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "mackerel"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 3,
+      "sites": {
+        "JP": [
+          {
+            "name": "店内酢〆さば",
+            "nameJa": "",
+            "price": 280,
+            "cny": 13,
+            "cat": "握寿司"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Vinegared Mackerel",
+            "nameJa": "しめさば",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Boiled Mentaiko Mackerel Wrap",
+            "nameJa": "明太子しめさば包み",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Fairy Mackerel Okhotsk",
+            "nameJa": "とろさば",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Vinegared Mackerel",
+            "nameJa": "",
+            "price": 14000,
+            "cny": 6.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "natto"
+      ],
+      "form": "gunkan",
+      "flavor": null,
+      "site_count": 3,
+      "sites": {
+        "TW": [
+          {
+            "name": "納豆軍艦",
+            "nameJa": "",
+            "price": 30,
+            "cny": 7,
+            "cat": "軍艦"
+          },
+          {
+            "name": "納豆軍艦",
+            "nameJa": "",
+            "price": 30,
+            "cny": 7,
+            "cat": "外帶菜單"
+          }
+        ],
+        "JP": [
+          {
+            "name": "小粒納豆軍艦",
+            "nameJa": "",
+            "price": 120,
+            "cny": 6,
+            "cat": "军舰"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Natto Gunkan",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "军舰"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "natto"
+      ],
+      "form": "roll",
+      "flavor": null,
+      "site_count": 3,
+      "sites": {
+        "TW": [
+          {
+            "name": "納豆細卷",
+            "nameJa": "",
+            "price": 30,
+            "cny": 7,
+            "cat": "卷類"
+          },
+          {
+            "name": "納豆細卷",
+            "nameJa": "",
+            "price": 30,
+            "cny": 7,
+            "cat": "外帶菜單"
+          }
+        ],
+        "JP": [
+          {
+            "name": "小粒納豆巻(ネギ抜き)",
+            "nameJa": "",
+            "price": 120,
+            "cny": 6,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Hokkaido Hikiwari Natto Thin Roll",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "卷类"
+          },
+          {
+            "name": "Hokkaido Hikiwari Natto Negi Thin Roll",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "卷类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "roe"
+      ],
+      "form": "tsutsumi",
+      "flavor": null,
+      "site_count": 3,
+      "sites": {
+        "JP": [
+          {
+            "name": "第2弾 ポムポムプリン コラボピック付き いくら包み",
+            "nameJa": "",
+            "price": 280,
+            "cny": 13,
+            "cat": "甜点"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Ikura Tsutsumi",
+            "nameJa": "",
+            "price": 10.8,
+            "cny": 18.1,
+            "cat": "军舰"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Tobiko Tsutsumi",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "军舰"
+          },
+          {
+            "name": "Ikura Tsutsumi",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "军舰"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "salmon"
+      ],
+      "form": "aburi",
+      "flavor": null,
+      "site_count": 3,
+      "sites": {
+        "KR": [
+          {
+            "name": "스페셜 생연어 아부리 시오다레",
+            "nameJa": "特上生サーモン炙り塩だれ",
+            "price": 5000,
+            "cny": 25.5,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Broiled Salmon Belly",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Broiled Salmon Belly with Grated Radish",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Aburi Fresh Salmon with Butter",
+            "nameJa": "",
+            "price": 15.8,
+            "cny": 26.5,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Seared Salmon Belly",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Seared Fresh Salmon",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Aburi Thick Cut Salmon",
+            "nameJa": "",
+            "price": 14000,
+            "cny": 6.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "shrimp"
+      ],
+      "form": null,
+      "flavor": "soysauce",
+      "site_count": 3,
+      "sites": {
+        "TW": [
+          {
+            "name": "生鮮蝦雙拼(生薑醃漬)",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "握壽司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "즈케 생새우",
+            "nameJa": "漬け生えび",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "虾/贝/鱿鱼"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Akaebi with Soy Sauce Marinated",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Red Shrimp (Akaebi) Soy Marinated",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "shrimp"
+      ],
+      "form": null,
+      "flavor": "spicy",
+      "site_count": 3,
+      "sites": {
+        "TW": [
+          {
+            "name": "麻辣赤蝦",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "握壽司"
+          }
+        ],
+        "JP": [
+          {
+            "name": "店内殻剥きマーラー風赤えび",
+            "nameJa": "",
+            "price": 330,
+            "cny": 16,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Akaebi with Mala Sauce",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "shrimp"
+      ],
+      "form": "gunkan",
+      "flavor": "sweet",
+      "site_count": 3,
+      "sites": {
+        "TW": [
+          {
+            "name": "甜蝦軍艦",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "軍艦"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Sweet Shrimp Gunkan",
+            "nameJa": "甘えび軍艦",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Sweet Shrimp Gunkan",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "军舰"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "shrimp"
+      ],
+      "form": "aburi",
+      "flavor": "lemon+salt",
+      "site_count": 3,
+      "sites": {
+        "JP": [
+          {
+            "name": "炙り赤えび塩レモン",
+            "nameJa": "",
+            "price": 140,
+            "cny": 7,
+            "cat": "握寿司"
+          },
+          {
+            "name": "店内殻剥き 炙り赤えび塩レモン",
+            "nameJa": "",
+            "price": 300,
+            "cny": 14,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Aburi Red Shrimp with Salt & Lemon",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Seared Akaebi with Salt & Lemon",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "shrimp"
+      ],
+      "form": "tempura+udon",
+      "flavor": "fried",
+      "site_count": 3,
+      "sites": {
+        "SG": [
+          {
+            "name": "Shrimp Tempura Udon",
+            "nameJa": "えび天うどん",
+            "price": 6.6,
+            "cny": 35,
+            "cat": "面类"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Shrimp Tempura Udon",
+            "nameJa": "",
+            "price": 15.8,
+            "cny": 26.5,
+            "cat": "面类"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Ebi Tempura Udon",
+            "nameJa": "",
+            "price": 44000,
+            "cny": 19.8,
+            "cat": "面类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "surfclam"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 3,
+      "sites": {
+        "TW": [
+          {
+            "name": "北寄貝",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          },
+          {
+            "name": "北寄貝",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Surf Clam",
+            "nameJa": "ほっきがい",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Steamed Surf Clam",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "饮料"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "tuna"
+      ],
+      "form": "aburi",
+      "flavor": null,
+      "site_count": 3,
+      "sites": {
+        "KR": [
+          {
+            "name": "혼마구로 대뱃살 아부리",
+            "nameJa": "本まぐろ大とろ炙り",
+            "price": 5000,
+            "cny": 25.5,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          },
+          {
+            "name": "혼마구로 중뱃살 아부리 폰즈무즙",
+            "nameJa": "本まぐろ中とろ炙りおろしポン酢",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Aburi Medium Fatty Bluefin Tuna (Chutoro)",
+            "nameJa": "",
+            "price": 10.8,
+            "cny": 18.1,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Seared Tuna",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "warabimochi"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 3,
+      "sites": {
+        "JP": [
+          {
+            "name": "わらび餅と大学芋のどっちも盛り",
+            "nameJa": "",
+            "price": 250,
+            "cny": 12,
+            "cat": "甜点"
+          },
+          {
+            "name": "京都峯嵐堂のわらびもち",
+            "nameJa": "",
+            "price": 170,
+            "cny": 8,
+            "cat": "甜点"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Warabi Mochi",
+            "nameJa": "",
+            "price": 6,
+            "cny": 10.1,
+            "cat": "甜点"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Warabimochi",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "甜点"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "abalone"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "店内殻むき 活あわび",
+            "nameJa": "",
+            "price": 310,
+            "cny": 15,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "찐전복",
+            "nameJa": "蒸しあわび",
+            "price": 3900,
+            "cny": 19.9,
+            "cat": "虾/贝/鱿鱼"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "anago",
+        "eel"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "TW": [
+          {
+            "name": "星鰻",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          },
+          {
+            "name": "星鰻",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Premium Conger Eel",
+            "nameJa": "",
+            "price": 10.8,
+            "cny": 18.1,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "avocado",
+        "eel"
+      ],
+      "form": "roll",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "うなぎアボカドすしロール",
+            "nameJa": "",
+            "price": 490,
+            "cny": 24,
+            "cat": "握寿司"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Unagi Avocado Roll",
+            "nameJa": "うなぎアボカドロール",
+            "price": 5.2,
+            "cny": 26,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "avocado",
+        "tuna"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "TW": [
+          {
+            "name": "酪梨鮪魚",
+            "nameJa": "",
+            "price": 60,
+            "cny": 14,
+            "cat": "握壽司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Maguro with Avocado",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "avocado",
+        "tuna"
+      ],
+      "form": "roll",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "厳選 天然本鮪アボカドすしロール",
+            "nameJa": "",
+            "price": 570,
+            "cny": 27,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Maguro Avocado Roll",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "卷类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "beef"
+      ],
+      "form": null,
+      "flavor": "salt",
+      "site_count": 2,
+      "sites": {
+        "TW": [
+          {
+            "name": "鹽味牛五花",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          },
+          {
+            "name": "鹽味牛五花",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          }
+        ],
+        "JP": [
+          {
+            "name": "牛塩カルビ",
+            "nameJa": "",
+            "price": 140,
+            "cny": 7,
+            "cat": "副餐"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "bonito"
+      ],
+      "form": null,
+      "flavor": "grilled",
+      "site_count": 2,
+      "sites": {
+        "TW": [
+          {
+            "name": "熔岩燒半生鰹魚",
+            "nameJa": "",
+            "price": 60,
+            "cny": 14,
+            "cat": "期間限定"
+          }
+        ],
+        "JP": [
+          {
+            "name": "炭焼きかつおたたき",
+            "nameJa": "",
+            "price": 120,
+            "cny": 6,
+            "cat": "副餐"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "bonito"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "MY": [
+          {
+            "name": "Katsuo",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Katsuo Tataki",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "cheese"
+      ],
+      "form": "karaage",
+      "flavor": "cheesy+fried",
+      "site_count": 2,
+      "sites": {
+        "TW": [
+          {
+            "name": "酥炸莫札瑞拉起司條",
+            "nameJa": "",
+            "price": 60,
+            "cny": 14,
+            "cat": "副餐類"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Fried Eggplant w/ Curry & Cheese",
+            "nameJa": "",
+            "price": 14000,
+            "cny": 6.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "cheese"
+      ],
+      "form": "tempura",
+      "flavor": "cheesy",
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "モッツァレラチーズ天ぷら",
+            "nameJa": "",
+            "price": 310,
+            "cny": 15,
+            "cat": "副餐"
+          }
+        ],
+        "KR": [
+          {
+            "name": "모짜렐라 치즈 덴푸라",
+            "nameJa": "モッツアレラチーズ 天ぷら",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "副餐"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "cheese",
+        "mayo",
+        "shrimp"
+      ],
+      "form": "aburi",
+      "flavor": "basil+cheesy+mayonnaisy",
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "えび バジルマヨチーズ炙り",
+            "nameJa": "",
+            "price": 140,
+            "cny": 7,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "새우 치즈 바질마요 아부리",
+            "nameJa": "えびチーズバジルマヨ炙り",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "虾/贝/鱿鱼"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "cheese",
+        "salmon"
+      ],
+      "form": "aburi",
+      "flavor": "basil+cheesy",
+      "site_count": 2,
+      "sites": {
+        "SG": [
+          {
+            "name": "Aburi Salmon Basil Cheese",
+            "nameJa": "炙りサーモンバジルチーズ",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Aburi Salmon Belly with Basil Cheese",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "chicken"
+      ],
+      "form": "tempura",
+      "flavor": "fried",
+      "site_count": 2,
+      "sites": {
+        "MY": [
+          {
+            "name": "Chicken Breast Tempura",
+            "nameJa": "",
+            "price": 10.8,
+            "cny": 18.1,
+            "cat": "副餐"
+          },
+          {
+            "name": "Isobe-age Chicken Breast Tempura",
+            "nameJa": "",
+            "price": 10.8,
+            "cny": 18.1,
+            "cat": "副餐"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Topping: Chicken Tempura",
+            "nameJa": "",
+            "price": 8000,
+            "cny": 3.6,
+            "cat": "加料"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "chicken",
+        "seabream"
+      ],
+      "form": "ramen",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "MY": [
+          {
+            "name": "Ramen in Red Snapper Chicken Broth",
+            "nameJa": "",
+            "price": 15.8,
+            "cny": 26.5,
+            "cat": "面类"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Red Sea Bream & Chicken Broth Ramen (Chicken Slice)",
+            "nameJa": "",
+            "price": 44000,
+            "cny": 19.8,
+            "cat": "面类"
+          },
+          {
+            "name": "Sea Bream & Chicken Broth Ramen",
+            "nameJa": "",
+            "price": 44000,
+            "cny": 19.8,
+            "cat": "面类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "chicken",
+        "shrimp"
+      ],
+      "form": "ramen+misosoup",
+      "flavor": "sweet",
+      "site_count": 2,
+      "sites": {
+        "MY": [
+          {
+            "name": "Ramen in Shrimp Miso Chicken Broth",
+            "nameJa": "",
+            "price": 15.8,
+            "cny": 26.5,
+            "cat": "面类"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Ebi Miso Broth Ramen (Chicken Slice)",
+            "nameJa": "",
+            "price": 44000,
+            "cny": 19.8,
+            "cat": "面类"
+          },
+          {
+            "name": "Ebi & Chicken Broth Miso Ramen",
+            "nameJa": "",
+            "price": 44000,
+            "cny": 19.8,
+            "cat": "面类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "crab"
+      ],
+      "form": "gunkan",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "TW": [
+          {
+            "name": "蟹膏軍艦",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "軍艦"
+          },
+          {
+            "name": "蟹肉蟹膏軍艦",
+            "nameJa": "",
+            "price": 60,
+            "cny": 14,
+            "cat": "軍艦"
+          },
+          {
+            "name": "蟹膏軍艦",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "蟹肉蟹膏軍艦",
+            "nameJa": "",
+            "price": 60,
+            "cny": 14,
+            "cat": "外帶菜單"
+          }
+        ],
+        "KR": [
+          {
+            "name": "홍게 게장 군함",
+            "nameJa": "紅ズワイかにみそ軍艦",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "军舰/卷类"
+          },
+          {
+            "name": "카라아게 군함",
+            "nameJa": "唐揚げ軍艦",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "军舰/卷类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "crab",
+        "crabstick"
+      ],
+      "form": "tempura",
+      "flavor": "fried",
+      "site_count": 2,
+      "sites": {
+        "SG": [
+          {
+            "name": "Crab Stick Tempura",
+            "nameJa": "かに天ぷら",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Crab Stick Tempura",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "副餐"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "eel"
+      ],
+      "form": "aburi",
+      "flavor": "grilled",
+      "site_count": 2,
+      "sites": {
+        "SG": [
+          {
+            "name": "Grilled Eel",
+            "nameJa": "うなぎ",
+            "price": 3.2,
+            "cny": 15.4,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Big Cut Grilled Eel",
+            "nameJa": "大うなぎ",
+            "price": 5.2,
+            "cny": 26,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Grilled Eel",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Jumbo Grilled Eel",
+            "nameJa": "",
+            "price": 15.8,
+            "cny": 26.5,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "egg",
+        "salmon"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "サーモン＋たまご",
+            "nameJa": "",
+            "price": 120,
+            "cny": 6,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Salmon Yukke Onsen Tamago",
+            "nameJa": "",
+            "price": 55000,
+            "cny": 24.8,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "egg",
+        "shrimp"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "えび＋たまご",
+            "nameJa": "",
+            "price": 120,
+            "cny": 6,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Ebi Broth Abura Soba w/ Ontama Onsen Tamago",
+            "nameJa": "",
+            "price": 44000,
+            "cny": 19.8,
+            "cat": "面类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "horsemackerel",
+        "mackerel"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "MY": [
+          {
+            "name": "Horse Mackerel (Aji)",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Horse Mackerel (Aji)",
+            "nameJa": "",
+            "price": 14000,
+            "cny": 6.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "mackerel"
+      ],
+      "form": "aburi",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "KR": [
+          {
+            "name": "고등어 아부리 (초생강)",
+            "nameJa": "〆さば炙り (ガリ)",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          },
+          {
+            "name": "고등어 아부리 폰즈무즙",
+            "nameJa": "〆さば炙りおろしポン酢",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Seared Mackerel w/Grated Ginger",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Seared Mackerel w/Pickled G",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Aburi Vinegared Mackerel w/ Ginger",
+            "nameJa": "",
+            "price": 14000,
+            "cny": 6.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "matcha"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "MY": [
+          {
+            "name": "Matcha Tiramisu",
+            "nameJa": "",
+            "price": 10.8,
+            "cny": 18.1,
+            "cat": "甜点"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Soft Serve Matcha",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "甜点"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "mayo"
+      ],
+      "form": null,
+      "flavor": "mayonnaisy",
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "生ハムわさびマヨ 香味野菜のせ",
+            "nameJa": "",
+            "price": 150,
+            "cny": 7,
+            "cat": "副餐"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Corn Mayo",
+            "nameJa": "コーン",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "mayo",
+        "tuna"
+      ],
+      "form": "salad",
+      "flavor": "mayonnaisy",
+      "site_count": 2,
+      "sites": {
+        "SG": [
+          {
+            "name": "Tuna Mayo Salad",
+            "nameJa": "まぐろサラダ軍艦",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Tuna Mayo Salad",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "副餐"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "natto"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "SG": [
+          {
+            "name": "Natto",
+            "nameJa": "納豆",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Natto",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "octopus"
+      ],
+      "form": "gunkan",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "MY": [
+          {
+            "name": "Tako-Wasabi Gunkan",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "军舰"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Tako Wasabi Gunkan",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "军舰"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "onion",
+        "tuna"
+      ],
+      "form": "roll",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "厳選 天然本鮪ねぎとろ手巻",
+            "nameJa": "",
+            "price": 470,
+            "cny": 23,
+            "cat": "卷类"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Tuna with Green Onion Roll",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "卷类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "potato"
+      ],
+      "form": "karaage",
+      "flavor": "fried",
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "フライドポテト",
+            "nameJa": "",
+            "price": 200,
+            "cny": 10,
+            "cat": "副餐"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Fried Potato",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "副餐"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "pumpkin"
+      ],
+      "form": "tempura",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "かぼちゃの天ぷら",
+            "nameJa": "",
+            "price": 190,
+            "cny": 9,
+            "cat": "副餐"
+          }
+        ],
+        "KR": [
+          {
+            "name": "단호박 덴푸라",
+            "nameJa": "かぼちゃの天ぷら",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "副餐"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "pumpkin"
+      ],
+      "form": "tempura",
+      "flavor": "fried",
+      "site_count": 2,
+      "sites": {
+        "MY": [
+          {
+            "name": "Pumpkin Tempura",
+            "nameJa": "",
+            "price": 6,
+            "cny": 10.1,
+            "cat": "副餐"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Pumpkin Tempura",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "副餐"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "roe"
+      ],
+      "form": "gunkan",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "いくら軍艦",
+            "nameJa": "",
+            "price": 260,
+            "cny": 12,
+            "cat": "军舰"
+          },
+          {
+            "name": "数の子バラコ軍艦",
+            "nameJa": "",
+            "price": 120,
+            "cny": 6,
+            "cat": "军舰"
+          }
+        ],
+        "KR": [
+          {
+            "name": "네기마구로 명란 군함",
+            "nameJa": "ねぎまぐろ たらこ軍艦",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "军舰/卷类"
+          },
+          {
+            "name": "날치알 군함",
+            "nameJa": "とびこ軍艦",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "军舰/卷类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "roe"
+      ],
+      "form": "gunkan",
+      "flavor": "soysauce",
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "数の子松前漬け軍艦",
+            "nameJa": "",
+            "price": 180,
+            "cny": 9,
+            "cat": "军舰"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Marinated Kazunoko Gunkan",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "军舰"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "roe",
+        "salmon"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "SG": [
+          {
+            "name": "Salmon Ikura Wrap",
+            "nameJa": "サーモンいくら包み",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Jumbo Salmon Belly with Ikura",
+            "nameJa": "",
+            "price": 10.8,
+            "cny": 18.1,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "salmon"
+      ],
+      "form": "aburi",
+      "flavor": "grilled",
+      "site_count": 2,
+      "sites": {
+        "TW": [
+          {
+            "name": "炙烤鮭魚肚",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          },
+          {
+            "name": "蘿蔔泥炙烤鮭魚肚",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          },
+          {
+            "name": "炙燒奶油生鮭魚",
+            "nameJa": "",
+            "price": 50,
+            "cny": 11,
+            "cat": "握壽司"
+          },
+          {
+            "name": "炙烤鮭魚肚",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          },
+          {
+            "name": "蘿蔔泥炙烤鮭魚肚",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          }
+        ],
+        "SG": [
+          {
+            "name": "Grilled Salmon Belly",
+            "nameJa": "炙りサーモン",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "salmon"
+      ],
+      "form": "gunkan",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "TW": [
+          {
+            "name": "生拌鮭魚軍艦",
+            "nameJa": "",
+            "price": 60,
+            "cny": 14,
+            "cat": "軍艦"
+          }
+        ],
+        "KR": [
+          {
+            "name": "연어 이쿠라 군함",
+            "nameJa": "サーモンいくら軍艦",
+            "price": 3900,
+            "cny": 19.9,
+            "cat": "军舰/卷类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "salmon"
+      ],
+      "form": null,
+      "flavor": "grilled",
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "おろし焼とろサーモン",
+            "nameJa": "",
+            "price": 180,
+            "cny": 9,
+            "cat": "握寿司"
+          },
+          {
+            "name": "焼とろサーモン",
+            "nameJa": "",
+            "price": 180,
+            "cny": 9,
+            "cat": "握寿司"
+          }
+        ],
+        "KR": [
+          {
+            "name": "구운 연어 뱃살",
+            "nameJa": "焼とろサーモン",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "salmon"
+      ],
+      "form": null,
+      "flavor": "soysauce",
+      "site_count": 2,
+      "sites": {
+        "KR": [
+          {
+            "name": "즈케 연어",
+            "nameJa": "漬けサーモン",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Fresh Salmon Soy Sauce Marinated",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "salmon"
+      ],
+      "form": null,
+      "flavor": "tartar",
+      "site_count": 2,
+      "sites": {
+        "KR": [
+          {
+            "name": "연어 타르타르",
+            "nameJa": "サーモンタルタル",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Fresh Salmon with Tartar Sauce",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "salmon"
+      ],
+      "form": null,
+      "flavor": "spicy",
+      "site_count": 2,
+      "sites": {
+        "SG": [
+          {
+            "name": "Spicy Salmon",
+            "nameJa": "スパイシーサーモン",
+            "price": 2.6,
+            "cny": 12.2,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Fresh Salmon with Mala Sauce",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "scallop"
+      ],
+      "form": "aburi",
+      "flavor": "soysauce",
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "炙りまるごと帆立バター醤油",
+            "nameJa": "",
+            "price": 280,
+            "cny": 13,
+            "cat": "握寿司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Aburi Raw Scallop with Soy Sauce",
+            "nameJa": "",
+            "price": 10.8,
+            "cny": 18.1,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "seabream"
+      ],
+      "form": null,
+      "flavor": "sesame+soysauce",
+      "site_count": 2,
+      "sites": {
+        "KR": [
+          {
+            "name": "즈케 깨간장 도미",
+            "nameJa": "漬けごま鯛",
+            "price": 5000,
+            "cny": 25.5,
+            "cat": "鲔鱼/鲜鱼/鲑鱼"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Red Sea Bream with Sesame Marinated",
+            "nameJa": "",
+            "price": 44000,
+            "cny": 19.8,
+            "cat": "握寿司"
+          },
+          {
+            "name": "Sea Bream Sesame Marinated",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "shrimp"
+      ],
+      "form": "salad",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "えびレタスサラダ",
+            "nameJa": "",
+            "price": 310,
+            "cny": 15,
+            "cat": "副餐"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Ebi Lettuce Salad",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "副餐"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "shrimp"
+      ],
+      "form": "tempura",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "秋の山海の幸 天ぷら盛り(えび天)",
+            "nameJa": "",
+            "price": 450,
+            "cny": 22,
+            "cat": "套餐"
+          },
+          {
+            "name": "秋の山海の幸 天ぷら盛り(上えび天)",
+            "nameJa": "",
+            "price": 480,
+            "cny": 23,
+            "cat": "套餐"
+          }
+        ],
+        "KR": [
+          {
+            "name": "새우 덴푸라 초밥",
+            "nameJa": "えび天ぷらにぎり",
+            "price": 3200,
+            "cny": 16.3,
+            "cat": "虾/贝/鱿鱼"
+          },
+          {
+            "name": "새우 모듬 덴푸라",
+            "nameJa": "えび天ぷら盛り合わせ",
+            "price": 4900,
+            "cny": 25,
+            "cat": "副餐"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "shrimp"
+      ],
+      "form": "roll",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "JP": [
+          {
+            "name": "上えび天一本手巻",
+            "nameJa": "",
+            "price": 310,
+            "cny": 15,
+            "cat": "卷类"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Ebi Roll",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "卷类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "shrimp"
+      ],
+      "form": "sashimi",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "SG": [
+          {
+            "name": "Big Red Shrimp Sashimi",
+            "nameJa": "ジャンボ赤えび刺身",
+            "price": 6.1,
+            "cny": 30.7,
+            "cat": "刺身"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Red Shrimp Sashimi",
+            "nameJa": "",
+            "price": 24,
+            "cny": 40.3,
+            "cat": "刺身"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "squid"
+      ],
+      "form": null,
+      "flavor": "lemon+salt",
+      "site_count": 2,
+      "sites": {
+        "TW": [
+          {
+            "name": "檸檬鹽味花枝",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "握壽司"
+          }
+        ],
+        "MY": [
+          {
+            "name": "Squid with Salt and Lemon",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "squid"
+      ],
+      "form": null,
+      "flavor": "lemon",
+      "site_count": 2,
+      "sites": {
+        "KR": [
+          {
+            "name": "오징어 시오레몬",
+            "nameJa": "まいか塩レモン",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "虾/贝/鱿鱼"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Ika Shio with Lemon",
+            "nameJa": "",
+            "price": 19000,
+            "cny": 8.5,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "tuna"
+      ],
+      "form": "gunkan+salad",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "TW": [
+          {
+            "name": "鮪魚沙拉軍艦",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "軍艦"
+          },
+          {
+            "name": "鮪魚沙拉軍艦",
+            "nameJa": "",
+            "price": 40,
+            "cny": 9,
+            "cat": "外帶菜單"
+          }
+        ],
+        "KR": [
+          {
+            "name": "참치 샐러드 군함",
+            "nameJa": "ツナ サラダ軍艦",
+            "price": 2200,
+            "cny": 11.2,
+            "cat": "军舰/卷类"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "tuna"
+      ],
+      "form": "don",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "TW": [
+          {
+            "name": "爆量鮪魚蓋飯",
+            "nameJa": "",
+            "price": 240,
+            "cny": 54,
+            "cat": "外帶菜單"
+          }
+        ],
+        "JP": [
+          {
+            "name": "まぐろカツ丼",
+            "nameJa": "",
+            "price": 650,
+            "cny": 31,
+            "cat": "套餐"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "tuna"
+      ],
+      "form": "tsutsumi",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "MY": [
+          {
+            "name": "Tuna Yukke Tsutsumi",
+            "nameJa": "",
+            "price": 5.8,
+            "cny": 9.7,
+            "cat": "军舰"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Minced Tuna Tsutsumi",
+            "nameJa": "",
+            "price": 14000,
+            "cny": 6.3,
+            "cat": "军舰"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "tuna"
+      ],
+      "form": "aburi",
+      "flavor": "soysauce",
+      "site_count": 2,
+      "sites": {
+        "MY": [
+          {
+            "name": "Aburi Fatty Bluefin Tuna with Soy Sauce (Otoro)",
+            "nameJa": "",
+            "price": 15.8,
+            "cny": 26.5,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Aburi Fatty Tuna Special w/ Soy Sauce",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "tuna"
+      ],
+      "form": "sashimi",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "MY": [
+          {
+            "name": "Bincho Maguro Sashimi",
+            "nameJa": "",
+            "price": 12,
+            "cny": 20.2,
+            "cat": "刺身"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Sashimi (Tuna)",
+            "nameJa": "",
+            "price": 44000,
+            "cny": 19.8,
+            "cat": "刺身"
+          },
+          {
+            "name": "Sashimi Tuna (Maguro)",
+            "nameJa": "",
+            "price": 44000,
+            "cny": 19.8,
+            "cat": "刺身"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "uni"
+      ],
+      "form": null,
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "TW": [
+          {
+            "name": "北海道產極上海膽",
+            "nameJa": "",
+            "price": 150,
+            "cny": 34,
+            "cat": "期間限定"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Uni",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "uni"
+      ],
+      "form": "tsutsumi",
+      "flavor": "soysauce",
+      "site_count": 2,
+      "sites": {
+        "MY": [
+          {
+            "name": "Chilcan Marinated Sea Urchin Tsutsumi",
+            "nameJa": "",
+            "price": 7.8,
+            "cny": 13.1,
+            "cat": "军舰"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Marinated Uni Tsutsumi",
+            "nameJa": "",
+            "price": 33000,
+            "cny": 14.9,
+            "cat": "军舰"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "yellowtail"
+      ],
+      "form": null,
+      "flavor": "sesame+soysauce",
+      "site_count": 2,
+      "sites": {
+        "TW": [
+          {
+            "name": "醃漬胡麻鰤魚",
+            "nameJa": "",
+            "price": 90,
+            "cny": 20,
+            "cat": "握壽司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Yellowtail (Hamachi) Sesame Marinated",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    },
+    {
+      "ingredients": [
+        "yellowtail"
+      ],
+      "form": "aburi",
+      "flavor": null,
+      "site_count": 2,
+      "sites": {
+        "MY": [
+          {
+            "name": "Aburi Yellowtail (Hamachi)",
+            "nameJa": "",
+            "price": 10.8,
+            "cny": 18.1,
+            "cat": "握寿司"
+          }
+        ],
+        "ID": [
+          {
+            "name": "Aburi Yellowtail (Hamachi)",
+            "nameJa": "",
+            "price": 25000,
+            "cny": 11.3,
+            "cat": "握寿司"
+          }
+        ]
+      }
+    }
+  ]
+}

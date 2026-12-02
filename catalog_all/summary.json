@@ -1,0 +1,143 @@
+{
+  "generated_at": "2026-11-07T08:29:11.371Z",
+  "total_unique_by_name": 1141,
+  "sites": [
+    {
+      "code": "TW",
+      "name": "台湾",
+      "dir": "catalog",
+      "currency": "TWD",
+      "fx_to_cny": 0.227,
+      "dishes": 249,
+      "unique_to_this_site": 172,
+      "categories": {
+        "期間限定": 19,
+        "握壽司": 87,
+        "軍艦": 16,
+        "卷類": 7,
+        "外帶菜單": 84,
+        "麵類": 4,
+        "湯類": 2,
+        "副餐類": 9,
+        "甜點": 12,
+        "飲料": 9
+      }
+    },
+    {
+      "code": "JP",
+      "name": "日本",
+      "dir": "catalog_jp",
+      "currency": "JPY",
+      "fx_to_cny": 0.047,
+      "dishes": 272,
+      "unique_to_this_site": 263,
+      "categories": {
+        "握寿司": 94,
+        "饮料": 22,
+        "卷类": 6,
+        "军舰": 24,
+        "副餐": 28,
+        "汤类": 9,
+        "套餐": 46,
+        "甜点": 18,
+        "面类": 25
+      }
+    },
+    {
+      "code": "KR",
+      "name": "韩国",
+      "dir": "catalog_kr",
+      "currency": "KRW",
+      "fx_to_cny": 0.0051,
+      "dishes": 217,
+      "unique_to_this_site": 217,
+      "categories": {
+        "鲔鱼/鲜鱼/鲑鱼": 51,
+        "虾/贝/鱿鱼": 36,
+        "肉类/其他": 20,
+        "军舰/卷类": 42,
+        "副餐": 37,
+        "甜点/饮料": 31
+      }
+    },
+    {
+      "code": "SG",
+      "name": "新加坡",
+      "dir": "catalog_sg",
+      "currency": "SGD",
+      "fx_to_cny": 5.3,
+      "dishes": 136,
+      "unique_to_this_site": 108,
+      "categories": {
+        "握寿司": 87,
+        "副餐": 8,
+        "面类": 11,
+        "汤类": 2,
+        "刺身": 6,
+        "甜点": 13,
+        "饮料": 9
+      }
+    },
+    {
+      "code": "MY",
+      "name": "马来西亚",
+      "dir": "catalog_my",
+      "currency": "MYR",
+      "fx_to_cny": 1.68,
+      "dishes": 152,
+      "unique_to_this_site": 111,
+      "categories": {
+        "握寿司": 73,
+        "饮料": 4,
+        "副餐": 14,
+        "军舰": 19,
+        "卷类": 9,
+        "刺身": 6,
+        "面类": 7,
+        "汤类": 5,
+        "甜点": 15
+      }
+    },
+    {
+      "code": "ID",
+      "name": "印度尼西亚",
+      "dir": "catalog_id",
+      "currency": "IDR",
+      "fx_to_cny": 0.00045,
+      "dishes": 272,
+      "unique_to_this_site": 225,
+      "categories": {
+        "握寿司": 119,
+        "军舰": 25,
+        "副餐": 25,
+        "卷类": 20,
+        "饮料": 17,
+        "刺身": 5,
+        "面类": 21,
+        "汤类": 5,
+        "甜点": 23,
+        "加料": 10,
+        "套餐": 2
+      }
+    }
+  ],
+  "cross_site_distribution": [
+    {
+      "site_count": 1,
+      "dishes": 1096
+    },
+    {
+      "site_count": 2,
+      "dishes": 32
+    },
+    {
+      "site_count": 3,
+      "dishes": 13
+    }
+  ],
+  "dishes_in_all_six": 0,
+  "dishes_in_five": 0,
+  "dishes_in_four": 0,
+  "dishes_in_two_or_more": 45,
+  "cny_price_compare": []
+}

@@ -143,6 +143,39 @@ const server = http.createServer(async (req, res) => {
     return serveUpload(db, req, res, url, path.basename(rel));
   }
 
+  // 部署自检：确认服务活着、数据库能读、菜品图目录在不在。
+  // 部署到新机器时第一件事就是打这个，比猜「为什么一片空白」快得多。
+  if (pathname === '/api/health') {
+    let dishes = 0;
+    let world = 0;
+    try {
+      dishes = db.prepare('SELECT COUNT(*) AS n FROM dishes').get().n;
+      world = db.prepare('SELECT COUNT(*) AS n FROM world_dishes').get().n;
+    } catch (e) {
+      return fail(res, '数据库不可用：' + e.message, 500);
+    }
+    const imgDirs = {};
+    for (const [region, dir] of Object.entries(WORLD_IMG_DIRS)) {
+      imgDirs[region] = existsSync(dir);
+    }
+    const missingImg = Object.entries(imgDirs).filter(([, ok]) => !ok).map(([r]) => r);
+    res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
+    res.end(
+      JSON.stringify({
+        ok: true,
+        node: process.version,
+        uptime: Math.round(process.uptime()),
+        db: { path: DB_PATH, dishes, worldDishes: world },
+        images: {
+          ready: missingImg.length === 0,
+          missing: missingImg,
+          hint: missingImg.length ? '跑 python tools/fetch-images.py 补齐七地区菜品图' : null,
+        },
+      })
+    );
+    return;
+  }
+
   const match = matchRoute(req.method, pathname);
   if (!match) return fail(res, '接口不存在', 404);
 

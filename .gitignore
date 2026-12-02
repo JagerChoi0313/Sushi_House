@@ -18,6 +18,8 @@ database/*.db-shm
 database/*.db-wal
 
 # ---- 采集数据：体积大，按需单独分发（见 _archives/*.zip）----
+# 注意：菜品图不在这里 —— 它们由 tools/fetch-images.py 从 Release 拉取，
+# 解压后落在 catalog*/images/，被下面的规则忽略（正确，128 MB 不进 git）。
 catalog/
 catalog_jp/
 catalog_kr/
@@ -35,11 +37,14 @@ menu_preview.html
 _h5run/
 
 # 说明（2026-11-09 改）：
-# _scrape/（采集脚本 161 个）与 catalog_all/（采集汇总表 17 个）原先入库，理由是「保持可复现」。
-# 但这两块共 178 个文件，与小程序本身的功能无关，会把 diff 从 46 个文件撑到 224 个 —— 审阅时读不过来。
+# _scrape/（采集脚本 161 个）原先入库，理由是「保持可复现」。但它有 178 个文件，
+# 与小程序本身的功能无关，会把 diff 从 46 个文件撑到 224 个 —— 审阅时读不过来。
 # 改成不入库。数据本身在 database/sushi_house.db 的 world_dishes 表里（跟代码一起提交），
 # 采集方法见 docs/PROMPT_寿司郎菜单爬取.md，字段含义见 docs/DESIGN.md。
-catalog_all/
+#
+# catalog_all/ 例外（2026-12-02 改回入库）：README 首段直接指向
+# catalog_all/ASSETS.md，不入库就是死链。它只有 17 个文件 4.2 MB，
+# 是「换手交接」的唯一入口（字段对照 / 接口清单 / 自检命令）。
 
 # ---- 2026-11-09 补齐：这几类体积大 / 私密 / 临时，不该进版本库 ----
 # （_scrape/ocrenv 是采集环境的 Python venv，含 numpy / onnxruntime，247 MB；
@@ -52,7 +57,9 @@ docs/_tmp_*.json
 # 微信开发者工具的个人私有配置（appid 与共享配置在 project.config.json 里）
 frontend/project.private.config.json
 
-# ---- 2026-11-16 补：H5 本地预览脚手架（体积大 / 含本机绝对路径，不入库）----
+# ---- 2026-11-16 补：H5 本地预览脚手架 ----
+# .hxcli/ 是 HBuilderX CLI 缓存（330 MB），unpackage/ 是构建产物 —— 两者不入库。
+# _hxdev.mjs 例外（2026-12-02 改回入库）：它只有 20 行，是 `npm run dev:h5` 的唯一入口，
+# 且已去掉写死的 C:/sxfront 路径，clone 下来就能直接用。
 frontend/.hxcli/
-frontend/_hxdev.mjs
 frontend/unpackage/

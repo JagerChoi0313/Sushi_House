@@ -1,0 +1,117 @@
+﻿ingredients,form,flavor,site_count,TW_name,JP_name,KR_name,SG_name,MY_name,ID_name,TW_cny,JP_cny,KR_cny,SG_cny,MY_cny,ID_cny
+egg,,,6,"玉子 / 玉子","たまご","계란말이 / 스팸 계란말이 / 계란찜","Japanese Omelette / Wishout Egg / Wishout Egg / Wishout Egg / Wishout Egg","Tamago","Tamago / Yakiniku Kalbi Onsen Tamago / Topping: Onsen Tamago",9/9,6,11.2/16.3/16.3,12.2/29.7/36/38.7/36,9.7,8.5/24.8/6.8
+onion+salmon,,,6,"洋蔥鮭魚","オニオンサーモン","연어 양파","Onion Salmon","Salmon with Onion","Salmon with Onion",11,7,16.3,12.2,9.7,11.3
+salmon,,,6,"鮭魚 / 鮭魚腹 / 蕃茄鮭魚生菜包 / 生鮭魚 / 鮭魚 / 鮭魚腹 / 生鮭魚","サーモン","생연어 / 생연어 대뱃살 / 연어 포케","Salmon / Salmon Belly / Big Cut Fresh Salmon","Fresh Salmon / Fresh Salmon Oshizushi (1pc) / Jumbo Salmon Belly / Assorted Salmon","Fresh Salmon / Fresh Salmon Belly / Jumbo Salmon Belly / Salmon Belly Kimbap / Salmon Yukke / Fresh Fatty Salmon",9/9/11/14/9/9/14,6,19.9/16.3/45.4,12.2/12.2/15.4,9.7/9.7/13.1/18.1,8.5/11.3/11.3/11.3/11.3/11.3
+shrimp,,,6,"赤蝦 / 鮮蝦 / 生鮮蝦 / 番茄鮮蝦生菜包 / 鮮蝦雙拼 / 鮮蝦3貫 / 赤蝦 / 鮮蝦 / 生鮮蝦 / 鮮蝦雙拼 / 鮮蝦3貫 / 鮮蝦天滿滿 / 鮮蝦天滿滿","えび / 生えび / 大えび / 店内仕込み 天然大えび / 赤えび / 特大赤えび 頭付き","초새우 / 생새우 / 단새우","Shrimp / Big Red Shrimp / Shin Koji Big Red Shrimp / Fresh Red Shrimp","Red Shrimp / Raw Shrimp / Shrimp / Jumbo Shrimp Oshizushi (1pc) / Assorted Shrimp","Akaebi / Ebi / Akaebi with Shrimp Sauce / Amaebi / Ebi / Raw Shrimp / Yaki-zaru Ebi / Blanched Shrimp / Akaebi w/ Shrimp Sauce / Ebi Broth Abura Soba",9/9/9/11/14/18/9/9/9/14/18/23/23,6/7/9/15/6/13,11.2/16.3/16.3,12.2/12.2/15.4/26,9.7/9.7/9.7/9.7/18.1,11.3/11.3/14.9/14.9/6.3/6.3/11.3/14.9/14.9/14.9
+squid,,,6,"花枝 / 烏賊 / 沖繩縣產菱鰭烏賊 / 花枝 / 烏賊","コウイカ / 大切りムラサキいか食べ比べ","오징어","Whole Squid / Squid","Squid","Ika",9/9/14/9/9,7/5,11.2,12.2/12.2,9.7,8.5
+tuna,,,6,"橙醋蘿蔔泥長鰭鮪腹 / 鮪魚雙饗 / 鮪魚 / 黑鮪魚中腹 / 黑鮪魚大腹 / 鮪魚 / 黑鮪魚中腹 / 黑鮪魚大腹","厳選 天然本鮪大とろ / 厳選まぐろ赤身 / 厳選 天然本鮪赤身","참치 속살 / 혼마구로 중뱃살 / 빈도로 타다키 시오다레 / 빈도로 타다키 폰즈무즙 / 혼마구로 대뱃살 / 미니 참치 돈부리","Tuna / Albacore Tuna / Shin Koji Tuna / Otoro Fatty Tuna / Hon-Maguro Fatty Tuna / Premium Triple Tuna Plate","Maguro / Bincho Maguro / Medium Fatty Bluefin Tuna (Chutoro) / Fatty Bluefin Tuna (Otoro)","Fresh Maguro / Maguro Yukke / Fatty Tuna Special / Tuna Broth Abura Soba",14/9/9/16/23/9/16/23,23/7/15,16.3/16.3/11.2/11.2/25.5/17.9,12.2/15.4/15.4/26/26/54.6,9.7/13.1/18.1/26.5,11.3/11.3/14.9/14.9
+tuna,,soysauce,6,"醃漬鮪魚 / 醃漬鮪魚","厳選 天然本鮪大とろ焦がし醤油 / 厳選まぐろ赤身 煮切り醤油漬け","즈케 참치 속살","Tuna Marinated in Soy Sauce","Maguro with Soy Sauce","Maguro with Soy Sauce Marinated",11/11,23/9,16.3,12.2,9.7,14.9
+avocado+shrimp,,,5,"酪梨鮮蝦 / 酪梨鮮蝦","えびアボカド","새우 아보카도",,"Shrimp with Avocado","Ebi with Avocado",9/9,7,11.2,,9.7,8.5
+inari,,,5,"豆皮壽司 / 豆皮壽司",,"유부 초밥","Inari / Energy Boost Inari","Inari","Inari / Topping: Kitsune",7/7,,11.2,12.2/12.2,9.7,8.5/3.6
+inari,udon,,5,"豆皮烏龍麵 / 豆皮烏龍麵",,"유부 우동","Kitsune Udon","Kitsune Udon","Kitsune Udon",25/25,,23,33.4,23.2,19.8
+mango,,,5,"芒果雪花冰","フローズンマンゴー","애플망고 푸딩 / 애플망고 에이드","Mango Shaved Ice / Mango Shaved Ice with Soft Serve / Soft Serve with Mango Sauce","Frozen Mango",,25,8,14.3/19.9,25.4/30.7/21.2,10.1,
+octopus,,,5,"番茶煮水章魚 / 橙醋果凍生章魚 / 北海道產水章魚","たこ","문어","Japanese Octopus","Raw Octopus / Octopus",,16/14/14,9,11.2,12.2,13.1/13.1,
+scallop,,,5,,"ほたて3貫盛り / 国産ほたて貝柱 1貫","찐가리비","Steamed Scallop / Jumbo Scallop","Raw Scallop","Hotate / Scallop (Hotate)",,32/5,11.2,15.4/26,18.1,19.8/11.3
+seabream,,,5,"金目鯛雙味","店内仕込み 活〆真鯛 / 活〆真鯛","도미",,"Red Snapper (Tai)","Red Sea Bream / Sea Bream",16,15/10,25.5,,13.1,14.9/11.3
+seaweed,misosoup+soup,sweet,5,"海苔味噌湯 / 海苔味噌湯","あおさと海苔の味噌汁",,"Seaweed Miso Soup","Miso Soup with Seaweed / Miso Soup with Clam and Seaweed","Asari & Seaweed Miso Soup / Seaweed Miso Soup / Wakame Miso Soup",11/11,12,,14.8,13.4/13.4,11.3/11.3/11.3
+tuna,roll,,5,"鮪魚泥細卷 / 鮪魚泥細卷","まぐたく巻",,"Tuna Roll / Minced Tuna Roll","Tuna Roll","Maguro with Pickled Radish Roll / Negi Maguro Roll / Maguro Roll / Tuna Thin Roll / Chopped Tuna & Negi Thin Roll / Chopped Tuna & Pickled Radish Thin Roll",9/9,9,,12.2/12.2,13.1,8.5/11.3/11.3/11.3/11.3/11.3
+avocado+salmon,roll,,4,,"生サーモンアボカドすしロール",,"Salmon Avocado Roll","Salmon with Avocado Roll","Fresh Salmon with Avocado Roll",,27,,26,26.5,14.9
+beef,udon,,4,"牛肉烏龍麵 / 牛肉烏龍麵",,,"Beef Udon","Beef Udon","Beef Udon",25/25,,,36.6,26.5,19.8
+crab,,,4,"極上蟹味棒 / 極上蟹味棒","大型生本ずわい蟹","게살 크런치 데마끼 / 게살 크림 이쿠라 모나카 / 우엉 아게 / 카라아게（S） / 카라아게 시오다레 (S) / 카라아게 / 카라아게 시오다레","Crab Butter / Crab Mentaiko / Crab Butter and Crab Meat",,,9/9,17,16.3/25.5/17.9/17.9/17.9/25/25,15.4/26/26,,
+cucumber,roll,,4,"小黃瓜卷 / 小黃瓜卷","きゅうり巻",,"Cucumber Roll","Cucumber Roll",,7/7,6,,12.2,9.7,
+edamame,,,4,"毛豆",,,"Edamame","Edamame","Edamame",9,,,12.7,10.1,8.5
+eel,,,4,"極上鰻魚 / 極上鰻魚","店内切りうなぎ","장어 / 미니 장어 돈부리",,,"Jumbo Unagi",18/18,15,16.3/17.9,,,14.9
+engawa,,,4,,"えんがわ",,"Engawa (Fin)","Engawa","Engawa",,9,,12.2,13.1,11.3
+onion+tuna,gunkan,,4,"蔥花鮪魚軍艦 / 蔥花鮪魚軍艦","ねぎまぐろ軍艦",,,"Tuna with Green Onion Gunkan","Tuna Minced with Green Onion Gunkan",9/9,6,,,9.7,8.5
+potato,,,4,"地瓜薯條 / 地瓜薯條",,,"French Fries","French Fries","French Fries",9/9,,,14.8,10.1,8.5
+roe,,,4,,"数の子",,"Flying Fish Roe / Ikura Roe Wrap","Kazunoko","Tobiko / Ikura",,9,,12.2/26,13.1,8.5/14.9
+salmon,sashimi,,4,"鮭魚刺身",,,"Fresh Salmon Sashimi","Fresh Salmon Sashimi","Sashimi (Salmon) / Sashimi Salmon",27,,,26.5,26.5,19.8/31.5
+salmon,salad,,4,,"サーモンのサラダ寿司",,"Salmon Salad","Mini Fresh Salmon Salad","Salmon Lettuce Salad",,8,,12.2,13.4,11.3
+shrimp,,sweet,4,"甜蝦 / 甜蝦","甘えび",,"Sweet Shrimp","Sweet Shrimp",,11/11,7,,12.2,13.1,
+shrimp,tempura,fried,4,"鮮蝦天婦羅 / 鮮蝦天婦羅",,,"Shrimp Tempura","Shrimp Tempura / Assorted Shrimp Tempura","Ebi Tempura / Marugoto Ebi Tempura / Ebi Tempura / Ebi & Kanikama Tempura / Topping: Ebi Tempura",11/11,,,15.4,9.7/26.5,11.3/19.8/6.3/8.5/6.3
+tuna,gunkan,,4,,"まぐたく軍艦 / まぐろとろろ軍艦","참치 단무지 군함","Minced Tuna Gunkan","Tuna with Pickled Radish Gunkan",,,6/6,11.2,12.2,9.7,
+whelk,,,4,,"つぶ貝 / つぶ貝食べ比べ","백골뱅이",,"Whelk Shellfish","Tsubugai",,11/12,11.2,,13.1,14.9
+yellowtail,,,4,"鰤魚2貫 / 大切鰤魚腹","活〆はまち / 店内仕込み 活〆はまち",,,"Yellowtail (Hamachi)","Yellowtail (Hamachi)",18/18,8/12,,,18.1,11.3
+anago,,,3,,"上穴子 / 煮あなご / ふっくら煮穴子 江戸前煮詰めがけ","후와토로 大아나고 아마다레",,,"Jumbo Anago / Whole Anago",,9/7/21,25.5,,,14.9/31.5
+arkshell,,,3,,"店内仕込み 活赤貝 / 赤貝2枚のせ / 赤貝 / ジャンボ赤貝1貫",,"Ark Shell","Ark Shell",,,30/6/8/12,,12.2,18.1,
+avocado+salmon,,,3,,"サーモンアボカド","연어 아보카도","Salmon Avocado / Salmon Avocado Chunks",,,,9,16.3,15.4/15.4,,
+avocado+shrimp,roll+karaage,fried,3,"炸蝦酪梨卷 / 炸蝦酪梨卷",,,,"Deep Fried Shrimp with Avocado Roll","Fried Ebi and Avocado Roll",9/9,,,,13.1,14.9
+beef,,,3,,,,"Beef Cutlet","Yakiniku Beef (Kalbi)","Salty Beef Kalbi / Topping: Gyudon Beef",,,,15.4,9.7,6.3/9
+cheese+mayo+shrimp,aburi,cheesy+mayonnaisy,3,,"えび チーズマヨ炙り","새우 치즈 마요 아부리","Aburi Shrimp Mayo Cheese",,,,7,11.2,15.4,,
+cheese+salmon,aburi,cheesy,3,,,,"Aburi Salmon Cheese","Aburi Salmon Belly with Cheese","Aburi Salmon w/ Cheese",,,,15.4,9.7,11.3
+cheese+shrimp,aburi,cheesy,3,,,,"Aburi Shrimp Cheese","Aburi Shrimp with Cheese","Seared Ebi with Cheese",,,,15.4,9.7,8.5
+cheese+shrimp,aburi,basil+cheesy,3,,,,"Aburi Shrimp Basil Cheese","Aburi Shrimp with Basil Cheese","Seared Ebi with Basil Cheese",,,,15.4,13.1,8.5
+chicken,karaage,fried,3,"炸雞塊 / 炸雞塊",,,"Chicken Karaage / Okonomi Sauce Karaage",,"Chicken Karaage",18/18,,,26.5/30.7,,19.8
+chicken,,,3,,"グリルチキン",,"Chicken Meat Ball",,"Crispy Chicken",,7,,15.4,,11.3
+horsemackerel,,,3,"竹筴魚 / 竹筴魚","店内仕込み 活〆しまあじ / 店内酢〆あじ / メアジ","전갱이 (초생강)",,,,11/11,21/13/6,16.3,,,
+mackerel,aburi,grilled,3,"九州產炙燒時令鯖魚 / 炙烤鯖魚押壽司",,,"Grilled Mackerel","Thick Cut Grilled Mackerel",,9/11,,,12.2,9.7,
+mackerel,,,3,,"店内酢〆さば",,"Vinegared Mackerel / Boiled Mentaiko Mackerel Wrap / Fairy Mackerel Okhotsk",,"Vinegared Mackerel",,13,,12.2/12.2/15.4,,6.3
+natto,gunkan,,3,"納豆軍艦 / 納豆軍艦","小粒納豆軍艦",,,"Natto Gunkan",,7/7,6,,,9.7,
+natto,roll,,3,"納豆細卷 / 納豆細卷","小粒納豆巻(ネギ抜き)",,,,"Hokkaido Hikiwari Natto Thin Roll / Hokkaido Hikiwari Natto Negi Thin Roll",7/7,6,,,,11.3/11.3
+roe,tsutsumi,,3,,"第2弾 ポムポムプリン コラボピック付き いくら包み",,,"Ikura Tsutsumi","Tobiko Tsutsumi / Ikura Tsutsumi",,13,,,18.1,8.5/14.9
+salmon,aburi,,3,,,"스페셜 생연어 아부리 시오다레",,"Broiled Salmon Belly / Broiled Salmon Belly with Grated Radish / Aburi Fresh Salmon with Butter","Seared Salmon Belly / Seared Fresh Salmon / Aburi Thick Cut Salmon",,,25.5,,9.7/9.7/26.5,11.3/11.3/6.3
+shrimp,,soysauce,3,"生鮮蝦雙拼(生薑醃漬)",,"즈케 생새우",,,"Akaebi with Soy Sauce Marinated / Red Shrimp (Akaebi) Soy Marinated",11,,16.3,,,14.9/14.9
+shrimp,,spicy,3,"麻辣赤蝦","店内殻剥きマーラー風赤えび",,,,"Akaebi with Mala Sauce",11,16,,,,14.9
+shrimp,gunkan,sweet,3,"甜蝦軍艦",,,"Sweet Shrimp Gunkan","Sweet Shrimp Gunkan",,11,,,12.2,9.7,
+shrimp,aburi,lemon+salt,3,,"炙り赤えび塩レモン / 店内殻剥き 炙り赤えび塩レモン",,,"Aburi Red Shrimp with Salt & Lemon","Seared Akaebi with Salt & Lemon",,7/14,,,9.7,14.9
+shrimp,tempura+udon,fried,3,,,,"Shrimp Tempura Udon","Shrimp Tempura Udon","Ebi Tempura Udon",,,,35,26.5,19.8
+surfclam,,,3,"北寄貝 / 北寄貝",,,"Surf Clam","Steamed Surf Clam",,9/9,,,12.2,9.7,
+tuna,aburi,,3,,,"혼마구로 대뱃살 아부리 / 혼마구로 중뱃살 아부리 폰즈무즙",,"Aburi Medium Fatty Bluefin Tuna (Chutoro)","Seared Tuna",,,25.5/16.3,,18.1,11.3
+warabimochi,,,3,,"わらび餅と大学芋のどっちも盛り / 京都峯嵐堂のわらびもち",,,"Warabi Mochi","Warabimochi",,12/8,,,10.1,14.9
+abalone,,,2,,"店内殻むき 活あわび","찐전복",,,,,15,19.9,,,
+anago+eel,,,2,"星鰻 / 星鰻",,,,"Premium Conger Eel",,9/9,,,,18.1,
+avocado+eel,roll,,2,,"うなぎアボカドすしロール",,"Unagi Avocado Roll",,,,24,,26,,
+avocado+tuna,,,2,"酪梨鮪魚",,,,,"Maguro with Avocado",14,,,,,14.9
+avocado+tuna,roll,,2,,"厳選 天然本鮪アボカドすしロール",,,,"Maguro Avocado Roll",,27,,,,14.9
+beef,,salt,2,"鹽味牛五花 / 鹽味牛五花","牛塩カルビ",,,,,9/9,7,,,,
+bonito,,grilled,2,"熔岩燒半生鰹魚","炭焼きかつおたたき",,,,,14,6,,,,
+bonito,,,2,,,,,"Katsuo","Katsuo Tataki",,,,,13.1,11.3
+cheese,karaage,cheesy+fried,2,"酥炸莫札瑞拉起司條",,,,,"Fried Eggplant w/ Curry & Cheese",14,,,,,6.3
+cheese,tempura,cheesy,2,,"モッツァレラチーズ天ぷら","모짜렐라 치즈 덴푸라",,,,,15,16.3,,,
+cheese+mayo+shrimp,aburi,basil+cheesy+mayonnaisy,2,,"えび バジルマヨチーズ炙り","새우 치즈 바질마요 아부리",,,,,7,11.2,,,
+cheese+salmon,aburi,basil+cheesy,2,,,,"Aburi Salmon Basil Cheese","Aburi Salmon Belly with Basil Cheese",,,,,15.4,13.1,
+chicken,tempura,fried,2,,,,,"Chicken Breast Tempura / Isobe-age Chicken Breast Tempura","Topping: Chicken Tempura",,,,,18.1/18.1,3.6
+chicken+seabream,ramen,,2,,,,,"Ramen in Red Snapper Chicken Broth","Red Sea Bream & Chicken Broth Ramen (Chicken Slice) / Sea Bream & Chicken Broth Ramen",,,,,26.5,19.8/19.8
+chicken+shrimp,ramen+misosoup,sweet,2,,,,,"Ramen in Shrimp Miso Chicken Broth","Ebi Miso Broth Ramen (Chicken Slice) / Ebi & Chicken Broth Miso Ramen",,,,,26.5,19.8/19.8
+crab,gunkan,,2,"蟹膏軍艦 / 蟹肉蟹膏軍艦 / 蟹膏軍艦 / 蟹肉蟹膏軍艦",,"홍게 게장 군함 / 카라아게 군함",,,,9/14/9/14,,16.3/11.2,,,
+crab+crabstick,tempura,fried,2,,,,"Crab Stick Tempura","Crab Stick Tempura",,,,,12.2,9.7,
+eel,aburi,grilled,2,,,,"Grilled Eel / Big Cut Grilled Eel","Grilled Eel / Jumbo Grilled Eel",,,,,15.4/26,13.1/26.5,
+egg+salmon,,,2,,"サーモン＋たまご",,,,"Salmon Yukke Onsen Tamago",,6,,,,24.8
+egg+shrimp,,,2,,"えび＋たまご",,,,"Ebi Broth Abura Soba w/ Ontama Onsen Tamago",,6,,,,19.8
+horsemackerel+mackerel,,,2,,,,,"Horse Mackerel (Aji)","Horse Mackerel (Aji)",,,,,9.7,6.3
+mackerel,aburi,,2,,,"고등어 아부리 (초생강) / 고등어 아부리 폰즈무즙",,,"Seared Mackerel w/Grated Ginger / Seared Mackerel w/Pickled G / Aburi Vinegared Mackerel w/ Ginger",,,16.3/16.3,,,11.3/11.3/6.3
+matcha,,,2,,,,,"Matcha Tiramisu","Soft Serve Matcha",,,,,18.1,11.3
+mayo,,mayonnaisy,2,,"生ハムわさびマヨ 香味野菜のせ",,"Corn Mayo",,,,7,,12.2,,
+mayo+tuna,salad,mayonnaisy,2,,,,"Tuna Mayo Salad",,"Tuna Mayo Salad",,,,12.2,,8.5
+natto,,,2,,,,"Natto",,"Natto",,,,12.2,,8.5
+octopus,gunkan,,2,,,,,"Tako-Wasabi Gunkan","Tako Wasabi Gunkan",,,,,9.7,11.3
+onion+tuna,roll,,2,,"厳選 天然本鮪ねぎとろ手巻",,,"Tuna with Green Onion Roll",,,23,,,13.1,
+potato,karaage,fried,2,,"フライドポテト",,,,"Fried Potato",,10,,,,8.5
+pumpkin,tempura,,2,,"かぼちゃの天ぷら","단호박 덴푸라",,,,,9,11.2,,,
+pumpkin,tempura,fried,2,,,,,"Pumpkin Tempura","Pumpkin Tempura",,,,,10.1,8.5
+roe,gunkan,,2,,"いくら軍艦 / 数の子バラコ軍艦","네기마구로 명란 군함 / 날치알 군함",,,,,12/6,11.2/11.2,,,
+roe,gunkan,soysauce,2,,"数の子松前漬け軍艦",,,"Marinated Kazunoko Gunkan",,,9,,,13.1,
+roe+salmon,,,2,,,,"Salmon Ikura Wrap","Jumbo Salmon Belly with Ikura",,,,,12.2,18.1,
+salmon,aburi,grilled,2,"炙烤鮭魚肚 / 蘿蔔泥炙烤鮭魚肚 / 炙燒奶油生鮭魚 / 炙烤鮭魚肚 / 蘿蔔泥炙烤鮭魚肚",,,"Grilled Salmon Belly",,,9/9/11/9/9,,,12.2,,
+salmon,gunkan,,2,"生拌鮭魚軍艦",,"연어 이쿠라 군함",,,,14,,19.9,,,
+salmon,,grilled,2,,"おろし焼とろサーモン / 焼とろサーモン","구운 연어 뱃살",,,,,9/9,16.3,,,
+salmon,,soysauce,2,,,"즈케 연어",,,"Fresh Salmon Soy Sauce Marinated",,,16.3,,,11.3
+salmon,,tartar,2,,,"연어 타르타르",,,"Fresh Salmon with Tartar Sauce",,,16.3,,,11.3
+salmon,,spicy,2,,,,"Spicy Salmon",,"Fresh Salmon with Mala Sauce",,,,12.2,,11.3
+scallop,aburi,soysauce,2,,"炙りまるごと帆立バター醤油",,,"Aburi Raw Scallop with Soy Sauce",,,13,,,18.1,
+seabream,,sesame+soysauce,2,,,"즈케 깨간장 도미",,,"Red Sea Bream with Sesame Marinated / Sea Bream Sesame Marinated",,,25.5,,,19.8/11.3
+shrimp,salad,,2,,"えびレタスサラダ",,,,"Ebi Lettuce Salad",,15,,,,8.5
+shrimp,tempura,,2,,"秋の山海の幸 天ぷら盛り(えび天) / 秋の山海の幸 天ぷら盛り(上えび天)","새우 덴푸라 초밥 / 새우 모듬 덴푸라",,,,,22/23,16.3/25,,,
+shrimp,roll,,2,,"上えび天一本手巻",,,,"Ebi Roll",,15,,,,11.3
+shrimp,sashimi,,2,,,,"Big Red Shrimp Sashimi","Red Shrimp Sashimi",,,,,30.7,40.3,
+squid,,lemon+salt,2,"檸檬鹽味花枝",,,,"Squid with Salt and Lemon",,9,,,,9.7,
+squid,,lemon,2,,,"오징어 시오레몬",,,"Ika Shio with Lemon",,,11.2,,,8.5
+tuna,gunkan+salad,,2,"鮪魚沙拉軍艦 / 鮪魚沙拉軍艦",,"참치 샐러드 군함",,,,9/9,,11.2,,,
+tuna,don,,2,"爆量鮪魚蓋飯","まぐろカツ丼",,,,,54,31,,,,
+tuna,tsutsumi,,2,,,,,"Tuna Yukke Tsutsumi","Minced Tuna Tsutsumi",,,,,9.7,6.3
+tuna,aburi,soysauce,2,,,,,"Aburi Fatty Bluefin Tuna with Soy Sauce (Otoro)","Aburi Fatty Tuna Special w/ Soy Sauce",,,,,26.5,14.9
+tuna,sashimi,,2,,,,,"Bincho Maguro Sashimi","Sashimi (Tuna) / Sashimi Tuna (Maguro)",,,,,20.2,19.8/19.8
+uni,,,2,"北海道產極上海膽",,,,,"Uni",34,,,,,14.9
+uni,tsutsumi,soysauce,2,,,,,"Chilcan Marinated Sea Urchin Tsutsumi","Marinated Uni Tsutsumi",,,,,13.1,14.9
+yellowtail,,sesame+soysauce,2,"醃漬胡麻鰤魚",,,,,"Yellowtail (Hamachi) Sesame Marinated",20,,,,,11.3
+yellowtail,aburi,,2,,,,,"Aburi Yellowtail (Hamachi)","Aburi Yellowtail (Hamachi)",,,,,18.1,11.3
