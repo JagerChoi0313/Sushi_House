@@ -6,13 +6,28 @@
 // 分工：
 //   install 只装 app shell（页面 + 数据库 + wasm，84 项，几百 KB），装完立刻
 //   skipWaiting —— 站点马上可用，不会卡在「安装中」。
-//   1778 张图片由页面在后台逐张 fetch（见 assets/precache-list.json），
-//   走下面的通用 GET 分支顺手进缓存。这样即使中途关页面，下次打开接着补，
+//   1778 张图片由页面在后台逐张 fetch（见 assets/img-list.json），
+//   走下面的图片分支顺手进缓存。这样即使中途关页面，下次打开接着补，
 //   也不会因为一张图失败拖垮整次安装。
+//
+// 策略（重要）：
+//   图片 / 静态品牌图  → 缓存优先（永不变化，省流量）
+//   页面 / JS / CSS / JSON / 数据库 → 网络优先，失败回落缓存
+//   这样每次重新部署，用户在线刷新一次就能拿到新版本，不会被旧的
+//   JS 卡住（以前是缓存优先，发新版后用户还在跑老代码，图片路径对不上）。
 const VERSION = '__SW_VERSION__'
 const SHELL_CACHE = 'sushimate-shell-' + VERSION
 const DATA_CACHE = 'sushimate-data-' + VERSION
 const PRECACHE = __PRECACHE__
+
+// 这些路径的内容不会变，走缓存优先
+function isImmutable(pathname) {
+  return (
+    pathname.indexOf('/worldimg/') >= 0 ||
+    pathname.indexOf('/uploads/') >= 0 ||
+    pathname.indexOf('/static/') >= 0
+  )
+}
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
@@ -40,10 +55,18 @@ self.addEventListener('activate', (e) => {
 })
 
 // ---- IndexedDB 读用户上传的照片 ----
+// 版本号必须与 shim/idb.js 一致（v2）。以前这里写 1，SW 可能先于页面
+// 打开数据库并把库建成「没有任何 objectStore」的空库，页面侧随后
+// transaction('uploads') 直接抛 NotFoundError。
 function idbGet(name) {
   return new Promise((resolve) => {
-    const req = indexedDB.open('sushimate-offline', 1)
+    const req = indexedDB.open('sushimate-offline', 2)
     req.onerror = () => resolve(null)
+    req.onupgradeneeded = () => {
+      const db = req.result
+      if (!db.objectStoreNames.contains('uploads')) db.createObjectStore('uploads')
+      if (!db.objectStoreNames.contains('state')) db.createObjectStore('state')
+    }
     req.onsuccess = () => {
       const db = req.result
       if (!db.objectStoreNames.contains('uploads')) return resolve(null)
@@ -86,20 +109,43 @@ self.addEventListener('fetch', (e) => {
     return
   }
 
-  // 其余同源 GET：先缓存，再网络；拿到就顺手存一份
+  // 图片与品牌静态资源：缓存优先
+  if (isImmutable(url.pathname)) {
+    e.respondWith(
+      (async () => {
+        const c = await caches.match(req)
+        if (c) return c
+        try {
+          const res = await fetch(req)
+          if (res && res.ok && res.type === 'basic') {
+            const copy = res.clone()
+            const cache = await caches.open(DATA_CACHE)
+            cache.put(req, copy).catch(() => {})
+          }
+          return res
+        } catch (err) {
+          return new Response('', { status: 504 })
+        }
+      })()
+    )
+    return
+  }
+
+  // 页面 / JS / CSS / JSON / 数据库：网络优先，断网回落缓存。
+  // 必须网络优先 —— 否则发新版后老用户还在跑旧 JS，接口路径一变就白屏。
   e.respondWith(
     (async () => {
-      const c = await caches.match(req)
-      if (c) return c
       try {
-        const res = await fetch(req)
+        const res = await fetch(req, { cache: 'no-cache' })
         if (res && res.ok && res.type === 'basic') {
           const copy = res.clone()
-          const cache = await caches.open(DATA_CACHE)
+          const cache = await caches.open(SHELL_CACHE)
           cache.put(req, copy).catch(() => {})
         }
         return res
       } catch (err) {
+        const c = await caches.match(req)
+        if (c) return c
         if (req.mode === 'navigate') {
           const idx = await caches.match('index.html')
           if (idx) return idx

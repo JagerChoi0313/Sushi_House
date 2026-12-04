@@ -22,12 +22,19 @@ const FRONTEND = path.resolve(HERE, '..')
 const ROOT = path.resolve(FRONTEND, '..')
 const H5 = path.resolve(FRONTEND, 'unpackage', 'dist', 'build', 'h5')
 const SITE = path.resolve(ROOT, '_site')
-const IMG_CANDIDATES = [
+// 图片源：优先用 JPEG 版（_pack/images-jpg）。WebP 体积小一半，但老 Safari、
+// 老安卓 WebView、部分微信 X5 内核解不出来 —— 一律用 JPEG，谁都能显示。
+const JPG_CANDIDATES = [
+  path.resolve(ROOT, '..', '_pack', 'images-jpg'),
+  path.resolve(ROOT, '_pack', 'images-jpg'),
+]
+const WEBP_CANDIDATES = [
   path.resolve(ROOT, '..', '_pack', 'images'),
   path.resolve(ROOT, '_pack', 'images'),
   path.resolve(ROOT, 'images'),
 ]
-const IMG_SRC = IMG_CANDIDATES.find((p) => fs.existsSync(p))
+const IMG_SRC = JPG_CANDIDATES.find((p) => fs.existsSync(p)) || WEBP_CANDIDATES.find((p) => fs.existsSync(p))
+const IMG_EXT = IMG_SRC && IMG_SRC.includes('images-jpg') ? '.jpg' : '.webp'
 const BACKEND_SRC = path.resolve(ROOT, 'backend', 'src')
 const DB = path.resolve(ROOT, 'database', 'sushi_house.db')
 const SQLJS = path.dirname(require.resolve('sql.js/dist/sql-wasm.wasm'))
@@ -120,7 +127,10 @@ async function main() {
         },
       },
     ],
-    define: { 'process.env.NODE_ENV': '"production"' },
+    define: {
+      'process.env.NODE_ENV': '"production"',
+      __IMG_EXT__: JSON.stringify(IMG_EXT),
+    },
     inject: [path.join(HERE, 'shim', 'inject.js')],
     minify: true,
     legalComments: 'none',
@@ -134,28 +144,29 @@ async function main() {
   const dbOut = path.join(SITE, 'db', 'sushi_house.db')
   await fsp.copyFile(DB, dbOut)
 
-  // 图片统一压成了 .webp，数据库里还记着 .png/.jpg。这里把三处引用改过来，
-  // 前端 `BASE_URL + d.image` 拼出来的地址才能命中真实文件。
+  // 图片统一压成 IMG_EXT（默认 .jpg），数据库里还记着 .png/.jpeg/.webp。
+  // 这里把三处引用改过来，前端 `BASE_URL + d.image` 拼出来的地址才能命中真实文件。
   {
     const { DatabaseSync } = await import('node:sqlite')
     const d = new DatabaseSync(dbOut)
-    const toWebp = (col) => {
+    const toExt = (col) => {
       const dot = "'." + col.ext + "'"
       d.exec(
         `UPDATE ${col.table} SET ${col.col} =
-           substr(${col.col}, 1, length(${col.col}) - length(${dot})) || '.webp'
+           substr(${col.col}, 1, length(${col.col}) - length(${dot})) || '${IMG_EXT}'
          WHERE ${col.col} IS NOT NULL AND ${col.col} LIKE '%.${col.ext}'`
       )
     }
-    toWebp({ table: 'world_dishes', col: 'image', ext: 'png' })
-    toWebp({ table: 'world_dishes', col: 'image', ext: 'jpg' })
-    toWebp({ table: 'world_dishes', col: 'image', ext: 'jpeg' })
-    toWebp({ table: 'dishes', col: 'image', ext: 'png' })
-    toWebp({ table: 'dishes', col: 'image', ext: 'jpg' })
-    toWebp({ table: 'dishes', col: 'image', ext: 'jpeg' })
-    toWebp({ table: 'meal_uploads', col: 'file_path', ext: 'png' })
-    toWebp({ table: 'meal_uploads', col: 'file_path', ext: 'jpg' })
-    toWebp({ table: 'meal_uploads', col: 'file_path', ext: 'jpeg' })
+    for (const table of [
+      { table: 'world_dishes', col: 'image' },
+      { table: 'dishes', col: 'image' },
+      { table: 'meal_uploads', col: 'file_path' },
+    ]) {
+      for (const ext of ['png', 'jpg', 'jpeg', 'webp']) {
+        if ('.' + ext === IMG_EXT) continue
+        toExt({ ...table, ext })
+      }
+    }
     d.close()
   }
 

@@ -3,15 +3,17 @@
 //   store 'state'   —— 数据库改动后的整库快照（键 = 'db'）
 // 不用 localStorage 存二进制（base64 会膨胀 33%，而且 5MB 配额根本不够）。
 const DB_NAME = 'sushimate-offline'
-const DB_VERSION = 1
+// v2：v1 曾经被 Service Worker 用「不指定版本」的方式抢先建过一个空库
+// （没有任何 objectStore），导致页面侧 transaction 抛 NotFoundError。
+// 升到 v2 触发 upgradeneeded，顺便在 onsuccess 里兜底重建一次。
+const DB_VERSION = 2
 
 let dbp = null
 
-function openIdb() {
-  if (dbp) return dbp
-  dbp = new Promise((resolve) => {
+function openRaw(version) {
+  return new Promise((resolve) => {
     if (typeof indexedDB === 'undefined') return resolve(null)
-    const req = indexedDB.open(DB_NAME, DB_VERSION)
+    const req = version ? indexedDB.open(DB_NAME, version) : indexedDB.open(DB_NAME)
     req.onupgradeneeded = () => {
       const db = req.result
       if (!db.objectStoreNames.contains('uploads')) db.createObjectStore('uploads')
@@ -19,7 +21,27 @@ function openIdb() {
     }
     req.onsuccess = () => resolve(req.result)
     req.onerror = () => resolve(null)
+    req.onblocked = () => resolve(null)
   })
+}
+
+async function openIdb() {
+  if (dbp) return dbp
+  dbp = (async () => {
+    let db = await openRaw(DB_VERSION)
+    if (db && (!db.objectStoreNames.contains('uploads') || !db.objectStoreNames.contains('state'))) {
+      // 库里没有需要的 store（被旧版或 SW 建坏了）→ 删掉重来
+      try { db.close() } catch (e) {}
+      await new Promise((resolve) => {
+        const del = indexedDB.deleteDatabase(DB_NAME)
+        del.onsuccess = () => resolve()
+        del.onerror = () => resolve()
+        del.onblocked = () => resolve()
+      })
+      db = await openRaw(DB_VERSION)
+    }
+    return db
+  })()
   return dbp
 }
 
@@ -28,7 +50,14 @@ async function tx(store, mode, fn) {
   if (!db) return null
   return new Promise((resolve) => {
     let result = null
-    const t = db.transaction(store, mode)
+    let t
+    try {
+      t = db.transaction(store, mode)
+    } catch (e) {
+      // store 还是不存在：把连接作废，下次重开
+      dbp = null
+      return resolve(null)
+    }
     const s = t.objectStore(store)
     const req = fn(s)
     if (req) req.onsuccess = () => { result = req.result }

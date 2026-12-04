@@ -13,9 +13,43 @@ const DB_URL = 'db/sushi_house.db'
 const WASM_URL = 'assets/sql-wasm.wasm'
 const STATE_KEY = 'db'
 
+// 打包时由 pack.mjs 注入：当前站点图片用的扩展名（.jpg 或 .webp）
+const IMG_EXT = typeof __IMG_EXT__ !== 'undefined' ? __IMG_EXT__ : '.webp'
+
 let dbInstance = null
 let loading = null
 let saveTimer = null
+
+/**
+ * 把库里三处图片引用统一成当前站点实际使用的扩展名。
+ *
+ * 为什么需要：老用户 IndexedDB 里存着上一版数据库快照，里面记的还是
+ * `.webp`（或更早的 `.png`）。站点换成 JPEG 之后这些路径全部 404，
+ * 于是「图片突然全裂」。每次打开库时顺手纠正一遍，既保住用户的
+ * 用餐记录，又不会踩到换图后的旧路径。
+ */
+export function normalizeImageExts(db) {
+  const targets = [
+    { table: 'world_dishes', col: 'image' },
+    { table: 'dishes', col: 'image' },
+    { table: 'meal_uploads', col: 'file_path' },
+  ]
+  for (const t of targets) {
+    for (const ext of ['png', 'jpg', 'jpeg', 'webp']) {
+      if ('.' + ext === IMG_EXT) continue
+      const dot = "'." + ext + "'"
+      try {
+        db.exec(
+          `UPDATE ${t.table} SET ${t.col} =
+             substr(${t.col}, 1, length(${t.col}) - length(${dot})) || '${IMG_EXT}'
+           WHERE ${t.col} IS NOT NULL AND ${t.col} LIKE '%.${ext}'`
+        )
+      } catch (e) {
+        /* 表不存在等情况忽略 */
+      }
+    }
+  }
+}
 
 /** 相对于站点根目录解析资源地址（兼容 GitHub Pages 的子路径部署） */
 export function assetUrl(rel) {
@@ -61,6 +95,7 @@ export function openOfflineDb(onProgress) {
 
     const db = new DatabaseSync(bytes)
     db.exec('PRAGMA foreign_keys = ON;')
+    normalizeImageExts(db)
     dbInstance = db
     onProgress?.(1)
     return db
