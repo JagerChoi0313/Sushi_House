@@ -167,6 +167,19 @@ async function main() {
         toExt({ ...table, ext })
       }
     }
+    // 顺手瘦身：原库 1.2MB，其中 5000 行是演示账号的历史计划。手机下这 1.2MB
+    // 要十几秒（GitHub Pages 在国内时快时慢），页面就一直转圈、图也出不来。
+    // 只留最近 30 条计划并清掉会话表，库降到 0.65MB。
+    try {
+      d.exec(
+        `DELETE FROM meal_plan_items WHERE meal_plan_id NOT IN (SELECT id FROM meal_plans ORDER BY id DESC LIMIT 30);
+         DELETE FROM meal_plans WHERE id NOT IN (SELECT id FROM meal_plans ORDER BY id DESC LIMIT 30);
+         DELETE FROM sessions;
+         VACUUM;`
+      )
+    } catch (e) {
+      console.warn('  （瘦身跳过：' + e.message + '）')
+    }
     d.close()
   }
 
@@ -241,24 +254,38 @@ async function main() {
     html = html.replace(
       '</body>',
       `<script>
-// 注册 SW 后，后台把 1778 张菜品图一张张拉进缓存。
-// 不放在 install 里做：那样任何一张图超时都会让整站卡在「安装中」。
-// 拉到一半关页面也没关系，缓存是增量的，下次打开接着补。
+// 注册 SW 后，后台把菜品图一张张拉进缓存。
+//
+// 为什么不用 install 一次 addAll：任何一张图超时都会让整站卡在「安装中」。
+// 为什么并发只有 1、还要等 8 秒：手机带宽有限，预热一开抢就跑满，
+// 屏幕上真正要看的图反而排在后面出不来 —— 表现就是「打开了但看不到图片」。
+// 所以这里让预热永远给前台让路：单线程、每张之间歇 120ms、页面切到后台就暂停，
+// 用户自己在翻页面时那些图会走正常请求先拿到。缓存是增量的，
+// 拉到一半关掉也没关系，下次打开接着补。
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function () {
     navigator.serviceWorker.register('sw.js').then(function () {
       return navigator.serviceWorker.ready;
     }).then(function () {
+      var conn = navigator.connection || {};
+      if (conn.saveData) return null;
+      if (conn.effectiveType === 'slow-2g' || conn.effectiveType === '2g') return null;
+      return new Promise(function (res) { setTimeout(res, 8000); });
+    }).then(function (go) {
+      if (!go) return null;
       return fetch('assets/img-list.json').then(function (r) { return r.json(); });
     }).then(function (list) {
+      if (!list) return;
       var i = 0;
-      var CONC = 6;
       function next() {
         if (i >= list.length) return;
+        if (document.hidden) { setTimeout(next, 3000); return; }
         var u = list[i++];
-        fetch(u, { cache: 'force-cache' }).catch(function () {}).then(next);
+        fetch(u, { cache: 'force-cache' })
+          .catch(function () {})
+          .then(function () { setTimeout(next, 120); });
       }
-      for (var k = 0; k < CONC; k++) next();
+      next();
     }).catch(function () {});
   });
 }

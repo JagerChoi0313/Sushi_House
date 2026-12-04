@@ -9,9 +9,18 @@
 import { DatabaseSync, initSqlJsRuntime, attachSqlModule } from './shim/sqlite.js'
 import { idbLoadState, idbSaveState } from './shim/idb.js'
 
-const DB_URL = 'db/sushi_house.db'
-const WASM_URL = 'assets/sql-wasm.wasm'
+// 数据库有 1.2MB，GitHub Pages 在国内时快时慢（实测 5s ~ 45s 都有），
+// jsDelivr 的镜像稳定得多（实测 5.7s），所以先试镜像、失败回落到站点本地。
+const DB_CDN = 'https://cdn.jsdelivr.net/gh/ikunkun3/ikunkun3.github.io@main/db/sushi_house.db'
+const DB_LOCAL = 'db/sushi_house.db'
 const STATE_KEY = 'db'
+
+// sql.js 的 wasm 是第三方库文件，永远不变，走 jsDelivr 的 npm 镜像（全球 CDN，
+// 比 GitHub Pages 快 4~5 倍），拿不到再回落到站点自带的副本。
+// 顺序很重要：以前是先下 655KB 的 wasm、下完才下数据库，串行加起来十几秒，
+// 手机上就是「打开了但一直转圈、图也出不来」。
+const WASM_CDN = 'https://cdn.jsdelivr.net/npm/sql.js@1.10.3/dist/sql-wasm.wasm'
+const WASM_LOCAL = 'assets/sql-wasm.wasm'
 
 // 打包时由 pack.mjs 注入：当前站点图片用的扩展名（.jpg 或 .webp）
 const IMG_EXT = typeof __IMG_EXT__ !== 'undefined' ? __IMG_EXT__ : '.webp'
@@ -66,6 +75,17 @@ export function isOfflineDbReady() {
   return !!dbInstance
 }
 
+/** 带超时的 fetch：GitHub Pages 在国内偶发几十秒不响应，不能让页面一直转圈 */
+async function fetchWithTimeout(url, ms) {
+  const ctl = typeof AbortController !== 'undefined' ? new AbortController() : null
+  const timer = setTimeout(() => ctl && ctl.abort(), ms)
+  try {
+    return await fetch(url, { cache: 'force-cache', signal: ctl ? ctl.signal : undefined })
+  } finally {
+    clearTimeout(timer)
+  }
+}
+
 async function loadBytes(onProgress) {
   const saved = await idbLoadState(STATE_KEY)
   if (saved) {
@@ -73,9 +93,32 @@ async function loadBytes(onProgress) {
     return new Uint8Array(saved)
   }
   onProgress?.(0.35)
-  const res = await fetch(assetUrl(DB_URL), { cache: 'force-cache' })
-  if (!res.ok) throw new Error(`读取数据库失败（HTTP ${res.status}）`)
-  return new Uint8Array(await res.arrayBuffer())
+  const urls = [assetUrl(DB_LOCAL), DB_CDN]
+  let lastErr = null
+  for (const u of urls) {
+    try {
+      const res = await fetchWithTimeout(u, 12000)
+      if (!res.ok) {
+        lastErr = new Error(`读取数据库失败（HTTP ${res.status}）`)
+        continue
+      }
+      return new Uint8Array(await res.arrayBuffer())
+    } catch (e) {
+      lastErr = e
+    }
+  }
+  throw lastErr || new Error('读取数据库失败')
+}
+
+/** 先试 CDN，失败回落站点本地副本 */
+async function loadWasm() {
+  try {
+    const r = await fetch(WASM_CDN, { mode: 'cors' })
+    if (r.ok) return WASM_CDN
+  } catch (e) {
+    /* 离线或 CDN 被墙，走本地 */
+  }
+  return assetUrl(WASM_LOCAL)
 }
 
 /**
@@ -88,9 +131,11 @@ export function openOfflineDb(onProgress) {
 
   loading = (async () => {
     onProgress?.(0.05)
-    const SQL = await initSqlJsRuntime(assetUrl(WASM_URL))
+    // wasm 与数据库并行拉，别串行等
+    const [wasmUrl, bytes] = await Promise.all([loadWasm(), loadBytes(onProgress)])
+    onProgress?.(0.85)
+    const SQL = await initSqlJsRuntime(wasmUrl)
     attachSqlModule(SQL)
-    const bytes = await loadBytes(onProgress)
     onProgress?.(0.9)
 
     const db = new DatabaseSync(bytes)
