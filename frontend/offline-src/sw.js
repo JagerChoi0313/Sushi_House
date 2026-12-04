@@ -29,7 +29,7 @@ const GH_REPO = 'ikunkun3/ikunkun3.github.io'
 const GH_BRANCH = 'main'
 
 const CACHE_MS = 150 // 查缓存最多等这么久，超时当没命中
-const ORIGIN_MS = 4000 // shell 资源源站最多等 4s
+const ORIGIN_MS = 4000 // 未缓存的 shell 资源最多等 4s
 const MIRROR_MS = 5000 // shell 资源镜像最多等 5s
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
@@ -193,6 +193,51 @@ self.addEventListener('activate', (e) => {
   )
 })
 
+// 页面 / JS / CSS / JSON / 数据库：
+//   缓存优先 → 有就立刻返回（0ms），同时在后台悄悄拉新版覆盖缓存。
+// 上一版是「网络优先」：手机上每次打开都要先等源站把 index.html + 主 JS
+// 走一遍网络，GitHub Pages 在国内经常 2~5s，用户看到的就是一直转圈。
+// 现在第一次访问是纯网络速度，之后每次打开都是 0ms 出首屏，
+// 版本更新靠后台那次静默请求完成 —— 下次打开就是新的。
+function staleWhileRevalidate(e, req, url) {
+  e.respondWith(
+    (async () => {
+      const cached = await race(caches.match(req), CACHE_MS, null)
+      const network = timedFetch(req, ORIGIN_MS)
+        .then((res) => {
+          putQuiet(SHELL_CACHE, req, res)
+          return res
+        })
+        .catch(() => null)
+
+      if (cached) {
+        // 不 await，让它自己在后台跑完
+        network.catch(() => {})
+        return cached
+      }
+
+      const res = await network
+      if (res) return res
+
+      if (req.mode === 'navigate') {
+        const idx = await race(caches.match('index.html'), CACHE_MS, null)
+        if (idx) return idx
+      }
+      // 源站慢/挂了，问镜像要一次（只对 shell 资源做，图片不走这里）
+      try {
+        const racers = mirrorUrls(url.pathname).map((m) => timedFetch(m, MIRROR_MS, { mode: 'cors' }))
+        const res2 = await Promise.any(racers)
+        if (res2 && res2.ok) {
+          putQuiet(SHELL_CACHE, req, res2)
+          return res2
+        }
+      } catch (e2) {}
+      // 绝不返回 504 —— 旧版就是在这里返回 504，把整站变成「无法访问此网站」。
+      return fetch(req)
+    })()
+  )
+}
+
 self.addEventListener('fetch', (e) => {
   const req = e.request
   if (req.method !== 'GET') return
@@ -210,35 +255,7 @@ self.addEventListener('fetch', (e) => {
     return
   }
 
-  // 页面 / JS / CSS / JSON / 数据库：网络优先，失败回落缓存
-  e.respondWith(
-    (async () => {
-      try {
-        const res = await timedFetch(req, ORIGIN_MS)
-        putQuiet(SHELL_CACHE, req, res)
-        return res
-      } catch (err) {
-        const c = await race(caches.match(req), CACHE_MS, null)
-        if (c) return c
-        if (req.mode === 'navigate') {
-          const idx = await race(caches.match('index.html'), CACHE_MS, null)
-          if (idx) return idx
-        }
-        // 源站慢/挂了，问镜像要一次（只对 shell 资源做，图片不走这里）
-        try {
-          const racers = mirrorUrls(url.pathname).map((m) => timedFetch(m, MIRROR_MS, { mode: 'cors' }))
-          const res2 = await Promise.any(racers)
-          if (res2 && res2.ok) {
-            putQuiet(SHELL_CACHE, req, res2)
-            return res2
-          }
-        } catch (e2) {}
-        // 绝不返回 504 —— 旧版就是在这里返回 504，把整站变成「无法访问此网站」。
-        // 这里最后无超时地再请求一次，让浏览器自己决定成功或报网络错误。
-        return fetch(req)
-      }
-    })()
-  )
+  staleWhileRevalidate(e, req, url)
 })
 
 self.addEventListener('message', (e) => {

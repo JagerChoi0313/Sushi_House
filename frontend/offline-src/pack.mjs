@@ -230,10 +230,17 @@ async function main() {
   const imgs = all.filter((f) => f.startsWith('worldimg/'))
   const VERSION = new Date().toISOString().replace(/[-:TZ.]/g, '').slice(0, 12)
 
-  // sw 的 install 只装 shell（84 项、几百 KB），装完立刻可用。
-  // 1778 张图交给页面后台慢慢拉（见下面 index.html 里的 warmer），
-  // 中途关掉下次接着补 —— 否则一张图超时就让整站卡在「安装中」。
-  const precache = shell.map((f) => './' + f)
+  // 预缓存只放 index.html 一个。
+  //
+  // 上一版把「除图片外的所有文件」都塞进 install 的 addAll：85 项、8.4MB，
+  // 里面还有 1.1MB 的 icon-1024.png、656KB 的数据库、640KB 的 wasm。
+  // 结果首次访问时 SW 安装把带宽全占了，主 JS（379KB）排在后面，
+  // 手机上表现就是「扫码进去一直转圈、登录框半天不出来」。
+  //
+  // 现在 install 只装 index.html（几毫秒），立刻 skipWaiting 接管；
+  // 其余资源由 fetch 事件按需缓存 —— 用户第一次打开就走原生速度，
+  // 摸过的每个文件都进缓存，第二次起才是离线秒开。
+  const precache = ['./', './index.html']
   const swSrc = await fsp.readFile(path.join(HERE, 'sw.js'), 'utf8')
   const sw = swSrc
     .replace('__SW_VERSION__', VERSION)
@@ -248,23 +255,38 @@ async function main() {
   console.log('[7/7] 改 index.html')
   let html = await fsp.readFile(path.join(SITE, 'index.html'), 'utf8')
   html = html.replace(/<script[^>]*jsvm_all\.js[^>]*>\s*<\/script>\s*/gi, '')
+
+  // 主 JS 的路径随构建 hash 变，从 HTML 里抓出来做 modulepreload，
+  // 让浏览器在解析 HTML 时就开始下载，而不是等解析到 <script> 那一行。
+  const mainJs = (html.match(/<script[^>]*type="module"[^>]*src="([^"]+)"/) || [])[1]
+
   if (!html.includes('manifest.webmanifest')) {
-    html = html.replace(
-      '</head>',
-      `  <link rel="manifest" href="manifest.webmanifest">\n  <meta name="apple-mobile-web-app-capable" content="yes">\n  <meta name="apple-mobile-web-app-status-bar-style" content="default">\n  <meta name="apple-mobile-web-app-title" content="Sushi Mate">\n</head>`
-    )
+    const head = [
+      '  <link rel="manifest" href="manifest.webmanifest">',
+      '  <meta name="apple-mobile-web-app-capable" content="yes">',
+      '  <meta name="apple-mobile-web-app-status-bar-style" content="default">',
+      '  <meta name="apple-mobile-web-app-title" content="Sushi Mate">',
+      // 主 JS / 数据库 / wasm 都可能走 jsDelivr，提前建连省掉 2 次 TLS 握手
+      '  <link rel="preconnect" href="https://fastly.jsdelivr.net" crossorigin>',
+      '  <link rel="preconnect" href="https://testingcf.jsdelivr.net" crossorigin>',
+      '  <link rel="dns-prefetch" href="https://fastly.jsdelivr.net">',
+      '  <link rel="dns-prefetch" href="https://testingcf.jsdelivr.net">',
+    ]
+    if (mainJs) head.push(`  <link rel="modulepreload" href="${mainJs}" crossorigin>`)
+    html = html.replace('</head>', head.join('\n') + '\n</head>')
   }
   if (!html.includes('serviceWorker')) {
     html = html.replace(
       '</body>',
       `<script>
 // 1) ?reset 一键清空所有缓存与 Service Worker（发新版后老 SW 卡住时的急救键）
-// 2) 注册 SW，然后后台把世界菜单图一张张拉进缓存。
-//
-// 为什么 install 里不 addAll：任何一张图超时都会让整站卡在「安装中」，
-// 此后所有图片请求都挂在坏掉的 fetch 上 —— 这就是「打开了但看不到图」。
-// 为什么预热放在页面加载完之后、并发 3、每张歇 60ms：单张图只有 3KB，
-// 让预热略微让路即可，不必像以前那样等到 8 秒、并发 1，那样整站永远不缓存。
+// 2) 注册 SW，然后**空闲时**后台把世界菜单图一张张拉进缓存。
+// 预热的三个纪律（每一条都是踩坑换来的）：
+//   · 必须等主 JS 跑完、首屏出来之后再开始 —— 早一步就是抢登录页的带宽，
+//     手机上表现为「一直转圈，登录框半天不出来」。
+//   · 用 requestIdleCallback 排队，浏览器忙就自动往后让。
+//   · 并发 2、每张歇 120ms，且 document.hidden 时完全停下 ——
+//     1778 张图是「有网就慢慢补」，不是「必须一次拉完」。
 if ('serviceWorker' in navigator) {
   if (/[?&]reset\\b/.test(location.search)) {
     try {
@@ -279,27 +301,34 @@ if ('serviceWorker' in navigator) {
   } else {
     window.addEventListener('load', function () {
       navigator.serviceWorker.register('sw.js').catch(function () {});
-      navigator.serviceWorker.ready.then(function () {
-        var conn = navigator.connection || {};
-        if (conn.saveData) return null;
-        if (conn.effectiveType === 'slow-2g' || conn.effectiveType === '2g') return null;
-        return fetch('assets/img-list.json').then(function (r) { return r.json(); });
-      }).then(function (list) {
-        if (!list) return;
-        var i = 0, running = 0, CONC = 3;
-        function pump() {
-          while (running < CONC && i < list.length) {
-            if (document.hidden) { setTimeout(pump, 2000); return; }
-            var u = list[i++];
-            running++;
-            fetch(u, { cache: 'force-cache' }).catch(function () {}).then(function () {
-              running--;
-              setTimeout(pump, 60);
-            });
-          }
-        }
-        pump();
-      }).catch(function () {});
+
+      // 先让首屏彻底稳住，再谈预热
+      setTimeout(function () {
+        var idle = window.requestIdleCallback || function (fn) { return setTimeout(fn, 1500); };
+        idle(function () {
+          navigator.serviceWorker.ready.then(function () {
+            var conn = navigator.connection || {};
+            if (conn.saveData) return null;
+            if (conn.effectiveType === 'slow-2g' || conn.effectiveType === '2g' || conn.effectiveType === '3g') return null;
+            return fetch('assets/img-list.json').then(function (r) { return r.json(); });
+          }).then(function (list) {
+            if (!list) return;
+            var i = 0, running = 0, CONC = 2;
+            function pump() {
+              if (document.hidden) { setTimeout(pump, 3000); return; }
+              while (running < CONC && i < list.length) {
+                var u = list[i++];
+                running++;
+                fetch(u, { cache: 'force-cache' }).catch(function () {}).then(function () {
+                  running--;
+                  setTimeout(pump, 120);
+                });
+              }
+            }
+            pump();
+          }).catch(function () {});
+        });
+      }, 2500);
     });
   }
 }
