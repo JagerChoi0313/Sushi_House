@@ -1,5 +1,11 @@
 <template>
   <view class="login-wrap">
+    <!-- 语言开关：登录前也要能切。之前只有首页有，用户扫码进来第一屏就是登录页，
+         看到中文界面却找不到切换入口，会以为整站不支持英文。 -->
+    <view class="row top-bar">
+      <lang-switch />
+    </view>
+
     <view class="brand">
       <text class="brand-title">{{ t('🍣 寿司管家点餐测评') }}</text>
       <text class="brand-sub">{{ t('优化预算 · 判断口味 · 以最低成本得到良好体验') }}</text>
@@ -91,6 +97,8 @@ onShareTimeline(() => ({
 
 <style scoped>
 .login-wrap { min-height: 100vh; padding: 120rpx 48rpx 48rpx; box-sizing: border-box; }
+/* 语言开关靠右，压在标题上方，不干扰居中排版 */
+.top-bar { justify-content: flex-end; margin-bottom: 24rpx; }
 .brand { text-align: center; margin-bottom: 60rpx; }
 .brand-title { display: block; font-size: 44rpx; font-weight: 700; color: #1f2329; }
 .brand-sub { display: block; margin-top: 16rpx; font-size: 24rpx; color: #6b7280; }
