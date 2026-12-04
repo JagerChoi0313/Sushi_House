@@ -9,18 +9,23 @@
 import { DatabaseSync, initSqlJsRuntime, attachSqlModule } from './shim/sqlite.js'
 import { idbLoadState, idbSaveState } from './shim/idb.js'
 
-// 数据库有 1.2MB，GitHub Pages 在国内时快时慢（实测 5s ~ 45s 都有），
-// jsDelivr 的镜像稳定得多（实测 5.7s），所以先试镜像、失败回落到站点本地。
-const DB_CDN = 'https://cdn.jsdelivr.net/gh/ikunkun3/ikunkun3.github.io@main/db/sushi_house.db'
+// 数据库与 wasm 是首屏最大的两块。实测 GitHub Pages 对「大文件」极慢
+// （wasm 655KB 要 8s、db 671KB 要 12s），而 Cloudflare 前置的 jsDelivr
+// 快得多（wasm 4.7s）。所以这里**并行竞速**：站点本地 + 两个 CDN 同时发，
+// 谁先回来用谁，剩下的立刻 abort —— 不是串行等超时。
 const DB_LOCAL = 'db/sushi_house.db'
+const DB_CDNS = [
+  'https://testingcf.jsdelivr.net/gh/ikunkun3/ikunkun3.github.io@main/db/sushi_house.db',
+  'https://fastly.jsdelivr.net/gh/ikunkun3/ikunkun3.github.io@main/db/sushi_house.db',
+]
 const STATE_KEY = 'db'
 
-// sql.js 的 wasm 是第三方库文件，永远不变，走 jsDelivr 的 npm 镜像（全球 CDN，
-// 比 GitHub Pages 快 4~5 倍），拿不到再回落到站点自带的副本。
-// 顺序很重要：以前是先下 655KB 的 wasm、下完才下数据库，串行加起来十几秒，
-// 手机上就是「打开了但一直转圈、图也出不来」。
-const WASM_CDN = 'https://cdn.jsdelivr.net/npm/sql.js@1.10.3/dist/sql-wasm.wasm'
+// sql.js 的 wasm 是第三方库文件，永远不变，优先走 npm 镜像
 const WASM_LOCAL = 'assets/sql-wasm.wasm'
+const WASM_CDNS = [
+  'https://testingcf.jsdelivr.net/npm/sql.js@1.10.3/dist/sql-wasm.wasm',
+  'https://fastly.jsdelivr.net/npm/sql.js@1.10.3/dist/sql-wasm.wasm',
+]
 
 // 打包时由 pack.mjs 注入：当前站点图片用的扩展名（.jpg 或 .webp）
 const IMG_EXT = typeof __IMG_EXT__ !== 'undefined' ? __IMG_EXT__ : '.webp'
@@ -86,38 +91,68 @@ async function fetchWithTimeout(url, ms) {
   }
 }
 
+/**
+ * 多路竞速：本地 + 全部 CDN 同时发，**谁的 body 先读完谁赢**，其余立刻 abort。
+ *
+ * 为什么不用「串行 + 超时」：串行的最坏情况是「本地等 12s 超时 → 再等 CDN」，
+ * 手机上就是十几秒白屏。竞速的最坏情况是「最快那条路的耗时」，而实测
+ * testingcf 4.7s、本地 12.5s，竞速等于稳定拿 4.7s。
+ */
+function raceBytes(urls, ms) {
+  const ctls = []
+  const racers = urls.map((u) => {
+    const ctl = typeof AbortController !== 'undefined' ? new AbortController() : null
+    if (ctl) ctls.push(ctl)
+    const timer = setTimeout(() => ctl && ctl.abort(), ms)
+    return fetch(u, { cache: 'force-cache', signal: ctl ? ctl.signal : undefined })
+      .then((res) => {
+        if (!res || !res.ok) throw new Error(`HTTP ${res && res.status}`)
+        return res.arrayBuffer()
+      })
+      .then((buf) => {
+        clearTimeout(timer)
+        return new Uint8Array(buf)
+      })
+      .catch((e) => {
+        clearTimeout(timer)
+        throw e
+      })
+  })
+  return Promise.any(racers).finally(() => {
+    for (const c of ctls) {
+      try {
+        c.abort()
+      } catch (e) {
+        /* ignore */
+      }
+    }
+  })
+}
+
 async function loadBytes(onProgress) {
   const saved = await idbLoadState(STATE_KEY)
-  if (saved) {
+  if (saved && saved.byteLength > 1000) {
     onProgress?.(0.6)
     return new Uint8Array(saved)
   }
   onProgress?.(0.35)
-  const urls = [assetUrl(DB_LOCAL), DB_CDN]
-  let lastErr = null
-  for (const u of urls) {
-    try {
-      const res = await fetchWithTimeout(u, 12000)
-      if (!res.ok) {
-        lastErr = new Error(`读取数据库失败（HTTP ${res.status}）`)
-        continue
-      }
-      return new Uint8Array(await res.arrayBuffer())
-    } catch (e) {
-      lastErr = e
-    }
-  }
-  throw lastErr || new Error('读取数据库失败')
+  return raceBytes([assetUrl(DB_LOCAL), ...DB_CDNS], 25000)
 }
 
-/** 先试 CDN，失败回落站点本地副本 */
-async function loadWasm() {
+/** wasm 二进制，同样竞速；全失败返回 null，由 sql.js 自己按 URL 去拉 */
+async function loadWasmBinary() {
   try {
-    const r = await fetch(WASM_CDN, { mode: 'cors' })
-    if (r.ok) return WASM_CDN
+    return await raceBytes([...WASM_CDNS, assetUrl(WASM_LOCAL)], 25000)
   } catch (e) {
-    /* 离线或 CDN 被墙，走本地 */
+    return null
   }
+}
+
+/**
+ * wasm 的本地兜底地址。二进制本身走 raceBytes 竞速拿，这里只用来定位
+ * 同目录的 sql-wasm.js（emscripten 的胶水代码）。
+ */
+function wasmScriptUrl() {
   return assetUrl(WASM_LOCAL)
 }
 
@@ -131,10 +166,10 @@ export function openOfflineDb(onProgress) {
 
   loading = (async () => {
     onProgress?.(0.05)
-    // wasm 与数据库并行拉，别串行等
-    const [wasmUrl, bytes] = await Promise.all([loadWasm(), loadBytes(onProgress)])
+    // wasm 与数据库并行竞速拉，别串行等
+    const [wasmBin, bytes] = await Promise.all([loadWasmBinary(), loadBytes(onProgress)])
     onProgress?.(0.85)
-    const SQL = await initSqlJsRuntime(wasmUrl)
+    const SQL = await initSqlJsRuntime(wasmScriptUrl(), wasmBin)
     attachSqlModule(SQL)
     onProgress?.(0.9)
 

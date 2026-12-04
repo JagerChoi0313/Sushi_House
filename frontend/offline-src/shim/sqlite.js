@@ -26,13 +26,18 @@ export function getSqlModule() {
   return SQL_MODULE
 }
 
-export function initSqlJsRuntime(wasmUrl) {
+/**
+ * @param {string} scriptUrl  用来定位同目录的 sql-wasm.js（胶水代码）
+ * @param {Uint8Array|null} [wasmBinary] 已经下好的 wasm 二进制；给了就不再让
+ *   emscripten 自己 fetch，避免二次下载 655KB
+ */
+export function initSqlJsRuntime(scriptUrl, wasmBinary) {
   if (sqlPromise) return sqlPromise
   sqlPromise = (async () => {
     if (!globalThis.initSqlJs) {
       await new Promise((resolve, reject) => {
         const s = document.createElement('script')
-        s.src = wasmUrl.replace(/sql-wasm\.wasm.*$/, 'sql-wasm.js')
+        s.src = scriptUrl.replace(/sql-wasm\.wasm.*$/, 'sql-wasm.js')
         s.async = true
         s.onload = resolve
         s.onerror = () => reject(new Error('加载 sql.js 失败'))
@@ -40,7 +45,10 @@ export function initSqlJsRuntime(wasmUrl) {
       })
     }
     if (!globalThis.initSqlJs) throw new Error('sql.js 未就绪')
-    const mod = await globalThis.initSqlJs({ locateFile: () => wasmUrl })
+    const opts = wasmBinary
+      ? { wasmBinary }
+      : { locateFile: () => scriptUrl }
+    const mod = await globalThis.initSqlJs(opts)
     attachSqlModule(mod)
     return mod
   })()

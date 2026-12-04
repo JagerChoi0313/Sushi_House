@@ -193,6 +193,10 @@ async function main() {
   if (fs.existsSync(upFrom)) await copyDir(upFrom, path.join(SITE, 'uploads'))
 
   console.log('[6/7] 生成 manifest 与 sw.js')
+  // 内联包已废弃：实测 assets/img-pack.json 661KB 在 GitHub Pages 上要 11.5s
+  // 才下完，而单张图 2.7KB 只要 0.4s。内联越大越慢，直接不用。
+  const stalePack = path.join(SITE, 'assets', 'img-pack.json')
+  if (fs.existsSync(stalePack)) await fsp.rm(stalePack, { force: true })
   const manifest = {
     name: 'Sushi Mate 寿司管家',
     short_name: 'Sushi Mate',
@@ -223,7 +227,7 @@ async function main() {
       f !== 'sw.js' &&
       f !== 'manifest.webmanifest'
   )
-  const imgs = all.filter((f) => f.startsWith('worldimg/') || f.startsWith('uploads/'))
+  const imgs = all.filter((f) => f.startsWith('worldimg/'))
   const VERSION = new Date().toISOString().replace(/[-:TZ.]/g, '').slice(0, 12)
 
   // sw 的 install 只装 shell（84 项、几百 KB），装完立刻可用。
@@ -254,40 +258,50 @@ async function main() {
     html = html.replace(
       '</body>',
       `<script>
-// 注册 SW 后，后台把菜品图一张张拉进缓存。
+// 1) ?reset 一键清空所有缓存与 Service Worker（发新版后老 SW 卡住时的急救键）
+// 2) 注册 SW，然后后台把世界菜单图一张张拉进缓存。
 //
-// 为什么不用 install 一次 addAll：任何一张图超时都会让整站卡在「安装中」。
-// 为什么并发只有 1、还要等 8 秒：手机带宽有限，预热一开抢就跑满，
-// 屏幕上真正要看的图反而排在后面出不来 —— 表现就是「打开了但看不到图片」。
-// 所以这里让预热永远给前台让路：单线程、每张之间歇 120ms、页面切到后台就暂停，
-// 用户自己在翻页面时那些图会走正常请求先拿到。缓存是增量的，
-// 拉到一半关掉也没关系，下次打开接着补。
+// 为什么 install 里不 addAll：任何一张图超时都会让整站卡在「安装中」，
+// 此后所有图片请求都挂在坏掉的 fetch 上 —— 这就是「打开了但看不到图」。
+// 为什么预热放在页面加载完之后、并发 3、每张歇 60ms：单张图只有 3KB，
+// 让预热略微让路即可，不必像以前那样等到 8 秒、并发 1，那样整站永远不缓存。
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', function () {
-    navigator.serviceWorker.register('sw.js').then(function () {
-      return navigator.serviceWorker.ready;
-    }).then(function () {
-      var conn = navigator.connection || {};
-      if (conn.saveData) return null;
-      if (conn.effectiveType === 'slow-2g' || conn.effectiveType === '2g') return null;
-      return new Promise(function (res) { setTimeout(res, 8000); });
-    }).then(function (go) {
-      if (!go) return null;
-      return fetch('assets/img-list.json').then(function (r) { return r.json(); });
-    }).then(function (list) {
-      if (!list) return;
-      var i = 0;
-      function next() {
-        if (i >= list.length) return;
-        if (document.hidden) { setTimeout(next, 3000); return; }
-        var u = list[i++];
-        fetch(u, { cache: 'force-cache' })
-          .catch(function () {})
-          .then(function () { setTimeout(next, 120); });
-      }
-      next();
-    }).catch(function () {});
-  });
+  if (/[?&]reset\\b/.test(location.search)) {
+    try {
+      navigator.serviceWorker.getRegistrations().then(function (rs) {
+        rs.forEach(function (r) { r.unregister(); });
+      });
+      if (window.caches) caches.keys().then(function (ks) {
+        ks.forEach(function (k) { caches.delete(k); });
+      });
+    } catch (e) {}
+    setTimeout(function () { location.replace(location.pathname); }, 800);
+  } else {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+      navigator.serviceWorker.ready.then(function () {
+        var conn = navigator.connection || {};
+        if (conn.saveData) return null;
+        if (conn.effectiveType === 'slow-2g' || conn.effectiveType === '2g') return null;
+        return fetch('assets/img-list.json').then(function (r) { return r.json(); });
+      }).then(function (list) {
+        if (!list) return;
+        var i = 0, running = 0, CONC = 3;
+        function pump() {
+          while (running < CONC && i < list.length) {
+            if (document.hidden) { setTimeout(pump, 2000); return; }
+            var u = list[i++];
+            running++;
+            fetch(u, { cache: 'force-cache' }).catch(function () {}).then(function () {
+              running--;
+              setTimeout(pump, 60);
+            });
+          }
+        }
+        pump();
+      }).catch(function () {});
+    });
+  }
 }
 </script>
 </body>`

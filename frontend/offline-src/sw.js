@@ -1,30 +1,25 @@
 // Sushi Mate 离线 Service Worker
 // ---------------------------------------------------------------------------
-// 目标：手机扫码打开一次，整站（页面、数据库、1778 张菜品图）全部落到本地，
-// 之后断网也能用，像本地网页一样。
+// 设计原则（每一条都是踩过的坑）：
 //
-// 分工：
-//   install 只装 app shell（页面 + 数据库 + wasm，84 项，几百 KB），装完立刻
-//   skipWaiting —— 站点马上可用，不会卡在「安装中」。
-//   1778 张图片由页面在后台逐张 fetch（见 assets/img-list.json），
-//   走下面的图片分支顺手进缓存。这样即使中途关页面，下次打开接着补，
-//   也不会因为一张图失败拖垮整次安装。
+// 1) SW 只能让东西更快，绝不能更慢。
+//    上一版给每张图加了「源站 3s 超时 → 4 个镜像各 6s」，一张图最坏等 27 秒。
+//    手机上一屏 59 张图，表现就是「页面打开了，图全是空框」。
+//    现在静态资源只有两条路：缓存命中立刻返回；没命中就**原样交给浏览器**，
+//    顺手存一份缓存。SW 不在图片路径上加任何延迟。
 //
-// ★ 最重要的一条：这个 SW 里任何一步都不允许「无限等待」。
-//   手机浏览器（尤其微信 X5、Safari 无痕）里 IndexedDB / CacheStorage 可能
-//   直接挂住不返回；只要 respondWith 的 Promise 不 resolve，那张图就永远空白
-//   —— 页面看着正常，图全是空框，正是「打开了但看不到图片」。
-//   所以缓存查询、IndexedDB 查询、网络请求全部包了超时，超时就当没命中，
-//   继续走下一步，宁可慢一点也绝不卡死。
+// 2) 绝不让任何一步无限等待。
+//    手机浏览器（微信 X5、Safari 无痕）里 CacheStorage / IndexedDB 可能直接
+//    挂住不返回；只要 respondWith 的 Promise 不 resolve，那张图就永远空白。
+//    查缓存最多等 150ms，超时当没命中。
 //
-// 策略：
-//   图片 / 静态品牌图  → 缓存优先（永不变化，省流量）
-//   页面 / JS / CSS / JSON / 数据库 → 网络优先，失败回落缓存
+// 3) 老版本留下的坏 SW 必须能被替换掉。
+//    旧版 install 里 addAll 1778 张图，一张超时就永远卡在 installing。
+//    新版 install 只装 shell 并立刻 skipWaiting；页面提供 ?reset 一键清空。
 //
-// 镜像兜底：
-//   GitHub Pages 走 Fastly，国内手机网络经常几十秒不响应甚至直接断连。
-//   源站超时后自动换 jsDelivr（同一仓库内容的独立缓存，往往更快），
-//   取到的内容以原地址存进缓存，下次直接命中，对页面完全透明。
+// 4) 图片小到能秒到。
+//    1778 张图统一 200px 基线 JPEG，平均 3.3 KB。基线（非渐进）是因为
+//    渐进式 JPEG 在部分安卓 WebView / 微信 X5 上解不出来，显示空白。
 const VERSION = '__SW_VERSION__'
 const SHELL_CACHE = 'sushimate-shell-' + VERSION
 const DATA_CACHE = 'sushimate-data-' + VERSION
@@ -32,25 +27,13 @@ const PRECACHE = __PRECACHE__
 
 const GH_REPO = 'ikunkun3/ikunkun3.github.io'
 const GH_BRANCH = 'main'
-const CACHE_MS = 2000 // 查缓存最多等 2s
-const IDB_MS = 1500 // 查 IndexedDB 最多等 1.5s
-const ORIGIN_MS = 6000 // 源站最多等 6s，超时换镜像
-const MIRROR_MS = 12000
 
-function mirrorUrls(pathname) {
-  const p = pathname.replace(/^\//, '')
-  return ['https://cdn.jsdelivr.net/gh/' + GH_REPO + '@' + GH_BRANCH + '/' + p]
-}
+const CACHE_MS = 150 // 查缓存最多等这么久，超时当没命中
+const ORIGIN_MS = 4000 // shell 资源源站最多等 4s
+const MIRROR_MS = 5000 // shell 资源镜像最多等 5s
 
-function isImmutable(pathname) {
-  return (
-    pathname.indexOf('/worldimg/') >= 0 ||
-    pathname.indexOf('/uploads/') >= 0 ||
-    pathname.indexOf('/static/') >= 0
-  )
-}
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
-// 给任意 Promise 加超时；超时返回 fallback，绝不 reject 到外面
 function race(promise, ms, fallback) {
   return new Promise((resolve) => {
     let done = false
@@ -79,90 +62,31 @@ function race(promise, ms, fallback) {
   })
 }
 
-function matchCache(req) {
-  return race(caches.match(req), CACHE_MS, null)
+function mirrorUrls(pathname) {
+  const p = pathname.replace(/^\//, '')
+  const gh = GH_REPO + '@' + GH_BRANCH + '/' + p
+  return [
+    'https://fastly.jsdelivr.net/gh/' + gh,
+    'https://testingcf.jsdelivr.net/gh/' + gh,
+    'https://cdn.jsdelivr.net/gh/' + gh,
+    'https://raw.githubusercontent.com/' + GH_REPO + '/' + GH_BRANCH + '/' + p,
+  ]
 }
 
-async function fetchWithMirrors(req, originMs) {
-  const url = new URL(req.url)
-  const direct = await race(fetch(req), originMs, null)
-  if (direct && direct.ok) return direct
-  for (const m of mirrorUrls(url.pathname)) {
-    const res = await race(fetch(m, { mode: 'cors' }), MIRROR_MS, null)
-    if (res && res.ok) return res
-  }
-  if (direct) return direct
-  return fetch(req)
-}
-
-self.addEventListener('install', (e) => {
-  e.waitUntil(
-    (async () => {
-      const c = await caches.open(SHELL_CACHE)
-      // 逐个 add：addAll 里任意一个失败就整批失败，太脆
-      await Promise.all(PRECACHE.map((u) => c.add(u).catch(() => {})))
-      await self.skipWaiting()
-    })()
-  )
-})
-
-self.addEventListener('activate', (e) => {
-  e.waitUntil(
-    (async () => {
-      const keys = await caches.keys()
-      await Promise.all(
-        keys
-          .filter((k) => k.startsWith('sushimate-') && !k.endsWith(VERSION))
-          .map((k) => caches.delete(k))
-      )
-      await self.clients.claim()
-    })()
-  )
-})
-
-// ---- IndexedDB 读用户上传的照片 ----
-// 版本号必须与 shim/idb.js 一致（v2）。以前这里写 1，SW 可能先于页面
-// 打开数据库并把库建成「没有任何 objectStore」的空库，页面侧随后
-// transaction('uploads') 直接抛 NotFoundError。
-function idbGetRaw(name) {
-  return new Promise((resolve) => {
-    let req
-    try {
-      req = indexedDB.open('sushimate-offline', 2)
-    } catch (e) {
-      return resolve(null)
-    }
-    req.onerror = () => resolve(null)
-    req.onblocked = () => resolve(null)
-    req.onupgradeneeded = () => {
-      const db = req.result
-      if (!db.objectStoreNames.contains('uploads')) db.createObjectStore('uploads')
-      if (!db.objectStoreNames.contains('state')) db.createObjectStore('state')
-    }
-    req.onsuccess = () => {
-      try {
-        const db = req.result
-        if (!db.objectStoreNames.contains('uploads')) return resolve(null)
-        const t = db.transaction('uploads', 'readonly')
-        const g = t.objectStore('uploads').get(name)
-        g.onsuccess = () => resolve(g.result || null)
-        g.onerror = () => resolve(null)
-      } catch (e) {
-        resolve(null)
-      }
-    }
-  })
-}
-
-function idbGet(name) {
-  return race(idbGetRaw(name), IDB_MS, null)
-}
-
-function mimeOf(name) {
-  if (/\.png$/i.test(name)) return 'image/png'
-  if (/\.webp$/i.test(name)) return 'image/webp'
-  if (/\.gif$/i.test(name)) return 'image/gif'
-  return 'image/jpeg'
+function timedFetch(url, ms, opts) {
+  const ctl = new AbortController()
+  const t = setTimeout(() => ctl.abort(), ms)
+  const o = Object.assign({}, opts || {}, { signal: ctl.signal })
+  return fetch(url, o)
+    .then((res) => {
+      clearTimeout(t)
+      if (res && res.ok) return res
+      throw new Error('not ok')
+    })
+    .catch((e) => {
+      clearTimeout(t)
+      throw e
+    })
 }
 
 function putQuiet(cacheName, req, res) {
@@ -175,69 +99,143 @@ function putQuiet(cacheName, req, res) {
   } catch (e) {}
 }
 
+// 用户上传的账单/菜品照片存在 Cache Storage 的 sushimate-store 里，
+// 键是 /__store/upload/<文件名>（见 shim/idb.js）。这里按同一个键取。
+const STORE_CACHE = 'sushimate-store'
+const STORE_UPLOAD = '/__store/upload/'
+
+function mimeOf(p) {
+  const s = String(p).toLowerCase()
+  if (s.endsWith('.png')) return 'image/png'
+  if (s.endsWith('.webp')) return 'image/webp'
+  if (s.endsWith('.gif')) return 'image/gif'
+  return 'image/jpeg'
+}
+
+function readUpload(name) {
+  return race(
+    (async () => {
+      const c = await caches.open(STORE_CACHE)
+      const res = await c.match(STORE_UPLOAD + encodeURIComponent(name))
+      if (!res) return null
+      return new Response(await res.arrayBuffer(), {
+        headers: { 'Content-Type': mimeOf(name), 'Cache-Control': 'no-store' },
+      })
+    })(),
+    1500,
+    null
+  )
+}
+
+// 静态资源（图片 / 品牌图 / 上传照片）：缓存优先，未命中直接交给浏览器。
+// 这里刻意不做超时重试、不做镜像竞速 —— 图片越小越快，任何额外等待都是净损失。
+function serveStatic(e, req, pathname) {
+  e.respondWith(
+    (async () => {
+      let hit = null
+      try {
+        hit = await race(caches.match(req), CACHE_MS, null)
+      } catch (err) {}
+      if (hit) return hit
+
+      // 用户上传的照片不在站点里，只在本机 store 里
+      if (pathname.indexOf(STORE_UPLOAD) < 0 && pathname.indexOf('/uploads/') === 0) {
+        const own = await readUpload(pathname.split('/').pop())
+        if (own) return own
+      }
+
+      try {
+        const res = await fetch(req)
+        if (res && res.ok) putQuiet(DATA_CACHE, req, res)
+        return res
+      } catch (err) {
+        // 真的断网了，再回头找一次缓存（可能在上面 150ms 之后才写进去）
+        try {
+          const c = await caches.match(req)
+          if (c) return c
+        } catch (e2) {}
+        return new Response('', { status: 504 })
+      }
+    })()
+  )
+}
+
+function isImmutable(pathname) {
+  return (
+    pathname.indexOf('/worldimg/') >= 0 ||
+    pathname.indexOf('/uploads/') >= 0 ||
+    pathname.indexOf('/static/') >= 0
+  )
+}
+
+self.addEventListener('install', (e) => {
+  e.waitUntil(
+    (async () => {
+      const c = await caches.open(SHELL_CACHE)
+      // 逐个 add：addAll 里任意一个失败就整批失败，会让 SW 永远卡在 installing
+      await Promise.all(PRECACHE.map((u) => c.add(u).catch(() => {})))
+      await self.skipWaiting()
+    })()
+  )
+})
+
+self.addEventListener('activate', (e) => {
+  e.waitUntil(
+    (async () => {
+      try {
+        const keys = await caches.keys()
+        await Promise.all(
+          keys.filter((k) => k.startsWith('sushimate-') && !k.endsWith(VERSION)).map((k) => caches.delete(k))
+        )
+      } catch (err) {}
+      await self.clients.claim()
+    })()
+  )
+})
+
 self.addEventListener('fetch', (e) => {
   const req = e.request
   if (req.method !== 'GET') return
-  const url = new URL(req.url)
+  let url
+  try {
+    url = new URL(req.url)
+  } catch (err) {
+    return
+  }
   if (url.origin !== location.origin) return
 
-  // 用户拍的照片：缓存 → IndexedDB → 网络/镜像，每一步都有超时
-  if (url.pathname.indexOf('/uploads/') >= 0) {
-    e.respondWith(
-      (async () => {
-        const cached = await matchCache(req)
-        if (cached) return cached
-        const hit = await idbGet(url.pathname.split('/').pop())
-        if (hit) {
-          return new Response(hit, {
-            headers: { 'Content-Type': mimeOf(url.pathname), 'Cache-Control': 'no-store' },
-          })
-        }
-        try {
-          const res = await fetchWithMirrors(req, ORIGIN_MS)
-          if (res && res.ok) putQuiet(DATA_CACHE, req, res)
-          return res
-        } catch (err) {
-          return new Response('', { status: 404 })
-        }
-      })()
-    )
-    return
-  }
-
-  // 图片与品牌静态资源：缓存优先
+  // 图片 / 品牌图 / 上传照片
   if (isImmutable(url.pathname)) {
-    e.respondWith(
-      (async () => {
-        const c = await matchCache(req)
-        if (c) return c
-        try {
-          const res = await fetchWithMirrors(req, ORIGIN_MS)
-          if (res && res.ok) putQuiet(DATA_CACHE, req, res)
-          return res
-        } catch (err) {
-          return new Response('', { status: 504 })
-        }
-      })()
-    )
+    serveStatic(e, req, url.pathname)
     return
   }
 
-  // 页面 / JS / CSS / JSON / 数据库：网络优先（带镜像兜底），断网回落缓存。
+  // 页面 / JS / CSS / JSON / 数据库：网络优先，失败回落缓存
   e.respondWith(
     (async () => {
       try {
-        const res = await fetchWithMirrors(req, ORIGIN_MS)
-        if (res && res.ok) putQuiet(SHELL_CACHE, req, res)
+        const res = await timedFetch(req, ORIGIN_MS)
+        putQuiet(SHELL_CACHE, req, res)
         return res
       } catch (err) {
-        const c = await matchCache(req)
+        const c = await race(caches.match(req), CACHE_MS, null)
         if (c) return c
         if (req.mode === 'navigate') {
-          const idx = await matchCache('index.html')
+          const idx = await race(caches.match('index.html'), CACHE_MS, null)
           if (idx) return idx
         }
-        return new Response('', { status: 504 })
+        // 源站慢/挂了，问镜像要一次（只对 shell 资源做，图片不走这里）
+        try {
+          const racers = mirrorUrls(url.pathname).map((m) => timedFetch(m, MIRROR_MS, { mode: 'cors' }))
+          const res2 = await Promise.any(racers)
+          if (res2 && res2.ok) {
+            putQuiet(SHELL_CACHE, req, res2)
+            return res2
+          }
+        } catch (e2) {}
+        // 绝不返回 504 —— 旧版就是在这里返回 504，把整站变成「无法访问此网站」。
+        // 这里最后无超时地再请求一次，让浏览器自己决定成功或报网络错误。
+        return fetch(req)
       }
     })()
   )

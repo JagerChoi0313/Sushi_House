@@ -1,92 +1,162 @@
-// 极简 IndexedDB 封装：只存两种东西
-//   store 'uploads' —— 用户拍的账单/菜品照片（键 = 文件名，值 = Uint8Array）
-//   store 'state'   —— 数据库改动后的整库快照（键 = 'db'）
-// 不用 localStorage 存二进制（base64 会膨胀 33%，而且 5MB 配额根本不够）。
-const DB_NAME = 'sushimate-offline'
-// v2：v1 曾经被 Service Worker 用「不指定版本」的方式抢先建过一个空库
-// （没有任何 objectStore），导致页面侧 transaction 抛 NotFoundError。
-// 升到 v2 触发 upgradeneeded，顺便在 onsuccess 里兜底重建一次。
-const DB_VERSION = 2
+// 持久化层：**Cache Storage**（不是 IndexedDB）。
+//
+// 为什么放弃 IndexedDB：实测在线上站点上 `indexedDB.open()` / `deleteDatabase()`
+// 三个回调（onupgradeneeded / onsuccess / onerror / onblocked）**一个都不来**，
+// 连接永久挂起 —— 于是 `openOfflineDb()` 卡在「读快照」这一步永远不返回，
+// 页面一直显示「加载中…」，菜品数据拿不到，图自然也全空。这是 Chromium 里
+// SW 与页面同时持有同名连接、且旧连接不 close 时的经典死锁。
+//
+// Cache Storage 实测：open 4ms / put 2ms / match 1ms，而且 SW 与页面共享同一份，
+// 天然适合「整库快照 + 用户上传图」这种「按 key 存一段二进制」的场景。
+const CACHE_NAME = 'sushimate-store'
 
-let dbp = null
+// 统一前缀，避免和 sw.js 的 /worldimg/、/uploads/ 这些真实路径撞车
+const KEY_DB = '/__store/db'
+const KEY_UPLOAD = '/__store/upload/'
 
-function openRaw(version) {
+/** 任何 cache 操作最多等这么久，超时当作「没有」，绝不把整站拖死 */
+function withTimeout(promise, ms, fallback) {
   return new Promise((resolve) => {
-    if (typeof indexedDB === 'undefined') return resolve(null)
-    const req = version ? indexedDB.open(DB_NAME, version) : indexedDB.open(DB_NAME)
-    req.onupgradeneeded = () => {
-      const db = req.result
-      if (!db.objectStoreNames.contains('uploads')) db.createObjectStore('uploads')
-      if (!db.objectStoreNames.contains('state')) db.createObjectStore('state')
-    }
-    req.onsuccess = () => resolve(req.result)
-    req.onerror = () => resolve(null)
-    req.onblocked = () => resolve(null)
+    let done = false
+    const timer = setTimeout(() => {
+      if (done) return
+      done = true
+      resolve(fallback)
+    }, ms)
+    promise.then(
+      (v) => {
+        if (done) return
+        done = true
+        clearTimeout(timer)
+        resolve(v)
+      },
+      () => {
+        if (done) return
+        done = true
+        clearTimeout(timer)
+        resolve(fallback)
+      }
+    )
   })
 }
 
-async function openIdb() {
-  if (dbp) return dbp
-  dbp = (async () => {
-    let db = await openRaw(DB_VERSION)
-    if (db && (!db.objectStoreNames.contains('uploads') || !db.objectStoreNames.contains('state'))) {
-      // 库里没有需要的 store（被旧版或 SW 建坏了）→ 删掉重来
-      try { db.close() } catch (e) {}
-      await new Promise((resolve) => {
-        const del = indexedDB.deleteDatabase(DB_NAME)
-        del.onsuccess = () => resolve()
-        del.onerror = () => resolve()
-        del.onblocked = () => resolve()
+async function openCache() {
+  if (typeof caches === 'undefined') return null
+  try {
+    return await caches.open(CACHE_NAME)
+  } catch (e) {
+    return null
+  }
+}
+
+function toBody(value) {
+  if (value == null) return null
+  if (value instanceof Uint8Array) return value
+  if (value instanceof ArrayBuffer) return new Uint8Array(value)
+  if (ArrayBuffer.isView(value)) return new Uint8Array(value.buffer, value.byteOffset, value.byteLength)
+  return null
+}
+
+async function putBytes(key, bytes) {
+  const cache = await openCache()
+  if (!cache) return null
+  try {
+    await cache.put(
+      key,
+      new Response(bytes, {
+        headers: {
+          'Content-Type': 'application/octet-stream',
+          'Content-Length': String(bytes.byteLength),
+        },
       })
-      db = await openRaw(DB_VERSION)
-    }
-    return db
-  })()
-  return dbp
+    )
+    return true
+  } catch (e) {
+    return null
+  }
 }
 
-async function tx(store, mode, fn) {
-  const db = await openIdb()
-  if (!db) return null
-  return new Promise((resolve) => {
-    let result = null
-    let t
-    try {
-      t = db.transaction(store, mode)
-    } catch (e) {
-      // store 还是不存在：把连接作废，下次重开
-      dbp = null
-      return resolve(null)
-    }
-    const s = t.objectStore(store)
-    const req = fn(s)
-    if (req) req.onsuccess = () => { result = req.result }
-    t.oncomplete = () => resolve(result)
-    t.onerror = () => resolve(null)
-    t.onabort = () => resolve(null)
-  })
+async function getBytes(key) {
+  const cache = await openCache()
+  if (!cache) return null
+  try {
+    const res = await cache.match(key)
+    if (!res) return null
+    return new Uint8Array(await res.arrayBuffer())
+  } catch (e) {
+    return null
+  }
+}
+
+async function delKey(key) {
+  const cache = await openCache()
+  if (!cache) return null
+  try {
+    await cache.delete(key)
+    return true
+  } catch (e) {
+    return null
+  }
+}
+
+// ---- 对外 API（函数名沿用旧的 idb* 命名，调用方无需改动）----
+
+/** 存整库快照（key 固定是 'db'，但内部走 Cache Storage） */
+export function idbSaveState(key, value) {
+  const bytes = toBody(value)
+  if (!bytes) return Promise.resolve(delKey(KEY_DB))
+  return withTimeout(putBytes(KEY_DB, bytes), 8000, null)
+}
+
+/** 读整库快照 */
+export function idbLoadState(key) {
+  return withTimeout(getBytes(KEY_DB), 4000, null)
 }
 
 export function idbPut(key, value) {
-  return tx('uploads', 'readwrite', (s) => s.put(value, key))
+  const bytes = toBody(value)
+  if (!bytes) return Promise.resolve(null)
+  return withTimeout(putBytes(KEY_UPLOAD + encodeURIComponent(key), bytes), 6000, null)
 }
 
 export function idbGet(key) {
-  return tx('uploads', 'readonly', (s) => s.get(key))
+  return withTimeout(getBytes(KEY_UPLOAD + encodeURIComponent(key)), 2500, null)
 }
 
 export function idbDelete(key) {
-  return tx('uploads', 'readwrite', (s) => s.delete(key))
+  return withTimeout(delKey(KEY_UPLOAD + encodeURIComponent(key)), 2500, null)
 }
 
 export function idbKeys() {
-  return tx('uploads', 'readonly', (s) => s.getAllKeys())
+  return withTimeout(
+    (async () => {
+      const cache = await openCache()
+      if (!cache) return []
+      const reqs = await cache.keys()
+      return reqs
+        .map((r) => {
+          const u = new URL(r.url)
+          const p = u.pathname
+          return p.startsWith(KEY_UPLOAD) ? decodeURIComponent(p.slice(KEY_UPLOAD.length)) : null
+        })
+        .filter(Boolean)
+    })(),
+    3000,
+    []
+  )
 }
 
-export function idbSaveState(key, value) {
-  return tx('state', 'readwrite', (s) => s.put(value, key))
-}
-
-export function idbLoadState(key) {
-  return tx('state', 'readonly', (s) => s.get(key))
+/** 清空本模块的全部持久化数据 */
+export async function clearStore() {
+  const cache = await openCache()
+  if (!cache) return
+  try {
+    const reqs = await cache.keys()
+    for (const r of reqs) {
+      const p = new URL(r.url).pathname
+      if (p === KEY_DB || p.startsWith(KEY_UPLOAD)) await cache.delete(r)
+    }
+  } catch (e) {
+    /* ignore */
+  }
 }
