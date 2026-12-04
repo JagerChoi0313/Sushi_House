@@ -110,7 +110,7 @@
           </text>
           <view class="va-items">
             <text v-for="it in v.plan.items" :key="it.dishId" class="va-item">
-              {{ it.quantity > 1 ? it.quantity + '×' + zh(it.name) : zh(it.name) }}
+              {{ it.quantity > 1 ? it.quantity + '×' + dn(it.name) : dn(it.name) }}
             </text>
           </view>
           <button class="btn btn-ghost va-btn" @tap="useVariant(v)">{{ t('用这套') }}</button>
@@ -167,7 +167,7 @@
           <view v-else-if="showImages" class="item-thumb item-thumb-empty">
             <text class="muted item-thumb-txt">{{ t('暂无图片') }}</text>
           </view>
-          <text class="flex1">{{ zh(it.name) }}</text>
+          <text class="flex1">{{ dn(it.name) }}</text>
           <text class="muted" style="margin: 0 20rpx">x{{ it.quantity }}</text>
           <text class="price">¥{{ fmtMoney(it.unitPrice) }}</text>
         </view>
@@ -234,6 +234,7 @@ import { onShow } from '@dcloudio/uni-app'
 import { api } from '../../common/api.js'
 import { errMsg, fmtDate, fmtMoney, zh } from '../../common/util.js'
 import { t, tGoalNote, useLocale } from '../../common/i18n.js'
+import { dn, dnWorld } from '../../common/dishNames.js'
 import { BASE_URL } from '../../common/config.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案

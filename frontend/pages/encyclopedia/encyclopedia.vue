@@ -1,12 +1,16 @@
 <template>
   <view class="page" :class="{ 'no-anim': noAnim }">
-    <view class="tabs">
-      <view :class="['tab', tab === 'dish' ? 'active' : '']" @tap="tab = 'dish'" aria-role="button">
-        {{ t('图鉴 {a}/{b}', { a: encStats.unlocked, b: encStats.total }) }}
+    <view class="row between enc-head">
+      <view class="tabs">
+        <view :class="['tab', tab === 'dish' ? 'active' : '']" @tap="tab = 'dish'" aria-role="button">
+          {{ t('图鉴 {a}/{b}', { a: encStats.unlocked, b: encStats.total }) }}
+        </view>
+        <view :class="['tab', tab === 'badge' ? 'active' : '']" @tap="tab = 'badge'" aria-role="button">
+          {{ t('勋章 {a}/{b}', { a: badgeStats.owned, b: badgeStats.total }) }}
+        </view>
       </view>
-      <view :class="['tab', tab === 'badge' ? 'active' : '']" @tap="tab = 'badge'" aria-role="button">
-        {{ t('勋章 {a}/{b}', { a: badgeStats.owned, b: badgeStats.total }) }}
-      </view>
+      <!-- 语言开关：原来只有首页有，用户在菜单页想切语言找不到入口 -->
+      <lang-switch class="enc-lang" />
     </view>
 
     <view v-if="tab === 'dish'">
@@ -26,7 +30,7 @@
         <view v-for="d in shownDishes" :key="d.id" :class="['dish-cell', d.unlocked ? 'unlocked anim-pop' : 'locked']">
           <image v-if="d.image" :src="BASE_URL + d.image" mode="aspectFill" :class="['dish-img', d.unlocked ? '' : 'dim']" lazy-load />
           <text v-else class="dish-emoji">{{ d.unlocked ? '🍣' : '🔒' }}</text>
-          <text class="dish-name">{{ zh(d.name) }}</text>
+          <text class="dish-name">{{ dn(d.name) }}</text>
           <text v-if="d.unlocked" class="muted">{{ t('{n} 次 · {m} 份', { n: d.eat_count, m: d.portion_count }) }}</text>
           <text v-else class="muted">{{ t('未解锁') }}</text>
         </view>
@@ -87,6 +91,7 @@ import { api } from '../../common/api.js'
 import { BASE_URL } from '../../common/config.js'
 import { errMsg, zh } from '../../common/util.js'
 import { t, useLocale } from '../../common/i18n.js'
+import { dn, dnWorld } from '../../common/dishNames.js'
 import { badgeDesc, badgeLabel } from '../../common/i18nData.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
@@ -187,7 +192,10 @@ onShareTimeline(() => ({
 </script>
 
 <style scoped>
-.tabs { display: flex; background: #f1f2f5; border-radius: 16rpx; padding: 6rpx; margin-bottom: 24rpx; }
+.tabs { flex: 1; display: flex; background: #f1f2f5; border-radius: 16rpx; padding: 6rpx; }
+/* 语言开关靠右，和 tabs 之间留 16rpx；tabs 自己 flex:1 吃掉剩下的宽度 */
+.enc-lang { margin-left: 16rpx; flex-shrink: 0; }
+.enc-head { margin-bottom: 24rpx; }
 .tab { flex: 1; text-align: center; padding: 20rpx 0; border-radius: 12rpx; font-size: 28rpx; color: #5b6470; }
 .tab.active { background: #fff; color: #2d6ef7; font-weight: 600; }
 .filters { margin-bottom: 20rpx; }

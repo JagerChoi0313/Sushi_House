@@ -11,6 +11,8 @@
           @confirm="reload"
         />
         <view class="btn btn-sm btn-primary search-btn" @tap="reload" aria-role="button">{{ t('搜索') }}</view>
+        <!-- 语言开关：原来只有首页有，用户在菜单页想切语言找不到入口 -->
+        <lang-switch />
       </view>
       <view class="row between stats">
         <text class="muted">{{ scopeText }}</text>
@@ -57,8 +59,8 @@
           <view class="region-badge">{{ regionLabel(d.region_code, d.region) }}</view>
         </view>
         <view class="dish-body">
-          <text class="dish-name">{{ d.name }}</text>
-          <text v-if="d.name_zh && d.name_zh !== d.name" class="dish-zh">{{ d.name_zh }}</text>
+          <text class="dish-name">{{ dnWorld(d).main }}</text>
+          <text v-if="dnWorld(d).sub" class="dish-zh">{{ dnWorld(d).sub }}</text>
           <view class="row between dish-foot">
             <text class="price">{{ d.price_display }}</text>
             <text class="cny">≈¥{{ d.price_cny }}</text>
@@ -80,10 +82,10 @@
       <view class="sheet" @tap.stop aria-role="button">
         <image v-if="detail.image" :src="BASE_URL + detail.image" mode="aspectFit" class="detail-img" />
         <view class="row between">
-          <text class="title">{{ detail.name }}</text>
+          <text class="title">{{ dnWorld(detail).main }}</text>
           <text class="muted" @tap="detail = null" aria-role="button">{{ t('关闭 ✕') }}</text>
         </view>
-        <text v-if="detail.name_zh && detail.name_zh !== detail.name" class="detail-zh">{{ detail.name_zh }}</text>
+        <text v-if="dnWorld(detail).sub" class="detail-zh">{{ dnWorld(detail).sub }}</text>
         <view class="detail-meta">
           <text class="tag tag-region">{{ detail.region }}</text>
           <text class="tag">{{ catLabel(detail.category) }}</text>
@@ -116,7 +118,7 @@
           <text class="sib-title">{{ sibTitle }}</text>
           <view v-for="(s, i) in allSiblings" :key="i" class="sib-row">
             <text :class="['sib-region', s.isSelf ? 'sib-self' : '']">{{ s.region }}</text>
-            <text class="sib-name">{{ s.name_zh || s.name }}</text>
+            <text class="sib-name">{{ dnWorld(s).main }}</text>
             <text class="sib-price">{{ s.price_display }}</text>
             <text class="sib-cny">¥{{ s.price_cny }}</text>
             <text v-if="s.isSelf" class="sib-flag">{{ t('本页') }}</text>
@@ -135,6 +137,7 @@ import { api } from '../../common/api.js'
 import { BASE_URL } from '../../common/config.js'
 import { errMsg, splitList } from '../../common/util.js'
 import { locale, t, useLocale } from '../../common/i18n.js'
+import { dnWorld } from '../../common/dishNames.js'
 import { catLabel, regionLabel } from '../../common/i18nData.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
@@ -387,7 +390,9 @@ onShareTimeline(() => ({
 
 <style scoped>
 .search-card { padding-bottom: 18rpx; }
-.search-btn { margin-left: 16rpx; }
+.search-btn { margin-left: 16rpx; flex-shrink: 0; }
+/* 语言开关和搜索按钮之间的呼吸位 */
+.row > .lang-btn { margin-left: 16rpx; }
 .stats { margin-top: 14rpx; }
 .clear-link { color: #2563a8; font-size: 24rpx; }
 

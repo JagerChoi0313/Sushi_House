@@ -13,7 +13,7 @@
       <view v-for="(it, idx) in items" :key="idx" class="item">
         <view class="flex1">
           <view class="row">
-            <text class="item-name">{{ zh(it.dishName) }}</text>
+            <text class="item-name">{{ dn(it.dishName) }}</text>
             <text
               v-if="dishHitsOf(dishOf(it)).length"
               :class="['risk-tag', dishHitsOf(dishOf(it))[0].kind === 'allergy' ? 'risk-danger' : 'risk-warn']"
@@ -188,7 +188,7 @@
             <image v-if="d.image" :src="BASE_URL + d.image" mode="aspectFill" class="picker-thumb" lazy-load />
             <view class="flex1">
               <view class="row">
-                <text class="item-name">{{ zh(d.name) }}</text>
+                <text class="item-name">{{ dn(d.name) }}</text>
                 <text
                   v-if="dishHitsOf(d).length"
                   :class="['risk-tag', dishHitsOf(d)[0].kind === 'allergy' ? 'risk-danger' : 'risk-warn']"
@@ -212,6 +212,7 @@ import { BASE_URL, TIER_COLOR } from '../../common/config.js'
 import { errMsg, fmtMoney, pct, zh } from '../../common/util.js'
 import { avoidMapFrom, canonAllergen, dishHits, mergeAllergens } from '../../common/allergens.js'
 import { locale, t, useLocale } from '../../common/i18n.js'
+import { dn, dnWorld } from '../../common/dishNames.js'
 import { allergenEn, badgeLabel, tagLabel } from '../../common/i18nData.js'
 
 // 过敏原中文名 → 英文（英文模式下才有区别）
@@ -287,7 +288,7 @@ const hits = computed(() => {
     if (seen.has(key)) continue
     seen.add(key)
     for (const h of dishHits(d, avoidMap.value)) {
-      out.push({ dishName: zh((d && d.name) || it.dishName), tagName: tagLabel(h.name), kind: h.kind })
+      out.push({ dishName: dn((d && d.name) || it.dishName), tagName: tagLabel(h.name), kind: h.kind })
     }
   }
   return out

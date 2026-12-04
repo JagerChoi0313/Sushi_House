@@ -4,6 +4,8 @@
       <view class="row">
         <input class="input flex1" v-model="search" :placeholder="t('搜索菜品')" confirm-type="search" @confirm="reload" />
         <view class="btn btn-sm btn-primary search-btn" @tap="reload" aria-role="button">{{ t('搜索') }}</view>
+        <!-- 语言开关：原来只有首页有，用户在菜单页想切语言找不到入口 -->
+        <lang-switch />
       </view>
       <scroll-view scroll-x class="chips" :show-scrollbar="false">
         <view :class="['chip', categoryId === 0 ? 'active' : '']" @tap="setCategory(0)" aria-role="button">{{ t('全部') }}</view>
@@ -51,7 +53,7 @@
         <image v-if="d.image" :src="BASE_URL + d.image" mode="aspectFill" class="dish-thumb" lazy-load />
         <view class="flex1">
           <view class="row">
-            <text class="dish-name">{{ zh(d.name) }}</text>
+            <text class="dish-name">{{ dn(d.name) }}</text>
             <text :class="['pill', 'st-' + d.status]">{{ statusLabel(d.status) }}</text>
           </view>
           <view class="dish-meta muted">
@@ -80,7 +82,7 @@
       <view class="sheet" @tap.stop aria-role="button">
         <image v-if="detail.image" :src="BASE_URL + detail.image" mode="aspectFit" class="detail-img" />
         <view class="row between">
-          <text class="title">{{ zh(detail.name) }}</text>
+          <text class="title">{{ dn(detail.name) }}</text>
           <text class="muted" @tap="detail = null" aria-role="button">{{ t('关闭 ✕') }}</text>
         </view>
         <view class="muted" style="margin: 12rpx 0">
@@ -122,13 +124,14 @@
 </template>
 
 <script setup>
-import { computed, ref } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { onReachBottom, onShow } from '@dcloudio/uni-app'
 import { api } from '../../common/api.js'
 import { STATUS_LABEL, BASE_URL } from '../../common/config.js'
 import { errMsg, zh } from '../../common/util.js'
 import { allergenLabel } from '../../common/allergens.js'
 import { t, locale, useLocale } from '../../common/i18n.js'
+import { dn, dnWorld } from '../../common/dishNames.js'
 import { catLabel, tagLabel, allergenEn } from '../../common/i18nData.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
@@ -259,6 +262,12 @@ onShow(() => {
   loadDishes(false)
 })
 
+// 在页面里点了语言开关：分类 chip 的文字是 mergeCats 时算好的静态 label，
+// 不跟着 locale 变就会停在旧语言。切一次语言就重拉一次分类。
+watch(locale, () => {
+  loadCategories()
+})
+
 onReachBottom(() => {
   if (!loadingMore.value && dishes.value.length < total.value) showMore()
 })
@@ -278,7 +287,9 @@ onShareTimeline(() => ({
 </script>
 
 <style scoped>
-.search-btn { margin-left: 16rpx; }
+.search-btn { margin-left: 16rpx; flex-shrink: 0; }
+/* 语言开关和搜索按钮之间的呼吸位 */
+.row > .lang-btn { margin-left: 16rpx; }
 .chips { white-space: nowrap; margin: 20rpx 0 10rpx; }
 .chip {
   display: inline-block; padding: 10rpx 24rpx; margin: 0 12rpx 8rpx 0;

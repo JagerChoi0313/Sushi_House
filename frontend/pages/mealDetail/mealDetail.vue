@@ -17,7 +17,7 @@
     <view class="card">
       <text class="section-title">{{ t('菜品明细') }}</text>
       <view v-for="it in meal.items" :key="it.id" class="item-row">
-        <text class="flex1">{{ zh(it.dish_name) }}</text>
+        <text class="flex1">{{ dn(it.dish_name) }}</text>
         <text class="muted" style="margin: 0 16rpx">x{{ it.quantity }}</text>
         <text>¥{{ fmtMoney(it.unit_price) }}</text>
         <text class="muted" style="margin-left: 16rpx">{{ it.unit_calories != null ? it.unit_calories + ' kcal' : '—' }}</text>
@@ -90,6 +90,7 @@ import { BASE_URL, authImgUrl, TIER_COLOR, TIER_LABEL } from '../../common/confi
 import { errMsg, fmtDate, fmtMoney, pct, stars, zh } from '../../common/util.js'
 import { showTier, syncShowTier } from '../../common/uiPrefs.js'
 import { t, useLocale } from '../../common/i18n.js'
+import { dn, dnWorld } from '../../common/dishNames.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
 useLocale('记录详情')

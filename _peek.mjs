@@ -1,0 +1,12 @@
+﻿import { DatabaseSync } from 'node:sqlite';
+const db = new DatabaseSync('database/sushi_house.db');
+const d = db.prepare("SELECT id,name,category_id FROM dishes ORDER BY id LIMIT 40").all();
+console.log('DISHES:'); d.forEach(r => console.log(r.id, r.name));
+const w = db.prepare("SELECT id,name,region_code FROM world_dishes ORDER BY id LIMIT 25").all();
+console.log('WORLD:'); w.forEach(r => console.log(r.region_code, r.name));
+const cnt = db.prepare("SELECT COUNT(*) c FROM dishes WHERE name GLOB '*[A-Za-z]*'").get();
+console.log('dishes with latin:', cnt.c);
+const cols = db.prepare("PRAGMA table_info(dishes)").all().map(r => r.name);
+console.log('dishes cols:', cols.join(','));
+const wcols = db.prepare("PRAGMA table_info(world_dishes)").all().map(r => r.name);
+console.log('world cols:', wcols.join(','));
