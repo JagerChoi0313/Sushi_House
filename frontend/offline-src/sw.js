@@ -3,31 +3,23 @@
 // 目标：手机扫码打开一次，整站（页面、数据库、1778 张菜品图）全部落到本地，
 // 之后断网也能用，像本地网页一样。
 //
-// 三类请求分开处理：
-//   ① 预缓存清单（页面 + 数据库 + wasm + 图片）→ cache-first
-//   ② /uploads/<文件名> 用户拍的照片 → 从 IndexedDB 取（不占 Cache Storage）
-//   ③ 其它同源资源 → 先缓存，再网络
+// 分工：
+//   install 只装 app shell（页面 + 数据库 + wasm，84 项，几百 KB），装完立刻
+//   skipWaiting —— 站点马上可用，不会卡在「安装中」。
+//   1778 张图片由页面在后台逐张 fetch（见 assets/precache-list.json），
+//   走下面的通用 GET 分支顺手进缓存。这样即使中途关页面，下次打开接着补，
+//   也不会因为一张图失败拖垮整次安装。
 const VERSION = '__SW_VERSION__'
 const SHELL_CACHE = 'sushimate-shell-' + VERSION
 const DATA_CACHE = 'sushimate-data-' + VERSION
-const IMG_CACHE = 'sushimate-img-' + VERSION
 const PRECACHE = __PRECACHE__
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
     (async () => {
-      // 图片太多（1778 张），单独放一个 cache 并分批 add，失败一张不影响整站。
-      const isImg = (u) => u.includes('/worldimg/') || u.includes('/uploads/')
-      const shell = PRECACHE.filter((u) => !isImg(u))
-      const imgs = PRECACHE.filter((u) => isImg(u))
-      const cShell = await caches.open(SHELL_CACHE)
-      await cShell.addAll(shell).catch(() => {})
-      const cImg = await caches.open(IMG_CACHE)
-      for (let i = 0; i < imgs.length; i += 40) {
-        await Promise.all(
-          imgs.slice(i, i + 40).map((u) => cImg.add(u).catch(() => {}))
-        )
-      }
+      const c = await caches.open(SHELL_CACHE)
+      // 逐个 add：addAll 里任意一个失败就整批失败，太脆
+      await Promise.all(PRECACHE.map((u) => c.add(u).catch(() => {})))
       await self.skipWaiting()
     })()
   )
@@ -76,18 +68,16 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(req.url)
   if (url.origin !== location.origin) return
 
-  // ② 用户上传的照片：先 IndexedDB，再退回缓存/网络
+  // 用户拍的照片：缓存里没有就从 IndexedDB 取
   if (url.pathname.indexOf('/uploads/') >= 0) {
     e.respondWith(
       (async () => {
-        const name = url.pathname.split('/').pop()
-        // 预缓存里的菜品图（1778 张 webp）也走这个前缀，先查缓存
         const cached = await caches.match(req)
         if (cached) return cached
-        const hit = await idbGet(name)
+        const hit = await idbGet(url.pathname.split('/').pop())
         if (hit) {
           return new Response(hit, {
-            headers: { 'Content-Type': mimeOf(name), 'Cache-Control': 'no-store' },
+            headers: { 'Content-Type': mimeOf(url.pathname), 'Cache-Control': 'no-store' },
           })
         }
         return fetch(req).catch(() => new Response('', { status: 404 }))
@@ -96,7 +86,7 @@ self.addEventListener('fetch', (e) => {
     return
   }
 
-  // ① 预缓存清单里的：cache-first
+  // 其余同源 GET：先缓存，再网络；拿到就顺手存一份
   e.respondWith(
     (async () => {
       const c = await caches.match(req)
@@ -110,7 +100,6 @@ self.addEventListener('fetch', (e) => {
         }
         return res
       } catch (err) {
-        // 导航请求断网时回 index.html（hash 路由，任何路径都该出首页）
         if (req.mode === 'navigate') {
           const idx = await caches.match('index.html')
           if (idx) return idx

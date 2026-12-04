@@ -201,12 +201,21 @@ async function main() {
   )
   const imgs = all.filter((f) => f.startsWith('worldimg/') || f.startsWith('uploads/'))
   const VERSION = new Date().toISOString().replace(/[-:TZ.]/g, '').slice(0, 12)
-  const precache = [...shell, ...imgs].map((f) => './' + f)
+
+  // sw 的 install 只装 shell（84 项、几百 KB），装完立刻可用。
+  // 1778 张图交给页面后台慢慢拉（见下面 index.html 里的 warmer），
+  // 中途关掉下次接着补 —— 否则一张图超时就让整站卡在「安装中」。
+  const precache = shell.map((f) => './' + f)
   const swSrc = await fsp.readFile(path.join(HERE, 'sw.js'), 'utf8')
   const sw = swSrc
     .replace('__SW_VERSION__', VERSION)
     .replace('__PRECACHE__', JSON.stringify([...new Set(precache)]))
   await fsp.writeFile(path.join(SITE, 'sw.js'), sw, 'utf8')
+  await fsp.writeFile(
+    path.join(SITE, 'assets', 'img-list.json'),
+    JSON.stringify(imgs.map((f) => './' + f)),
+    'utf8'
+  )
 
   console.log('[7/7] 改 index.html')
   let html = await fsp.readFile(path.join(SITE, 'index.html'), 'utf8')
@@ -221,9 +230,25 @@ async function main() {
     html = html.replace(
       '</body>',
       `<script>
+// 注册 SW 后，后台把 1778 张菜品图一张张拉进缓存。
+// 不放在 install 里做：那样任何一张图超时都会让整站卡在「安装中」。
+// 拉到一半关页面也没关系，缓存是增量的，下次打开接着补。
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function () {
-    navigator.serviceWorker.register('sw.js').catch(function () {});
+    navigator.serviceWorker.register('sw.js').then(function () {
+      return navigator.serviceWorker.ready;
+    }).then(function () {
+      return fetch('assets/img-list.json').then(function (r) { return r.json(); });
+    }).then(function (list) {
+      var i = 0;
+      var CONC = 6;
+      function next() {
+        if (i >= list.length) return;
+        var u = list[i++];
+        fetch(u, { cache: 'force-cache' }).catch(function () {}).then(next);
+      }
+      for (var k = 0; k < CONC; k++) next();
+    }).catch(function () {});
   });
 }
 </script>
