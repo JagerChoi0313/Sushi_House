@@ -1,0 +1,28 @@
+{
+  "name": "Sushi Mate 寿司管家",
+  "short_name": "Sushi Mate",
+  "description": "每一口都算数，每一单有惊喜！",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#2D6EF7",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "static/brand/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "static/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "static/brand/icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
