@@ -1,5 +1,6 @@
 import { BASE_URL } from './config.js'
 import { t } from './i18n.js'
+import { loadOffline } from './offline.js'
 
 // 后端没起来时，页面会安静地显示「0 道 / 0/0 图鉴 / 没有找到菜品」，
 // 看着像功能坏了，其实是连不上服务。这里做一次统一提示，5 秒内只提醒一次，
@@ -16,10 +17,43 @@ function tipOffline() {
   })
 }
 
+/**
+ * 离线优先：H5 上如果 assets/offline-api.js 加载成功，所有 /api 请求都直接
+ * 在浏览器里跑后端源码（sql.js + IndexedDB），一个网络包都不发。
+ * 加载失败（比如小程序、或没打离线包）就照旧走 uni.request。
+ */
+async function tryOffline(path, method, data, token) {
+  if (typeof path !== 'string' || path.indexOf('/api/') !== 0) return null
+  const m = await loadOffline()
+  if (!m) return null
+  try {
+    const r = await m.offlineFetch(method, path, data, token || null)
+    return r
+  } catch (e) {
+    return null
+  }
+}
+
 export function request(path, { method = 'GET', data, auth = true } = {}) {
+  const token = uni.getStorageSync('token')
+  return tryOffline(path, method, data, auth ? token : null).then((offline) => {
+    if (offline) {
+      const body = offline.body
+      if (body && body.code === 0) return body.data
+      if (offline.status === 401) {
+        uni.removeStorageSync('token')
+        uni.reLaunch({ url: '/pages/login/login' })
+        throw new Error((body && body.message) || t('登录已过期'))
+      }
+      throw new Error((body && body.message) || t('请求失败 {n}', { n: offline.status }))
+    }
+    return requestNetwork(path, { method, data, token, auth })
+  })
+}
+
+function requestNetwork(path, { method, data, token, auth }) {
   return new Promise((resolve, reject) => {
     const header = { 'Content-Type': 'application/json' }
-    const token = uni.getStorageSync('token')
     if (auth && token) header['Authorization'] = 'Bearer ' + token
 
     uni.request({
@@ -55,17 +89,40 @@ export const api = {
   del: (path) => request(path, { method: 'DELETE' }),
 }
 
-/** 读取图片为 base64（微信小程序 / App 可用；H5 请用真机或小程序调试） */
+/**
+ * 读取图片为 base64。
+ * 小程序 / App 走 FileSystemManager；H5 上 uni.chooseImage 给的是 blob: URL，
+ * 直接 fetch 回来再转 base64（离线包里这条路径必须能用，否则账单照片传不了）。
+ */
 export function fileToBase64(filePath) {
   return new Promise((resolve, reject) => {
     const fs = uni.getFileSystemManager && uni.getFileSystemManager()
-    if (!fs) return reject(new Error(t('当前环境不支持读取图片，请用微信小程序调试')))
-    fs.readFile({
-      filePath,
-      encoding: 'base64',
-      success: (r) => resolve(r.data),
-      fail: (e) => reject(new Error((e && e.errMsg) || t('读取图片失败'))),
-    })
+    if (fs) {
+      fs.readFile({
+        filePath,
+        encoding: 'base64',
+        success: (r) => resolve(r.data),
+        fail: (e) => reject(new Error((e && e.errMsg) || t('读取图片失败'))),
+      })
+      return
+    }
+    // H5
+    fetch(filePath)
+      .then((r) => r.blob())
+      .then(
+        (blob) =>
+          new Promise((res, rej) => {
+            const reader = new FileReader()
+            reader.onload = () => {
+              const s = String(reader.result || '')
+              res(s.indexOf(',') >= 0 ? s.slice(s.indexOf(',') + 1) : s)
+            }
+            reader.onerror = () => rej(new Error(t('读取图片失败')))
+            reader.readAsDataURL(blob)
+          })
+      )
+      .then(resolve)
+      .catch((e) => reject(new Error((e && e.message) || t('读取图片失败'))))
   })
 }
 

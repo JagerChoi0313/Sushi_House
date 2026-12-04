@@ -1,0 +1,248 @@
+// 打离线站：把 uni 的 H5 产物 + 离线 API bundle + 数据库 + 全部 WebP 图片
+// 组装成一个可以直接丢给 GitHub Pages 的静态目录 `_site/`。
+//
+// 关键点：
+//   1. offline-api.js 由 esbuild 把后端源码打进浏览器（见 build.mjs）
+//   2. sql.js 的 wasm/js 从 node_modules 拷进 assets/
+//   3. 图片按 /worldimg/<REGION>/ 与 /uploads/ 的真实 URL 布局摆放，
+//      这样前端一行代码都不用改
+//   4. sw.js 的预缓存清单在打包时生成（含 VERSION，用来换缓存）
+//   5. index.html 去掉阿里云实人认证 SDK（离线无用、还会拖慢首屏），
+//      加上 manifest 与 Service Worker 注册
+import * as esbuild from 'esbuild'
+import path from 'node:path'
+import fs from 'node:fs'
+import fsp from 'node:fs/promises'
+import { fileURLToPath } from 'node:url'
+import { createRequire } from 'node:module'
+
+const require = createRequire(import.meta.url)
+const HERE = path.dirname(fileURLToPath(import.meta.url))
+const FRONTEND = path.resolve(HERE, '..')
+const ROOT = path.resolve(FRONTEND, '..')
+const H5 = path.resolve(FRONTEND, 'unpackage', 'dist', 'build', 'h5')
+const SITE = path.resolve(ROOT, '_site')
+const IMG_CANDIDATES = [
+  path.resolve(ROOT, '..', '_pack', 'images'),
+  path.resolve(ROOT, '_pack', 'images'),
+  path.resolve(ROOT, 'images'),
+]
+const IMG_SRC = IMG_CANDIDATES.find((p) => fs.existsSync(p))
+const BACKEND_SRC = path.resolve(ROOT, 'backend', 'src')
+const DB = path.resolve(ROOT, 'database', 'sushi_house.db')
+const SQLJS = path.dirname(require.resolve('sql.js/dist/sql-wasm.wasm'))
+const BUFFER_PATH = require.resolve('buffer/')
+
+const shim = (n) => path.join(HERE, 'shim', n)
+const nodeShims = {
+  'node:path': shim('path.js'),
+  'node:fs': shim('fs.js'),
+  'node:crypto': shim('crypto.js'),
+  'node:url': shim('url.js'),
+  'node:sqlite': shim('sqlite.js'),
+  path: shim('path.js'),
+  fs: shim('fs.js'),
+  crypto: shim('crypto.js'),
+  url: shim('url.js'),
+  buffer: BUFFER_PATH,
+}
+
+const REGION_DIR = {
+  TW: 'catalog/images',
+  JP: 'catalog_jp/images',
+  KR: 'catalog_kr/images',
+  HK: 'catalog_hk/images',
+  SG: 'catalog_sg/images',
+  MY: 'catalog_my/images',
+  ID: 'catalog_id/images',
+}
+
+async function rmrf(p) {
+  await fsp.rm(p, { recursive: true, force: true })
+}
+
+async function copyDir(from, to, filter) {
+  await fsp.mkdir(to, { recursive: true })
+  const ents = await fsp.readdir(from, { withFileTypes: true })
+  for (const e of ents) {
+    const s = path.join(from, e.name)
+    const d = path.join(to, e.name)
+    if (e.isDirectory()) await copyDir(s, d, filter)
+    else if (!filter || filter(s)) await fsp.copyFile(s, d)
+  }
+}
+
+async function walk(dir, base = '') {
+  const out = []
+  const ents = await fsp.readdir(dir, { withFileTypes: true })
+  for (const e of ents) {
+    const rel = base ? base + '/' + e.name : e.name
+    if (e.isDirectory()) out.push(...(await walk(path.join(dir, e.name), rel)))
+    else out.push(rel)
+  }
+  return out
+}
+
+function kb(n) {
+  return (n / 1024).toFixed(0) + 'KB'
+}
+
+async function main() {
+  console.log('[1/7] 清空 _site')
+  await rmrf(SITE)
+  await fsp.mkdir(SITE, { recursive: true })
+
+  console.log('[2/7] 拷贝 uni H5 产物')
+  await copyDir(H5, SITE)
+  // 上次构建残留的 offline 产物要清掉
+  await rmrf(path.join(SITE, 'assets', 'offline-api.js'))
+
+  console.log('[3/7] 打包离线 API（后端源码 → 浏览器）')
+  await esbuild.build({
+    entryPoints: [path.join(HERE, 'index.js')],
+    bundle: true,
+    format: 'esm',
+    platform: 'browser',
+    target: ['es2020'],
+    outfile: path.join(SITE, 'assets', 'offline-api.js'),
+    plugins: [
+      {
+        name: 'offline-alias',
+        setup(build) {
+          build.onResolve({ filter: /.*/ }, (args) => {
+            const p = args.path
+            if (nodeShims[p]) return { path: nodeShims[p] }
+            if (p.startsWith('backend/')) {
+              return { path: path.join(BACKEND_SRC, p.slice('backend/'.length)) }
+            }
+            return null
+          })
+        },
+      },
+    ],
+    define: { 'process.env.NODE_ENV': '"production"' },
+    inject: [path.join(HERE, 'shim', 'inject.js')],
+    minify: true,
+    legalComments: 'none',
+    logLevel: 'error',
+  })
+
+  console.log('[4/7] 拷 sql.js 与数据库')
+  await fsp.copyFile(path.join(SQLJS, 'sql-wasm.js'), path.join(SITE, 'assets', 'sql-wasm.js'))
+  await fsp.copyFile(path.join(SQLJS, 'sql-wasm.wasm'), path.join(SITE, 'assets', 'sql-wasm.wasm'))
+  await fsp.mkdir(path.join(SITE, 'db'), { recursive: true })
+  const dbOut = path.join(SITE, 'db', 'sushi_house.db')
+  await fsp.copyFile(DB, dbOut)
+
+  // 图片统一压成了 .webp，数据库里还记着 .png/.jpg。这里把三处引用改过来，
+  // 前端 `BASE_URL + d.image` 拼出来的地址才能命中真实文件。
+  {
+    const { DatabaseSync } = await import('node:sqlite')
+    const d = new DatabaseSync(dbOut)
+    const toWebp = (col) => {
+      const dot = "'." + col.ext + "'"
+      d.exec(
+        `UPDATE ${col.table} SET ${col.col} =
+           substr(${col.col}, 1, length(${col.col}) - length(${dot})) || '.webp'
+         WHERE ${col.col} IS NOT NULL AND ${col.col} LIKE '%.${col.ext}'`
+      )
+    }
+    toWebp({ table: 'world_dishes', col: 'image', ext: 'png' })
+    toWebp({ table: 'world_dishes', col: 'image', ext: 'jpg' })
+    toWebp({ table: 'world_dishes', col: 'image', ext: 'jpeg' })
+    toWebp({ table: 'dishes', col: 'image', ext: 'png' })
+    toWebp({ table: 'dishes', col: 'image', ext: 'jpg' })
+    toWebp({ table: 'dishes', col: 'image', ext: 'jpeg' })
+    toWebp({ table: 'meal_uploads', col: 'file_path', ext: 'png' })
+    toWebp({ table: 'meal_uploads', col: 'file_path', ext: 'jpg' })
+    toWebp({ table: 'meal_uploads', col: 'file_path', ext: 'jpeg' })
+    d.close()
+  }
+
+  console.log('[5/7] 铺图片（worldimg/<REGION>/ 与 uploads/）')
+  for (const [region, rel] of Object.entries(REGION_DIR)) {
+    const from = path.join(IMG_SRC, ...rel.split('/'))
+    const to = path.join(SITE, 'worldimg', region)
+    if (fs.existsSync(from)) await copyDir(from, to)
+  }
+  const upFrom = path.join(IMG_SRC, 'uploads')
+  if (fs.existsSync(upFrom)) await copyDir(upFrom, path.join(SITE, 'uploads'))
+
+  console.log('[6/7] 生成 manifest 与 sw.js')
+  const manifest = {
+    name: 'Sushi Mate 寿司管家',
+    short_name: 'Sushi Mate',
+    description: '每一口都算数，每一单有惊喜！',
+    start_url: './',
+    scope: './',
+    display: 'standalone',
+    background_color: '#f5f6f8',
+    theme_color: '#2D6EF7',
+    orientation: 'portrait',
+    icons: [
+      { src: 'static/brand/icon-192.png', sizes: '192x192', type: 'image/png' },
+      { src: 'static/brand/icon-512.png', sizes: '512x512', type: 'image/png' },
+      { src: 'static/brand/icon-1024.png', sizes: '1024x1024', type: 'image/png' },
+    ],
+  }
+  await fsp.writeFile(
+    path.join(SITE, 'manifest.webmanifest'),
+    JSON.stringify(manifest, null, 2),
+    'utf8'
+  )
+
+  const all = await walk(SITE)
+  const shell = all.filter(
+    (f) =>
+      !f.startsWith('worldimg/') &&
+      !f.startsWith('uploads/') &&
+      f !== 'sw.js' &&
+      f !== 'manifest.webmanifest'
+  )
+  const imgs = all.filter((f) => f.startsWith('worldimg/') || f.startsWith('uploads/'))
+  const VERSION = new Date().toISOString().replace(/[-:TZ.]/g, '').slice(0, 12)
+  const precache = [...shell, ...imgs].map((f) => './' + f)
+  const swSrc = await fsp.readFile(path.join(HERE, 'sw.js'), 'utf8')
+  const sw = swSrc
+    .replace('__SW_VERSION__', VERSION)
+    .replace('__PRECACHE__', JSON.stringify([...new Set(precache)]))
+  await fsp.writeFile(path.join(SITE, 'sw.js'), sw, 'utf8')
+
+  console.log('[7/7] 改 index.html')
+  let html = await fsp.readFile(path.join(SITE, 'index.html'), 'utf8')
+  html = html.replace(/<script[^>]*jsvm_all\.js[^>]*>\s*<\/script>\s*/gi, '')
+  if (!html.includes('manifest.webmanifest')) {
+    html = html.replace(
+      '</head>',
+      `  <link rel="manifest" href="manifest.webmanifest">\n  <meta name="apple-mobile-web-app-capable" content="yes">\n  <meta name="apple-mobile-web-app-status-bar-style" content="default">\n  <meta name="apple-mobile-web-app-title" content="Sushi Mate">\n</head>`
+    )
+  }
+  if (!html.includes('serviceWorker')) {
+    html = html.replace(
+      '</body>',
+      `<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  });
+}
+</script>
+</body>`
+    )
+  }
+  await fsp.writeFile(path.join(SITE, 'index.html'), html, 'utf8')
+
+  const sizes = { shell: 0, img: 0 }
+  for (const f of all) {
+    const s = (await fsp.stat(path.join(SITE, f))).size
+    if (f.startsWith('worldimg/') || f.startsWith('uploads/')) sizes.img += s
+    else sizes.shell += s
+  }
+  console.log(`完成：${all.length} 文件，图片 ${kb(sizes.img)}，其它 ${kb(sizes.shell)}`)
+  console.log(`预缓存：shell ${shell.length} 项，图片 ${imgs.length} 项，VERSION ${VERSION}`)
+}
+
+main().catch((e) => {
+  console.error(e)
+  process.exit(1)
+})

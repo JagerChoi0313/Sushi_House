@@ -63,3 +63,8 @@ frontend/project.private.config.json
 # 且已去掉写死的 C:/sxfront 路径，clone 下来就能直接用。
 frontend/.hxcli/
 frontend/unpackage/
+
+# ---- 2026-12-04 补：离线 PWA 站点产物 ----
+# _site/ 由 `node frontend/offline-src/pack.mjs` 生成（含 H5 产物 + 1.2MB 数据库
+# + 1778 张 webp 共 16.8MB），是构建产物不是源码；发布时整目录推到 gh-pages 分支。
+_site/
