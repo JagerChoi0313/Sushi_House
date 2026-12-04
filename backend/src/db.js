@@ -9,7 +9,8 @@ export const BACKEND_DIR = path.resolve(__dirname, '..');
 export const PROJECT_DIR = path.resolve(BACKEND_DIR, '..');
 export const DB_PATH = process.env.SUSHI_DB || path.join(PROJECT_DIR, 'database', 'sushi_house.db');
 export const SCHEMA_PATH = path.join(BACKEND_DIR, 'schema.sql');
-export const UPLOAD_DIR = path.join(PROJECT_DIR, 'uploads');
+// 离线包把图片统一放在 images/uploads；开发时用仓库里的 uploads/
+export const UPLOAD_DIR = process.env.SUSHI_UPLOAD || path.join(PROJECT_DIR, 'uploads');
 
 let dbInstance = null;
 

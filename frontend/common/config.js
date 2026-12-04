@@ -23,17 +23,13 @@ function resolveBase() {
   return 'http://' + LAN_HOST + ':13000'
   // #endif
 
-  // ② H5：公网地址可用时优先；否则同源反代（页面服务器把 /api、/uploads、
-  //    /worldimg 转给后端），这样手机通过隧道打开时不需要单独暴露 13000。
+  // ② H5：一律同源。
+  //    离线包与线上部署都是「后端同一个端口同时发前端和 /api」，
+  //    预览服务器 _serve.mjs 也会把 /api、/uploads、/worldimg 反代到后端。
+  //    写死端口会在换端口启动（start.bat 13001）时打错地址，所以不给端口。
   // #ifndef MP-WEIXIN || APP-PLUS
   if (PUBLIC_BASE) return stripSlash(PUBLIC_BASE)
-  try {
-    if (typeof window !== 'undefined' && window.location && window.location.hostname) {
-      const h = window.location.hostname
-      if (h && h !== 'localhost' && h !== '127.0.0.1') return ''
-    }
-  } catch (e) { /* ignore */ }
-  return 'http://127.0.0.1:13000'
+  return ''
   // #endif
 }
 

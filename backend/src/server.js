@@ -1,6 +1,7 @@
 import http from 'node:http';
-import { readFileSync, existsSync } from 'node:fs';
+import { existsSync, statSync, createReadStream } from 'node:fs';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import { getDb, initSchema, UPLOAD_DIR, DB_PATH, PROJECT_DIR } from './db.js';
 import { seedAll } from './seed.js';
 import { sha256 } from './auth.js';
@@ -20,30 +21,131 @@ const MIME = {
   '.jpeg': 'image/jpeg',
   '.webp': 'image/webp',
   '.gif': 'image/gif',
+  '.svg': 'image/svg+xml',
+  '.ico': 'image/x-icon',
   '.txt': 'text/plain; charset=utf-8',
+  '.html': 'text/html; charset=utf-8',
+  '.js': 'text/javascript; charset=utf-8',
+  '.mjs': 'text/javascript; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.json': 'application/json; charset=utf-8',
+  '.map': 'application/json; charset=utf-8',
+  '.webmanifest': 'application/manifest+json; charset=utf-8',
+  '.woff': 'font/woff',
+  '.woff2': 'font/woff2',
+  '.ttf': 'font/ttf',
 };
+
+// 文本类才值得压；图片本身已压过，再 gzip 只烧 CPU
+const GZIP_EXT = new Set(['.html', '.js', '.mjs', '.css', '.json', '.map', '.svg', '.txt', '.webmanifest']);
+
+// 离线包：同一个端口把 H5 前端也托管了。
+// 前端 config.js 在非 localhost 下返回同源 BASE_URL，所以静态页和 /api 必须同源，
+// 否则手机扫码进来会跨域白屏。打包时 H5 产物放在 <包根>/app。
+const STATIC_DIR = process.env.SUSHI_WEB || path.join(PROJECT_DIR, 'app');
+const STATIC_READY = existsSync(path.join(STATIC_DIR, 'index.html'));
 
 // 世界菜单图片目录
+// 离线包里图片统一压成 WebP 放在 images/ 下（SUSHI_IMG 指过去）；
+// 开发时仍读仓库里的 catalog*/images 原图。resolveImagePath 会做扩展名兜底。
+const IMG_ROOT = process.env.SUSHI_IMG || null;
+const worldDir = (devFolder) =>
+  IMG_ROOT ? path.join(IMG_ROOT, devFolder, 'images') : path.join(PROJECT_DIR, devFolder, 'images');
+
 const WORLD_IMG_DIRS = {
-  TW: path.join(PROJECT_DIR, 'catalog', 'images'),
-  JP: path.join(PROJECT_DIR, 'catalog_jp', 'images'),
-  KR: path.join(PROJECT_DIR, 'catalog_kr', 'images'),
-  HK: path.join(PROJECT_DIR, 'catalog_hk', 'images'),
-  SG: path.join(PROJECT_DIR, 'catalog_sg', 'images'),
-  MY: path.join(PROJECT_DIR, 'catalog_my', 'images'),
-  ID: path.join(PROJECT_DIR, 'catalog_id', 'images'),
+  TW: worldDir('catalog'),
+  JP: worldDir('catalog_jp'),
+  KR: worldDir('catalog_kr'),
+  HK: worldDir('catalog_hk'),
+  SG: worldDir('catalog_sg'),
+  MY: worldDir('catalog_my'),
+  ID: worldDir('catalog_id'),
 };
 
-function serveFile(res, filePath) {
-  if (!existsSync(filePath)) return fail(res, '文件不存在', 404);
+/**
+ * 静态文件响应：流式 + 文本类 gzip + ETag。
+ *
+ * 之前的实现是 readFileSync 全量读进内存再 writeHead，主 JS 包接近 400 KB 时
+ * 经免费隧道会被截断（实测只下到 380922 B，ES module 解析失败 → 白屏）。
+ * 现在改成 createReadStream 边读边发，文本类压到 1/3，小体积一次传完。
+ */
+function serveFile(req, res, filePath, { cache = 'public, max-age=86400', immutable = false } = {}) {
+  let st;
+  try {
+    st = statSync(filePath);
+  } catch {
+    return fail(res, '文件不存在', 404);
+  }
+  if (!st.isFile()) return fail(res, '文件不存在', 404);
+
   const ext = path.extname(filePath).toLowerCase();
-  const buf = readFileSync(filePath);
-  res.writeHead(200, {
+  const etag = `W/"${st.size.toString(16)}-${Math.floor(st.mtimeMs).toString(16)}"`;
+  const cacheControl = immutable ? 'public, max-age=31536000, immutable' : cache;
+
+  const headers = {
     'Content-Type': MIME[ext] || 'application/octet-stream',
-    'Content-Length': buf.length,
-    'Cache-Control': 'public, max-age=86400',
-  });
-  res.end(buf);
+    'Cache-Control': cacheControl,
+    ETag: etag,
+    'Last-Modified': new Date(st.mtimeMs).toUTCString(),
+    'Accept-Ranges': 'none',
+  };
+
+  if (req && req.headers['if-none-match'] === etag) {
+    res.writeHead(304, headers);
+    res.end();
+    return;
+  }
+
+  const wantsGzip =
+    req && GZIP_EXT.has(ext) && /\bgzip\b/.test(String(req.headers['accept-encoding'] || '')) && st.size > 1024;
+
+  if (!wantsGzip) {
+    res.writeHead(200, { ...headers, 'Content-Length': st.size });
+    if (req && req.method === 'HEAD') return res.end();
+    const stream = createReadStream(filePath);
+    stream.on('error', () => res.destroy());
+    return stream.pipe(res);
+  }
+
+  res.writeHead(200, { ...headers, 'Content-Encoding': 'gzip', Vary: 'Accept-Encoding' });
+  if (req.method === 'HEAD') return res.end();
+  const gz = zlib.createGzip({ level: 9 });
+  const stream = createReadStream(filePath);
+  stream.on('error', () => res.destroy());
+  gz.on('error', () => res.destroy());
+  stream.pipe(gz).pipe(res);
+}
+
+/** SPA 兜底：没有扩展名的路径一律回 index.html，交给前端路由（#/pages/... 也走这里） */
+function serveSpa(req, res) {
+  if (!STATIC_READY) return fail(res, '前端未打包（缺少 app/index.html）', 404);
+  return serveFile(req, res, path.join(STATIC_DIR, 'index.html'), { cache: 'no-cache' });
+}
+
+/** 静态资源：挡住 ../ 穿越，命中就发，没命中交回 false 让上层继续 */
+function tryServeStatic(req, res, pathname) {
+  if (!STATIC_READY) return false;
+  let rel;
+  try {
+    rel = decodeURIComponent(pathname);
+  } catch {
+    return false;
+  }
+  if (rel.includes('\0')) return false;
+  const target = path.resolve(STATIC_DIR, '.' + rel);
+  const rootWithSep = STATIC_DIR.endsWith(path.sep) ? STATIC_DIR : STATIC_DIR + path.sep;
+  if (target !== STATIC_DIR && !target.startsWith(rootWithSep)) return false;
+  let st;
+  try {
+    st = statSync(target);
+  } catch {
+    return false;
+  }
+  if (!st.isFile()) return false;
+  // Vite 产物文件名带 hash，可以永久缓存
+  const immutable = rel.startsWith('/assets/');
+  serveFile(req, res, target, { immutable });
+  return true;
 }
 
 function extractToken(req) {
@@ -68,6 +170,22 @@ function resolveUser(db, token) {
 }
 
 /**
+ * 图片路径解析：库里记的是原始扩展名（.png/.jpg），但离线包里统一压成了 .webp。
+ * 先按原名找，找不到再换 .webp 找，两个都没有才 404 —— 这样同一份数据库
+ * 在「原图仓库」和「WebP 离线包」两种部署下都能直接跑。
+ */
+function resolveImagePath(dir, filename) {
+  const exact = path.join(dir, filename);
+  if (existsSync(exact)) return exact;
+  const ext = path.extname(filename).toLowerCase();
+  if (ext !== '.webp') {
+    const alt = path.join(dir, path.basename(filename, path.extname(filename)) + '.webp');
+    if (existsSync(alt)) return alt;
+  }
+  return exact;
+}
+
+/**
  * /uploads/<文件名> 的访问控制（审计 B3）。
  *
  * 这里混着两类完全不同的文件：
@@ -88,7 +206,7 @@ function resolveUser(db, token) {
 function serveUpload(db, req, res, url, filename) {
   const rel = '/uploads/' + filename;
   const isMenuImage = db.prepare('SELECT 1 FROM dishes WHERE image=? LIMIT 1').get(rel);
-  if (isMenuImage) return serveFile(res, path.join(UPLOAD_DIR, filename));
+  if (isMenuImage) return serveFile(req, res, resolveImagePath(UPLOAD_DIR, filename));
 
   const owner = db.prepare('SELECT user_id FROM meal_uploads WHERE file_path=? LIMIT 1').get(filename);
   if (!owner) {
@@ -104,7 +222,7 @@ function serveUpload(db, req, res, url, filename) {
   const viewer = resolveUser(db, token);
   if (!viewer) return fail(res, '未登录或登录已过期', 401);
   if (viewer.role !== 'admin' && viewer.id !== owner.user_id) return fail(res, '无权访问该文件', 403);
-  return serveFile(res, path.join(UPLOAD_DIR, filename));
+  return serveFile(req, res, resolveImagePath(UPLOAD_DIR, filename));
 }
 
 const server = http.createServer(async (req, res) => {
@@ -135,7 +253,7 @@ const server = http.createServer(async (req, res) => {
     const dir = WORLD_IMG_DIRS[region];
     if (!dir) return fail(res, '未知地区', 404);
     const file = path.basename(decodeURIComponent(parts[1]));
-    return serveFile(res, path.join(dir, file));
+    return serveFile(req, res, resolveImagePath(dir, file));
   }
 
   if (pathname.startsWith('/uploads/')) {
@@ -171,9 +289,18 @@ const server = http.createServer(async (req, res) => {
           missing: missingImg,
           hint: missingImg.length ? '跑 python tools/fetch-images.py 补齐七地区菜品图' : null,
         },
+        web: { dir: STATIC_DIR, ready: STATIC_READY },
       })
     );
     return;
+  }
+
+  // 前端静态资源（离线包里同一个端口托管，前端 BASE_URL 走同源）
+  if (!pathname.startsWith('/api/')) {
+    if (tryServeStatic(req, res, pathname)) return;
+    // 有扩展名却没命中 = 真 404；无扩展名 = 前端路由，回 index.html
+    if (path.extname(pathname)) return fail(res, '文件不存在', 404);
+    return serveSpa(req, res);
   }
 
   const match = matchRoute(req.method, pathname);
