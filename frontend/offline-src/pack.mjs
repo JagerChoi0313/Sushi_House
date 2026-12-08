@@ -288,6 +288,57 @@ async function main() {
 //   · 并发 2、每张歇 120ms，且 document.hidden 时完全停下 ——
 //     1778 张图是「有网就慢慢补」，不是「必须一次拉完」。
 if ('serviceWorker' in navigator) {
+  // ── 发新版后自动换新 ──────────────────────────────────────────
+  // SW 激活时会把自己的 VERSION 通过 postMessage 报给页面。
+  // 页面发现「这次报的和上次记的不一样」= 线上发新版了，
+  // 就自动刷新一次，让浏览器重新拉新的 index.html 和带新 hash 的 JS/CSS。
+  // 刷新只做一次：用 sessionStorage 记住「这个版本我已刷过」，防止死循环。
+  // 用户正在输入框里打字时不打断，等他停手再刷。
+  var SWV_KEY = 'sushimate-sw-v';
+  var REFRESHED_KEY = 'sushimate-sw-refreshed';
+  var swLast = null;
+  try { swLast = localStorage.getItem(SWV_KEY); } catch (e) {}
+  function swTyping() {
+    var a = document.activeElement;
+    return !!(a && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA') && a.value);
+  }
+  function swReload(v) {
+    try {
+      if (sessionStorage.getItem(REFRESHED_KEY) === v) return;
+    } catch (e) {}
+    var go = function () {
+      try { sessionStorage.setItem(REFRESHED_KEY, v); } catch (e) {}
+      location.reload();
+    };
+    if (document.visibilityState !== 'visible') {
+      document.addEventListener('visibilitychange', function h() {
+        if (document.visibilityState === 'visible' && !swTyping()) {
+          document.removeEventListener('visibilitychange', h);
+          go();
+        }
+      });
+      return;
+    }
+    if (swTyping()) {
+      var t = setInterval(function () {
+        if (!swTyping()) { clearInterval(t); go(); }
+      }, 1500);
+      return;
+    }
+    go();
+  }
+  try {
+    navigator.serviceWorker.addEventListener('message', function (ev) {
+      var d = (ev && ev.data) || {};
+      if (d.type !== 'sw-version' || !d.v) return;
+      var prev = swLast;
+      swLast = d.v;
+      try { localStorage.setItem(SWV_KEY, d.v); } catch (e) {}
+      // 第一次装（本地没记过版本）不用刷；版本变了才刷
+      if (prev && prev !== d.v) swReload(d.v);
+    });
+  } catch (e) {}
+
   if (/[?&]reset\\b/.test(location.search)) {
     try {
       navigator.serviceWorker.getRegistrations().then(function (rs) {

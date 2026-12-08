@@ -31,6 +31,7 @@ const GH_BRANCH = 'main'
 const CACHE_MS = 150 // 查缓存最多等这么久，超时当没命中
 const ORIGIN_MS = 4000 // 未缓存的 shell 资源最多等 4s
 const MIRROR_MS = 5000 // shell 资源镜像最多等 5s
+const NAV_MS = 3000 // 页面导航最多等网络 3s，超时就回落缓存
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
@@ -182,13 +183,23 @@ self.addEventListener('install', (e) => {
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     (async () => {
+      // 发新版后自动清旧缓存：只删带版本号的 shell / data 缓存，
+      // sushimate-store 里是用户自己的东西（上传的账单照片、离线库快照），
+      // 删掉等于把用户数据清空 —— 必须留着。
       try {
         const keys = await caches.keys()
-        await Promise.all(
-          keys.filter((k) => k.startsWith('sushimate-') && !k.endsWith(VERSION)).map((k) => caches.delete(k))
+        const stale = keys.filter(
+          (k) => (k.startsWith('sushimate-shell-') || k.startsWith('sushimate-data-')) && !k.endsWith(VERSION)
         )
+        await Promise.all(stale.map((k) => caches.delete(k)))
       } catch (err) {}
       await self.clients.claim()
+      // 把自己的版本号报给页面：页面发现版本变了就自动刷新一次，
+      // 用户不用手动去找「清缓存」的按钮。
+      try {
+        const cs = await self.clients.matchAll({ type: 'window', includeUncontrolled: true })
+        cs.forEach((c) => c.postMessage({ type: 'sw-version', v: VERSION }))
+      } catch (err) {}
     })()
   )
 })
@@ -238,6 +249,40 @@ function staleWhileRevalidate(e, req, url) {
   )
 }
 
+// 发新版后的自动更新：
+//   SW 的 install 只装 index.html（几毫秒），新版 SW 立刻 skipWaiting 接管，
+//   activate 里把旧 VERSION 的 sushimate-* 缓存全删掉 —— 缓存旧版自动清干净。
+//   但旧版 SW 已经缓存在用户手机里的 index.html 指向旧的带 hash 的 JS/CSS，
+//   而新版的 _site 里已经没有那些旧文件了（旧 hash 文件不删的话能命中，
+//   删了就 404）。所以导航请求必须「网络优先」，拿到新 index.html 才用新的
+//   带 hash 资源；网络慢（>3s）或断网才回落缓存，照顾老用户离线可用。
+//   非导航资源（JS/CSS/JSON/DB）仍走 stale-while-revalidate：hash 变了
+//   缓存本来就必然 miss，走网络；hash 没变就命中缓存，0ms。
+function navNetworkFirst(e, req, url) {
+  e.respondWith(
+    (async () => {
+      try {
+        const res = await timedFetch(req, NAV_MS)
+        putQuiet(SHELL_CACHE, req, res)
+        return res
+      } catch (err) {}
+      const cached = await race(caches.match(req), CACHE_MS, null)
+      if (cached) return cached
+      const idx = await race(caches.match('index.html'), CACHE_MS, null)
+      if (idx) return idx
+      try {
+        const racers = mirrorUrls(url.pathname).map((m) => timedFetch(m, MIRROR_MS, { mode: 'cors' }))
+        const res2 = await Promise.any(racers)
+        if (res2 && res2.ok) {
+          putQuiet(SHELL_CACHE, req, res2)
+          return res2
+        }
+      } catch (e2) {}
+      return fetch(req)
+    })()
+  )
+}
+
 self.addEventListener('fetch', (e) => {
   const req = e.request
   if (req.method !== 'GET') return
@@ -252,6 +297,12 @@ self.addEventListener('fetch', (e) => {
   // 图片 / 品牌图 / 上传照片
   if (isImmutable(url.pathname)) {
     serveStatic(e, req, url.pathname)
+    return
+  }
+
+  // 页面导航（打开首页 / 刷新）走网络优先，保证发版后立刻拿到新 index.html
+  if (req.mode === 'navigate') {
+    navNetworkFirst(e, req, url)
     return
   }
 
