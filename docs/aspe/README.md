@@ -30,7 +30,7 @@ UWE / NEUSOFT · Advanced Skills in Practical English · Group 4
 | [`poster/poster-v2-wxcode.png`](poster/poster-v2-wxcode.png) / [`.pdf`](poster/poster-v2-wxcode.pdf) | **最终海报**：深蓝+黄配色 + 微信小程序码（1440×2563） |
 | [`poster/poster-v2-placeholder.png`](poster/poster-v2-placeholder.png) | 二维码位留空版，便于替换 |
 | [`poster/poster-sushimate-qr.png`](poster/poster-sushimate-qr.png) / [`.pdf`](poster/poster-sushimate-qr.pdf) | **SushiMate 海报 · 已贴网页版二维码**（1280×2279）：深蓝+黄，主标题 EVERY BITE COUNTS, EVERY ORDER SURPRISES!，底部 BUDGET / CALORIES / REWARDS 三栏 + 扫码解锁惊喜 |
-| [`poster/poster-offline.png`](poster/poster-offline.png) / [`.pdf`](poster/poster-offline.pdf) / [`-preview.png`](poster/poster-offline-preview.png) | **现行海报**（1280×2279）：同一版式，二维码指向线上站点 `https://ikunkun3.github.io/`。重新出图：`python _qr_poster.py <URL>` |
+| [`poster/poster-offline.png`](poster/poster-offline.png) / [`.pdf`](poster/poster-offline.pdf) / [`-preview.png`](poster/poster-offline-preview.png) | **现行海报**（1280×2279）：同一版式，二维码指向线上站点 `https://ikunkun3.github.io/`，页脚标语与全站统一为 `Every Bite Counts, Every Order Surprises!`。重新出图：`python _qr_poster.py <URL>` |
 | [`social/social-post.png`](social/social-post.png) / [`.pdf`](social/social-post.pdf) | Instagram 图 1080×1350 |
 | [`share/share-card.png`](share/share-card.png) | **微信小程序分享卡** 1080×864（微信转发卡 5:4） |
 | [`share/share-card.jpg`](share/share-card.jpg) | 同一张卡压到 90 KB，满足微信 128 KB 限制 |
