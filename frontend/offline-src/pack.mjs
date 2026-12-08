@@ -207,10 +207,15 @@ async function main() {
     background_color: '#f5f6f8',
     theme_color: '#2D6EF7',
     orientation: 'portrait',
+    // purpose 必须分开写：any 是普通图标，maskable 是 Android 自适应图标（系统会自己裁成圆/水滴/方）。
+    // 只写 any 的话 Android 装到桌面会退化成「白底方形」或者干脆拿不到图标；
+    // maskable 那张本身就是按安全区留了蓝边的，直接用。
     icons: [
-      { src: 'static/brand/icon-192.png', sizes: '192x192', type: 'image/png' },
-      { src: 'static/brand/icon-512.png', sizes: '512x512', type: 'image/png' },
-      { src: 'static/brand/icon-1024.png', sizes: '1024x1024', type: 'image/png' },
+      { src: 'static/brand/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+      { src: 'static/brand/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+      { src: 'static/brand/icon-1024.png', sizes: '1024x1024', type: 'image/png', purpose: 'any' },
+      { src: 'static/brand/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+      { src: 'static/brand/icon-rounded-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
     ],
   }
   await fsp.writeFile(
@@ -261,11 +266,25 @@ async function main() {
   const mainJs = (html.match(/<script[^>]*type="module"[^>]*src="([^"]+)"/) || [])[1]
 
   if (!html.includes('manifest.webmanifest')) {
+    // uni-app 编译出来的 index.html 自带两条：<link rel="icon" href="/assets/favicon-xxxx.ico">
+    // 和 <link rel="apple-touch-icon" href="/assets/icon-180-xxxx.png">。
+    // 绝对路径 + 带 hash 的 assets 目录在离线站点上很脆（SW 缓存一过期就 404，
+    // 「添加到主屏幕」直接变成灰图标）。先删掉，再由下面注入指向 static/brand/ 的固定路径。
+    html = html.replace(/<link[^>]*rel="(?:apple-touch-icon|icon|shortcut icon)"[^>]*>\s*/gi, '')
     const head = [
       '  <link rel="manifest" href="manifest.webmanifest">',
       '  <meta name="apple-mobile-web-app-capable" content="yes">',
       '  <meta name="apple-mobile-web-app-status-bar-style" content="default">',
       '  <meta name="apple-mobile-web-app-title" content="Sushi Mate">',
+      // iOS 不看 manifest 的 icons，只认 apple-touch-icon；缺了它「添加到主屏幕」
+      // 就是一张网页截图的灰图标。多给几个尺寸，iPad 上也清晰。
+      '  <link rel="apple-touch-icon" sizes="152x152" href="static/brand/icon-152.png">',
+      '  <link rel="apple-touch-icon" sizes="167x167" href="static/brand/icon-167.png">',
+      '  <link rel="apple-touch-icon" sizes="180x180" href="static/brand/icon-180.png">',
+      // 标签页图标用 32px PNG（1.9KB）。不用 icon.svg —— 那张 449KB，
+      // Chrome 会当首选图标下载，手机上每次冷启动白等它。
+      '  <link rel="icon" type="image/png" sizes="32x32" href="static/brand/icon-32.png">',
+      '  <link rel="icon" type="image/png" sizes="192x192" href="static/brand/icon-192.png">',
       // 主 JS / 数据库 / wasm 都可能走 jsDelivr，提前建连省掉 2 次 TLS 握手
       '  <link rel="preconnect" href="https://fastly.jsdelivr.net" crossorigin>',
       '  <link rel="preconnect" href="https://testingcf.jsdelivr.net" crossorigin>',
