@@ -1,6 +1,6 @@
 <template>
-  <view class="page">
-    <view class="card">
+  <view class="page" :class="{ 'no-anim': noAnim }">
+    <view class="card anim-card">
       <view class="row">
         <input class="input flex1" v-model="search" :placeholder="t('搜索菜品')" confirm-type="search" @confirm="reload" />
         <view class="btn btn-sm btn-primary search-btn" @tap="reload" aria-role="button">{{ t('搜索') }}</view>
@@ -48,27 +48,30 @@
       <text v-if="excluded.length" class="muted">{{ t('已排除过敏原') }}</text>
     </view>
 
-    <view v-for="d in dishes" :key="d.id" class="card dish" @tap="detail = d" aria-role="button">
-      <view class="row between">
-        <image v-if="d.image" :src="BASE_URL + d.image" mode="aspectFill" class="dish-thumb" lazy-load />
-        <view class="flex1">
-          <view class="row">
-            <text class="dish-name">{{ dn(d.name) }}</text>
-            <text :class="['pill', 'st-' + d.status]">{{ statusLabel(d.status) }}</text>
-          </view>
-          <view class="dish-meta muted">
-            <text>¥{{ d.price }}</text>
-            <!-- 审计 B2：热量是程序推断值，列表上必须标出来；「≈」比只写数字诚实 -->
-            <text v-if="kcalOf(d)"> · <text class="approx">≈</text>{{ kcalOf(d) }} kcal</text>
-            <text v-if="d.status === 'pending' && d.expected_date">{{ t(' · 预计 {d}', { d: d.expected_date }) }}</text>
-          </view>
-          <view class="tags">
-            <text v-for="tg in d.tags" :key="tg.id" :class="['tag', tg.type === 'flavor' ? 'tag-flavor' : '']">{{ tagLabel(tg.name) }}</text>
-            <text
-              v-for="a in (d.allergens || [])"
-              :key="'al-' + a"
-              :class="['tag', 'tag-allergen', excludedSet.has(a) ? 'tag-danger' : '']"
-            >{{ aLabel(a) }}</text>
+    <!-- 列表逐条进场：首屏 8 条按 20ms 阶梯错开，往后不再加延迟（否则滚到第二屏要等半秒） -->
+    <view class="anim-list">
+      <view v-for="d in dishes" :key="d.id" class="card dish" @tap="detail = d" aria-role="button">
+        <view class="row between">
+          <image v-if="d.image" :src="BASE_URL + d.image" mode="aspectFill" class="dish-thumb" lazy-load />
+          <view class="flex1">
+            <view class="row">
+              <text class="dish-name">{{ dn(d.name) }}</text>
+              <text :class="['pill', 'st-' + d.status]">{{ statusLabel(d.status) }}</text>
+            </view>
+            <view class="dish-meta muted">
+              <text>¥{{ d.price }}</text>
+              <!-- 审计 B2：热量是程序推断值，列表上必须标出来；「≈」比只写数字诚实 -->
+              <text v-if="kcalOf(d)"> · <text class="approx">≈</text>{{ kcalOf(d) }} kcal</text>
+              <text v-if="d.status === 'pending' && d.expected_date">{{ t(' · 预计 {d}', { d: d.expected_date }) }}</text>
+            </view>
+            <view class="tags">
+              <text v-for="tg in d.tags" :key="tg.id" :class="['tag', tg.type === 'flavor' ? 'tag-flavor' : '']">{{ tagLabel(tg.name) }}</text>
+              <text
+                v-for="a in (d.allergens || [])"
+                :key="'al-' + a"
+                :class="['tag', 'tag-allergen', excludedSet.has(a) ? 'tag-danger' : '']"
+              >{{ aLabel(a) }}</text>
+            </view>
           </view>
         </view>
       </view>
@@ -79,7 +82,7 @@
     </view>
 
     <view v-if="detail" class="mask" @tap="detail = null" aria-role="button">
-      <view class="sheet" @tap.stop aria-role="button">
+      <view class="sheet anim-pop" @tap.stop aria-role="button">
         <image v-if="detail.image" :src="BASE_URL + detail.image" mode="aspectFit" class="detail-img" />
         <view class="row between">
           <text class="title">{{ dn(detail.name) }}</text>
@@ -136,6 +139,14 @@ import { catLabel, tagLabel, allergenEn } from '../../common/i18nData.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
 useLocale('寿司管家菜单')
+
+// 动效开关（与首页/我的同一份 storage）：关掉后 .no-anim 让全站 anim-* 失效
+const noAnim = ref(false)
+try {
+  noAnim.value = uni.getStorageSync('noAnim') === true
+} catch {
+  noAnim.value = false
+}
 
 const PAGE_STEP = 60
 

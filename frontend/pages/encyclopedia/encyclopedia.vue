@@ -1,6 +1,6 @@
 <template>
   <view class="page" :class="{ 'no-anim': noAnim }">
-    <view class="row between enc-head">
+    <view class="row between enc-head anim-card">
       <view class="tabs">
         <view :class="['tab', tab === 'dish' ? 'active' : '']" @tap="tab = 'dish'" aria-role="button">
           {{ t('图鉴 {a}/{b}', { a: encStats.unlocked, b: encStats.total }) }}
@@ -53,15 +53,17 @@
 
       <view v-if="!badges.length" class="empty">{{ t('暂无勋章') }}</view>
       <view v-else-if="!shownBadges.length" class="empty">{{ t('这个筛选下还没有勋章') }}</view>
-      <view v-for="b in shownBadges" :key="b.id" class="card badge-row">
-        <text class="badge-icon">{{ b.owned ? '🏅' : '🔒' }}</text>
-        <view class="flex1">
-          <text class="badge-name">{{ badgeLabel(b.name) }}</text>
-          <text class="muted badge-desc">{{ badgeDesc(b.description) }}</text>
-          <view class="progress">
-            <view class="progress-bar" :style="{ width: progressPct(b) + '%' }"></view>
+      <view class="anim-list">
+        <view v-for="b in shownBadges" :key="b.id" class="card badge-row">
+          <text class="badge-icon">{{ b.owned ? '🏅' : '🔒' }}</text>
+          <view class="flex1">
+            <text class="badge-name">{{ badgeLabel(b.name) }}</text>
+            <text class="muted badge-desc">{{ badgeDesc(b.description) }}</text>
+            <view class="progress">
+              <view class="progress-bar" :style="{ width: progressPct(b) + '%' }"></view>
+            </view>
+            <text class="muted">{{ Math.min(b.current, b.required_count) }}/{{ b.required_count }}</text>
           </view>
-          <text class="muted">{{ Math.min(b.current, b.required_count) }}/{{ b.required_count }}</text>
         </view>
       </view>
 

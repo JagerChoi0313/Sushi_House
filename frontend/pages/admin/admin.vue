@@ -1,22 +1,24 @@
 <template>
-  <view class="page">
-    <view class="card">
+  <view class="page" :class="{ 'no-anim': noAnim }">
+    <view class="card anim-card">
       <view class="row between">
         <text class="section-title">{{ t('菜品管理（{n}）', { n: dishes.length }) }}</text>
         <view class="btn btn-sm btn-primary" @tap="openForm()" aria-role="button">{{ t('＋ 新增') }}</view>
       </view>
-      <view v-for="d in dishes" :key="d.id" class="admin-row">
-        <image v-if="d.image" :src="BASE_URL + d.image" mode="aspectFill" class="dish-thumb" />
-        <view class="flex1">
-          <text class="dish-name">{{ d.name }}</text>
-          <text class="muted row-sub">¥{{ d.price }} · {{ d.calories != null ? d.calories + ' kcal' : t('热量未录入') }} · {{ t(STATUS_LABEL[d.status]) }}</text>
+      <view class="anim-list">
+        <view v-for="d in dishes" :key="d.id" class="admin-row">
+          <image v-if="d.image" :src="BASE_URL + d.image" mode="aspectFill" class="dish-thumb" />
+          <view class="flex1">
+            <text class="dish-name">{{ d.name }}</text>
+            <text class="muted row-sub">¥{{ d.price }} · {{ d.calories != null ? d.calories + ' kcal' : t('热量未录入') }} · {{ t(STATUS_LABEL[d.status]) }}</text>
+          </view>
+          <text class="link" @tap="openForm(d)" aria-role="button">{{ t('编辑') }}</text>
+          <text class="link danger" @tap="removeDish(d)" aria-role="button">{{ t('删除') }}</text>
         </view>
-        <text class="link" @tap="openForm(d)" aria-role="button">{{ t('编辑') }}</text>
-        <text class="link danger" @tap="removeDish(d)" aria-role="button">{{ t('删除') }}</text>
       </view>
     </view>
 
-    <view class="card">
+    <view class="card anim-card">
       <text class="section-title">{{ t('分类 / 标签') }}</text>
       <view class="row">
         <input class="input flex1" v-model="newCategory" :placeholder="t('新分类名')" />
@@ -28,7 +30,7 @@
       </view>
     </view>
 
-    <view class="card">
+    <view class="card anim-card">
       <text class="section-title">{{ t('勋章门槛') }}</text>
       <view class="row">
         <input class="input flex1" v-model="badgeName" :placeholder="t('勋章名称，如 天妇罗达人')" />
@@ -41,17 +43,19 @@
         <view class="btn btn-sm btn-primary" style="margin-left: 12rpx" @tap="addBadgeRule" aria-role="button">{{ t('添加') }}</view>
       </view>
       <view class="divider"></view>
-      <view v-for="b in badgeRules" :key="b.id" class="admin-row">
-        <view class="flex1">
-          <text class="dish-name">{{ badgeLabel(b.name) }}</text>
-          <text class="muted row-sub">{{ b.type === 'unlock' ? t('首尝解锁') : t('累计') + ' · ' + t('需要 {n} 次', { n: b.required_count }) }}</text>
+      <view class="anim-list">
+        <view v-for="b in badgeRules" :key="b.id" class="admin-row">
+          <view class="flex1">
+            <text class="dish-name">{{ badgeLabel(b.name) }}</text>
+            <text class="muted row-sub">{{ b.type === 'unlock' ? t('首尝解锁') : t('累计') + ' · ' + t('需要 {n} 次', { n: b.required_count }) }}</text>
+          </view>
+          <text class="muted">{{ badgeDesc(b.description) }}</text>
         </view>
-        <text class="muted">{{ badgeDesc(b.description) }}</text>
       </view>
     </view>
 
     <view v-if="showForm" class="mask" @tap="showForm = false" aria-role="button">
-      <view class="sheet" @tap.stop aria-role="button">
+      <view class="sheet anim-pop" @tap.stop aria-role="button">
         <text class="title">{{ form.id ? t('编辑菜品') : t('新增菜品') }}</text>
         <view class="field"><text class="label">{{ t('菜名') }}</text><input class="input" v-model="form.name" /></view>
         <view class="field">
@@ -110,6 +114,14 @@ import { badgeDesc, badgeLabel, catLabel, tagLabel } from '../../common/i18nData
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
 useLocale('管理后台')
+
+// 动效开关（与首页/我的同一份 storage）：关掉后 .no-anim 让全站 anim-* 失效
+const noAnim = ref(false)
+try {
+  noAnim.value = uni.getStorageSync('noAnim') === true
+} catch {
+  noAnim.value = false
+}
 
 const dishes = ref([])
 const categories = ref([])

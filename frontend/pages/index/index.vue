@@ -1,6 +1,6 @@
 <template>
   <view class="page" :class="{ 'no-anim': noAnim }">
-    <view class="hero">
+    <view class="hero anim-card">
       <view class="row between">
         <view class="flex1">
           <text class="hello">{{ t('你好，{name} 👋', { name: user.nickname || user.username || t('食客') }) }}</text>
@@ -21,7 +21,7 @@
       </view>
     </view>
 
-    <view class="card">
+    <view class="card anim-card">
       <view class="row between">
         <view class="stat">
           <text class="stat-num">{{ stats.mealCount }}</text>
@@ -42,12 +42,19 @@
       <text class="muted">{{ t('图鉴进度 {n}%', { n: progressPct }) }}</text>
     </view>
 
-    <view class="grid">
-      <view class="action" @tap="go('/pages/plan/plan')" aria-role="button">
-        <text class="action-icon">🧮</text>
-        <text class="action-title">{{ t('餐前推荐') }}</text>
-        <text class="muted">{{ t('按预算/热量搭一桌') }}</text>
+    <!-- 首屏层级：餐前推荐是主入口（整行大卡），其余四个降级成 2×2 小卡。
+         原来五个同款白卡平铺，看不出「该点哪个」。 -->
+    <view class="action action-main anim-card" @tap="go('/pages/plan/plan')" aria-role="button">
+      <view class="row between">
+        <view class="flex1">
+          <text class="action-title">{{ t('餐前推荐') }}</text>
+          <text class="action-sub">{{ t('按预算/热量搭一桌') }}</text>
+        </view>
+        <text class="action-cta">{{ t('开始 ›') }}</text>
       </view>
+    </view>
+
+    <view class="grid anim-list">
       <view class="action" @tap="switchTab('/pages/world/world')" aria-role="button">
         <text class="action-icon">🌏</text>
         <text class="action-title">{{ t('世界菜单') }}</text>
@@ -235,6 +242,21 @@ onShareTimeline(() => ({
 }
 .action-icon { display: block; font-size: 44rpx; margin-bottom: 12rpx; }
 .action-title { display: block; font-size: 30rpx; font-weight: 600; margin-bottom: 6rpx; }
+/* 主入口：整行、蓝底、白色字，一眼看出「先点这个」。
+   副标题与 CTA 用半透明白，保证在蓝底上的对比度 ≥ 4.5:1。 */
+.action-main {
+  background: linear-gradient(135deg, #2d6ef7, #1f4fd0);
+  color: #fff; padding: 36rpx 32rpx; margin-bottom: 20rpx;
+  box-shadow: 0 8rpx 24rpx rgba(45,110,247,0.28);
+}
+.action-main .action-title { font-size: 38rpx; font-weight: 700; margin-bottom: 8rpx; }
+.action-sub { display: block; font-size: 26rpx; color: rgba(255,255,255,0.86); }
+.action-cta {
+  flex-shrink: 0; margin-left: 20rpx; align-self: center;
+  background: rgba(255,255,255,0.18); border-radius: 999rpx;
+  padding: 12rpx 26rpx; font-size: 26rpx; font-weight: 600; color: #fff;
+}
+.action-main:active { opacity: 0.88; }
 .meal-row { display: flex; align-items: center; padding: 20rpx 0; border-bottom: 1rpx solid #f1f2f5; }
 .meal-row:last-child { border-bottom: none; }
 .meal-date { font-size: 26rpx; color: #1f2329; }

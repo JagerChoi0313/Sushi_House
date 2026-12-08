@@ -43,6 +43,7 @@ const DICT = {
   解锁更多寿司: 'Unlock more sushi',
   最近用餐: 'Recent meals',
   '全部 ›': 'All ›',
+  '开始 ›': 'Start ›',
   '还没有记录，去记一顿吧': 'No records yet — log your first meal',
   已作废: 'Voided',
   已确认: 'Confirmed',

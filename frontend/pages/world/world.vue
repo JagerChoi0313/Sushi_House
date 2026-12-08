@@ -1,7 +1,7 @@
 <template>
-  <view class="page">
+  <view class="page" :class="{ 'no-anim': noAnim }">
     <!-- 顶部搜索 -->
-    <view class="card search-card">
+    <view class="card search-card anim-card">
       <view class="row">
         <input
           class="input flex1"
@@ -47,8 +47,8 @@
     <view v-if="loading" class="empty">{{ t('加载中…') }}</view>
     <view v-else-if="!dishes.length" class="empty">{{ t('没有找到菜品') }}</view>
 
-    <!-- 菜品网格 -->
-    <view v-else class="grid">
+    <!-- 菜品网格：.grid 本身就是 flex 布局，直接叠 .anim-list（它的 > view 阶梯延迟照常生效） -->
+    <view v-else class="grid anim-list">
       <view v-for="d in dishes" :key="d.id" class="dish" @tap="openDish(d)" aria-role="button">
         <view class="thumb-box">
           <image v-if="d.image" :src="BASE_URL + d.image" mode="aspectFill" class="thumb" lazy-load />
@@ -79,7 +79,7 @@
 
     <!-- 详情 -->
     <view v-if="detail" class="mask" @tap="detail = null" aria-role="button">
-      <view class="sheet" @tap.stop aria-role="button">
+      <view class="sheet anim-pop" @tap.stop aria-role="button">
         <image v-if="detail.image" :src="BASE_URL + detail.image" mode="aspectFit" class="detail-img" />
         <view class="row between">
           <text class="title">{{ dnWorld(detail).main }}</text>
@@ -142,6 +142,14 @@ import { catLabel, regionLabel } from '../../common/i18nData.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
 useLocale('七地区世界菜单')
+
+// 动效开关（与首页/我的同一份 storage）：关掉后 .no-anim 让全站 anim-* 失效
+const noAnim = ref(false)
+try {
+  noAnim.value = uni.getStorageSync('noAnim') === true
+} catch {
+  noAnim.value = false
+}
 
 const PAGE_SIZE = 60
 

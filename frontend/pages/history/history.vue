@@ -1,6 +1,6 @@
 <template>
-  <view class="page">
-    <view class="card" v-if="filtered !== meals.length || meals.length">
+  <view class="page" :class="{ 'no-anim': noAnim }">
+    <view class="card anim-card" v-if="filtered !== meals.length || meals.length">
       <view class="row between">
         <text class="muted">{{ t('共 {n} 条记录', { n: meals.length }) }}</text>
         <text v-if="voidCount" class="clear-link" @tap="showVoid = !showVoid" aria-role="button">
@@ -12,27 +12,29 @@
     <view v-if="loading" class="empty">{{ t('加载中…') }}</view>
     <view v-else-if="!list.length" class="empty">{{ t('还没有用餐记录，去记一顿吧') }}</view>
 
-    <view v-for="m in list" :key="m.id" :class="['card', m.status === 'void' ? 'is-void' : '']">
-      <view class="row between" @tap="go(m.id)" aria-role="button">
-        <text class="date">{{ fmtDate(m.eaten_at) }}</text>
-        <!-- 作废优先：作废单不计入评级，即使后端仍返回 tier/score 也不显示档位 -->
-        <text v-if="m.status === 'void'" class="pill void">{{ t('已作废') }}</text>
-        <view
-          v-else-if="m.status === 'confirmed' && m.tier && showTier"
-          class="pill"
-          :style="{ background: tierBg(m.tier), color: tierFg(m.tier) }"
-        >{{ t('{t} · {n} 分', { t: tierLabel(m.tier), n: m.score }) }}</view>
-        <!-- 审计 B4：关掉评级不等于这条记录变回草稿 -->
-        <text v-else-if="m.status === 'confirmed'" class="pill draft">{{ t('已确认') }}</text>
-        <text v-else class="pill draft">{{ t('草稿') }}</text>
-      </view>
-      <view class="row between">
-        <view class="muted" style="margin-top: 10rpx" @tap="go(m.id)" aria-role="button">
-          {{ t('{n} 道菜', { n: m.item_count }) }}<text v-if="m.actual_paid != null">{{ t(' · 实付 ¥{x}', { x: fmtMoney(m.actual_paid) }) }}</text>
-          <text v-if="m.rating">{{ t(' · 自评 {n} 星', { n: m.rating }) }}</text>
+    <view class="anim-list">
+      <view v-for="m in list" :key="m.id" :class="['card', m.status === 'void' ? 'is-void' : '']">
+        <view class="row between" @tap="go(m.id)" aria-role="button">
+          <text class="date">{{ fmtDate(m.eaten_at) }}</text>
+          <!-- 作废优先：作废单不计入评级，即使后端仍返回 tier/score 也不显示档位 -->
+          <text v-if="m.status === 'void'" class="pill void">{{ t('已作废') }}</text>
+          <view
+            v-else-if="m.status === 'confirmed' && m.tier && showTier"
+            class="pill"
+            :style="{ background: tierBg(m.tier), color: tierFg(m.tier) }"
+          >{{ t('{t} · {n} 分', { t: tierLabel(m.tier), n: m.score }) }}</view>
+          <!-- 审计 B4：关掉评级不等于这条记录变回草稿 -->
+          <text v-else-if="m.status === 'confirmed'" class="pill draft">{{ t('已确认') }}</text>
+          <text v-else class="pill draft">{{ t('草稿') }}</text>
         </view>
-        <!-- 审计 B3：列表上直接能删，不用先点进详情 -->
-        <text class="del-link" @tap.stop="del(m)" aria-role="button">{{ t('删除') }}</text>
+        <view class="row between">
+          <view class="muted" style="margin-top: 10rpx" @tap="go(m.id)" aria-role="button">
+            {{ t('{n} 道菜', { n: m.item_count }) }}<text v-if="m.actual_paid != null">{{ t(' · 实付 ¥{x}', { x: fmtMoney(m.actual_paid) }) }}</text>
+            <text v-if="m.rating">{{ t(' · 自评 {n} 星', { n: m.rating }) }}</text>
+          </view>
+          <!-- 审计 B3：列表上直接能删，不用先点进详情 -->
+          <text class="del-link" @tap.stop="del(m)" aria-role="button">{{ t('删除') }}</text>
+        </view>
       </view>
     </view>
   </view>
@@ -49,6 +51,14 @@ import { t, useLocale } from '../../common/i18n.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
 useLocale('用餐历史')
+
+// 动效开关（与首页/我的同一份 storage）：关掉后 .no-anim 让全站 anim-* 失效
+const noAnim = ref(false)
+try {
+  noAnim.value = uni.getStorageSync('noAnim') === true
+} catch {
+  noAnim.value = false
+}
 
 syncShowTier()
 

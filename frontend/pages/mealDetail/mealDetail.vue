@@ -1,6 +1,6 @@
 <template>
-  <view class="page" v-if="meal">
-    <view class="card">
+  <view class="page" :class="{ 'no-anim': noAnim }" v-if="meal">
+    <view class="card anim-card">
       <view class="row between">
         <text class="title">{{ fmtDate(meal.eaten_at) }}</text>
         <text :class="['pill', 'st-' + meal.status]">{{ statusLabel }}</text>
@@ -14,17 +14,19 @@
       </view>
     </view>
 
-    <view class="card">
+    <view class="card anim-card">
       <text class="section-title">{{ t('菜品明细') }}</text>
-      <view v-for="it in meal.items" :key="it.id" class="item-row">
-        <text class="flex1">{{ dn(it.dish_name) }}</text>
-        <text class="muted" style="margin: 0 16rpx">x{{ it.quantity }}</text>
-        <text>¥{{ fmtMoney(it.unit_price) }}</text>
-        <text class="muted" style="margin-left: 16rpx">{{ it.unit_calories != null ? it.unit_calories + ' kcal' : '—' }}</text>
+      <view class="anim-list">
+        <view v-for="it in meal.items" :key="it.id" class="item-row">
+          <text class="flex1">{{ dn(it.dish_name) }}</text>
+          <text class="muted" style="margin: 0 16rpx">x{{ it.quantity }}</text>
+          <text>¥{{ fmtMoney(it.unit_price) }}</text>
+          <text class="muted" style="margin-left: 16rpx">{{ it.unit_calories != null ? it.unit_calories + ' kcal' : '—' }}</text>
+        </view>
       </view>
     </view>
 
-    <view v-if="meal.evaluation" class="card" :class="{ 'card-dim': isVoid }">
+    <view v-if="meal.evaluation" class="card anim-card" :class="{ 'card-dim': isVoid }">
       <view class="row between">
         <text class="section-title">{{ t('系统评级') }}<text v-if="isVoid" class="muted">{{ t('（已作废）') }}</text></text>
       </view>
@@ -42,7 +44,7 @@
       </view>
     </view>
 
-    <view v-if="meal.uploads && meal.uploads.length" class="card">
+    <view v-if="meal.uploads && meal.uploads.length" class="card anim-card">
       <text class="section-title">{{ t('照片') }}</text>
       <view class="row wrap">
         <image
@@ -94,6 +96,14 @@ import { dn, dnWorld } from '../../common/dishNames.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
 useLocale('记录详情')
+
+// 动效开关（与首页/我的同一份 storage）：关掉后 .no-anim 让全站 anim-* 失效
+const noAnim = ref(false)
+try {
+  noAnim.value = uni.getStorageSync('noAnim') === true
+} catch {
+  noAnim.value = false
+}
 
 syncShowTier()
 

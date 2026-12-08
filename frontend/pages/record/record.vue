@@ -1,32 +1,34 @@
 <template>
-  <view class="page record-page">
-    <view class="card" v-if="plan">
+  <view class="page record-page" :class="{ 'no-anim': noAnim }">
+    <view class="card anim-card" v-if="plan">
       <text class="muted">{{ t('来自推荐计划 · 预算 ¥{b}', { b: fmtMoney(plan.budget) }) }}<text v-if="plan.calorie_limit">{{ t(' · 热量上限 {n} kcal', { n: plan.calorie_limit }) }}</text></text>
     </view>
 
-    <view class="card">
+    <view class="card anim-card">
       <view class="row between">
         <text class="section-title">{{ t('本次菜品') }}</text>
         <view class="btn btn-sm btn-ghost" @tap="openPicker" aria-role="button">{{ t('＋ 添加菜品') }}</view>
       </view>
       <view v-if="!items.length" class="empty">{{ t('还没有菜品，点右上角添加，或用下方拍照识别') }}</view>
-      <view v-for="(it, idx) in items" :key="idx" class="item">
-        <view class="flex1">
-          <view class="row">
-            <text class="item-name">{{ dn(it.dishName) }}</text>
-            <text
-              v-if="dishHitsOf(dishOf(it)).length"
-              :class="['risk-tag', dishHitsOf(dishOf(it))[0].kind === 'allergy' ? 'risk-danger' : 'risk-warn']"
-            >{{ dishHitsOf(dishOf(it)).map((h) => h.name).join('/') }}</text>
+      <view class="anim-list">
+        <view v-for="(it, idx) in items" :key="idx" class="item">
+          <view class="flex1">
+            <view class="row">
+              <text class="item-name">{{ dn(it.dishName) }}</text>
+              <text
+                v-if="dishHitsOf(dishOf(it)).length"
+                :class="['risk-tag', dishHitsOf(dishOf(it))[0].kind === 'allergy' ? 'risk-danger' : 'risk-warn']"
+              >{{ dishHitsOf(dishOf(it)).map((h) => h.name).join('/') }}</text>
+            </view>
+            <text class="muted item-sub">¥{{ fmtMoney(it.unitPrice) }}<text v-if="it.unitCalories != null"> · {{ it.unitCalories }} kcal</text></text>
           </view>
-          <text class="muted item-sub">¥{{ fmtMoney(it.unitPrice) }}<text v-if="it.unitCalories != null"> · {{ it.unitCalories }} kcal</text></text>
+          <view class="qty">
+            <view class="qty-btn" @tap="changeQty(idx, -1)" aria-role="button">－</view>
+            <text class="qty-num">{{ it.quantity }}</text>
+            <view class="qty-btn" @tap="changeQty(idx, 1)" aria-role="button">＋</view>
+          </view>
+          <text class="del" @tap="removeItem(idx)" aria-role="button">{{ t('删除') }}</text>
         </view>
-        <view class="qty">
-          <view class="qty-btn" @tap="changeQty(idx, -1)" aria-role="button">－</view>
-          <text class="qty-num">{{ it.quantity }}</text>
-          <view class="qty-btn" @tap="changeQty(idx, 1)" aria-role="button">＋</view>
-        </view>
-        <text class="del" @tap="removeItem(idx)" aria-role="button">{{ t('删除') }}</text>
       </view>
       <view class="divider"></view>
       <view class="row between">
@@ -40,7 +42,7 @@
     </view>
 
     <!-- 点单提示：过敏/忌口命中 + 这一单可能含有的过敏原 -->
-    <view v-if="items.length" class="card tip-card">
+    <view v-if="items.length" class="card tip-card anim-card">
       <view class="row between">
         <text class="section-title">{{ t('用餐提示') }}</text>
         <text v-if="allergyHits.length" class="tip-badge tip-danger">{{ t('{n} 项过敏', { n: allergyHits.length }) }}</text>
@@ -85,7 +87,7 @@
       </view>
     </view>
 
-    <view class="card">
+    <view class="card anim-card">
       <text class="section-title">{{ t('账单与评分') }}</text>
       <view class="field">
         <text class="label">{{ t('用餐人数') }}</text>
@@ -129,7 +131,7 @@
       </view>
     </view>
 
-    <view class="card">
+    <view class="card anim-card">
       <text class="section-title">{{ t('照片识别（演示）') }}</text>
       <text class="muted">{{ t('上传账单或菜品照片后，系统会加入一份草稿，你可以自由修改。') }}</text>
       <text class="muted" style="display: block; margin-top: 10rpx; color: #8a5228">
@@ -145,7 +147,8 @@
       </text>
     </view>
 
-    <view v-if="result" class="card result-card">
+    <!-- 评级结果卡：保存成功后才有，用 anim-pop 做「结果弹出」，与上面的表单卡区分开 -->
+    <view v-if="result" class="card result-card anim-pop">
       <text class="muted">{{ t('本次用餐评级') }}</text>
       <text class="tier" :style="{ color: tierColor(result.evaluation.tierKey) }">{{ result.evaluation.tierLabel }}</text>
       <text class="muted">{{ t('综合得分 {n} 分', { n: result.evaluation.score }) }}</text>
@@ -170,7 +173,7 @@
 
     <!-- 菜品选择：改用可搜索弹层，替代原先把 270 道菜塞进 picker 的做法 -->
     <view v-if="pickerOpen" class="mask" @tap="pickerOpen = false" aria-role="button">
-      <view class="sheet" @tap.stop aria-role="button">
+      <view class="sheet anim-pop" @tap.stop aria-role="button">
         <view class="row between">
           <text class="section-title">{{ t('选择菜品（{n}）', { n: pickerList.length }) }}</text>
           <text class="muted" @tap="pickerOpen = false" aria-role="button">{{ t('关闭 ✕') }}</text>
@@ -222,6 +225,14 @@ function aEn(zhName) {
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
 useLocale('餐后记录')
+
+// 动效开关（与首页/我的同一份 storage）：关掉后 .no-anim 让全站 anim-* 失效
+const noAnim = ref(false)
+try {
+  noAnim.value = uni.getStorageSync('noAnim') === true
+} catch {
+  noAnim.value = false
+}
 
 const dishes = ref([])
 const items = ref([])

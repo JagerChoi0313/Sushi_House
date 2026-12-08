@@ -1,17 +1,17 @@
 <template>
-  <view class="login-wrap">
+  <view class="login-wrap" :class="{ 'no-anim': noAnim }">
     <!-- 语言开关：登录前也要能切。之前只有首页有，用户扫码进来第一屏就是登录页，
          看到中文界面却找不到切换入口，会以为整站不支持英文。 -->
     <view class="row top-bar">
       <lang-switch />
     </view>
 
-    <view class="brand">
+    <view class="brand anim-card">
       <text class="brand-title">{{ t('🍣 寿司管家点餐测评') }}</text>
       <text class="brand-sub">{{ t('优化预算 · 判断口味 · 以最低成本得到良好体验') }}</text>
     </view>
 
-    <view class="card">
+    <view class="card anim-card login-card">
       <view class="tabs">
         <view :class="['tab', mode === 'login' ? 'active' : '']" @tap="mode = 'login'" aria-role="button">{{ t('登录') }}</view>
         <view :class="['tab', mode === 'register' ? 'active' : '']" @tap="mode = 'register'" aria-role="button">{{ t('注册') }}</view>
@@ -48,6 +48,14 @@ import { t, useLocale } from '../../common/i18n.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
 useLocale('登录 / 注册')
+
+// 动效开关（与首页/我的同一份 storage）：关掉后 .no-anim 让全站 anim-* 失效
+const noAnim = ref(false)
+try {
+  noAnim.value = uni.getStorageSync('noAnim') === true
+} catch {
+  noAnim.value = false
+}
 
 const mode = ref('login')
 const form = ref({ username: '', password: '', nickname: '' })
@@ -102,6 +110,8 @@ onShareTimeline(() => ({
 .brand { text-align: center; margin-bottom: 60rpx; }
 .brand-title { display: block; font-size: 44rpx; font-weight: 700; color: #1f2329; }
 .brand-sub { display: block; margin-top: 16rpx; font-size: 24rpx; color: #6b7280; }
+/* 品牌块比卡片先到：卡片晚 80ms 出现，形成「标题先落、表单跟上」的层次 */
+.login-card { animation-delay: .08s; }
 .tabs { display: flex; margin-bottom: 30rpx; background: #f1f2f5; border-radius: 14rpx; padding: 6rpx; }
 .tab { flex: 1; text-align: center; padding: 18rpx 0; border-radius: 12rpx; font-size: 28rpx; color: #5b6470; }
 .tab.active { background: #ffffff; color: #2d6ef7; font-weight: 600; box-shadow: 0 2rpx 8rpx rgba(0,0,0,0.06); }
