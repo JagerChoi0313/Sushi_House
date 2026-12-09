@@ -1,139 +1,157 @@
 <template>
   <view class="page" :class="{ 'no-anim': noAnim }">
-    <view class="card">
-      <text class="section-title">{{ t('餐前推荐') }}</text>
-      <view class="field">
-        <text class="label">{{ t('单人预算（元）*') }}</text>
-        <input class="input" type="digit" v-model="budget" :placeholder="t('例如 80')" />
-        <!-- 问卷 29 份里 86% 的人均消费落在 ¥50–120，这三档就是照那个结果定的 -->
-        <view class="chips">
-          <text
-            v-for="b in budgetPresets"
-            :key="b.value"
-            class="chip-sm"
-            :class="{ 'chip-sm-on': budget === String(b.value) }"
-            @tap="budget = String(b.value)" aria-role="button"
-          >{{ b.label }}</text>
-        </view>
-      </view>
-      <!-- 健康目标：问卷第 3 题第 21 条要的就是这个（按减重 / 控糖 / 轻食分组给套餐）。
-           库里没有糖分、蛋白质、钠这些字段，只有 18 个标签 + 热量，
-           所以这三档只做「一个默认热量区间 + 一个标签排除集」，界面上必须说清是推断。 -->
-      <view class="field">
-        <text class="label">{{ t('健康目标（可选）') }}</text>
-        <view class="chips">
-          <text
-            v-for="g in goalOptions"
-            :key="g.key"
-            class="chip-sm"
-            :class="{ 'chip-sm-on': goal === g.key }"
-            @tap="pickGoal(g)" aria-role="button"
-          >{{ t(g.label) }}</text>
-        </view>
-        <text class="muted tip" v-if="goalHint">{{ goalHint }}</text>
-      </view>
-      <view class="field">
-        <text class="label">{{ t('热量区间（可选）') }}</text>
-        <view class="range-row">
-          <input class="input range-in" type="digit" v-model="calorieMin" :placeholder="t('下限')" />
-          <text class="range-dash">–</text>
-          <input class="input range-in" type="digit" v-model="calorieMax" :placeholder="t('上限')" />
-          <text class="muted range-unit">kcal</text>
-        </view>
-        <view class="chips">
-          <text
-            v-for="p in calPresets"
-            :key="p.label"
-            class="chip-sm"
-            :class="{ 'chip-sm-on': calorieMin === String(p.min) && calorieMax === String(p.max) }"
-            @tap="pickRange(p)" aria-role="button"
-          >{{ t(p.label) }}</text>
-          <text class="chip-sm" @tap="clearRange" aria-role="button">{{ t('不限') }}</text>
-        </view>
-        <text class="muted tip">
-        {{ t('只填上限也行。下限留空时，系统会拿上限的 80% 作为「至少要吃够」的目标，然后在上限以内尽量往上凑；两框都填就按你填的来。下限填得比上限大时会直接报错，不会偷偷改你的数。') }}
-      </text>
-      </view>
-      <!-- 儿童模式：库里没有辣度和份量字段，能用的只有标签，所以只做保守的两件事 -->
-      <view class="field">
-        <view class="row between" @tap="kidMode = !kidMode" aria-role="button">
-          <text class="label" style="margin-bottom: 0">{{ t('儿童套餐模式') }}</text>
-          <view class="sw" :class="{ 'sw-on': kidMode }"><view class="sw-dot"></view></view>
-        </view>
-        <text class="muted tip">
-          {{ t('开了之后：不选生食与苦味的菜、甜味的菜优先，每样只点一份。孩子的辣度和份量我们没有字段，这两项不做判断。') }}
-        </text>
-      </view>
-      <button class="btn btn-primary" :class="{ 'anim-pulse': loading }" :disabled="loading" @tap="generate">
-        {{ loading ? t('计算中…') : t('生成推荐组合') }}
-      </button>
-      <button class="btn btn-ghost anim-pulse" v-if="loading" style="margin-top: 16rpx" disabled>
-        {{ t('正在算三套…') }}
-      </button>
-      <button v-else class="btn btn-ghost" style="margin-top: 16rpx" @tap="compare">
-        {{ t('一次看三套（省钱 / 均衡 / 吃饱）') }}
-      </button>
-      <text class="muted tip">{{ t('会先排除你的忌口 / 过敏标签，再按喜欢口味排序，尽量贴近预算。') }}</text>
+    <!-- 页头：深蓝细条 + 标题 + 一句话说明。表单卡压在页头上 -->
+    <view class="lk-head">
+      <text class="lk-head-title">{{ t('餐前推荐') }}</text>
+      <text class="lk-head-sub">{{ t('按预算和热量，先算好再点单') }}</text>
     </view>
 
-    <view v-if="error" class="card"><text style="color: #c0392f">{{ error }}</text></view>
-
-    <!-- 三套对比：只在内存里算，点「用这套」才真正落库 -->
-    <view v-if="variants" class="card">
-      <view class="row between">
-        <text class="section-title">{{ t('三套方案') }}</text>
-        <text class="muted" @tap="variants = null" style="padding: 8rpx 12rpx" aria-role="button">{{ t('收起 ✕') }}</text>
-      </view>
-      <text class="muted tip" style="margin-bottom: 12rpx">
-        {{ t('同一个预算和热量区间，三种点法。都还没保存，选一套再生成。') }}
-      </text>
-      <!-- 实测发现：不填热量上限时三套会算出同一个结果，因为三种策略的差别全在「热量目标」上。
-           这里如实提示，并给一个一键补区间的按钮，而不是假装三套不一样。 -->
-      <view v-if="variantSpread === 'same'" class="same-note">
-        <text class="muted same-text">
-          {{ t('这次三套算出来是一样的 —— 三种策略的差别全在「热量目标」上，没填上限时它们就退化成同一种点法。填个区间再比一次就能看出区别。') }}
-        </text>
-        <text class="same-btn" @tap="fillRangeAndCompare" aria-role="button">{{ t('用「正常 500–700」再比') }}</text>
-      </view>
-      <view v-for="v in variants" :key="v.key" class="va-card anim-pop" :class="{ 'va-off': !v.ok }">
-        <view class="row between">
-          <text class="va-title">{{ t(v.label) }}</text>
-          <text v-if="v.ok" class="va-price">¥{{ fmtMoney(v.plan.estimatedPrice) }}</text>
-          <text v-else class="muted">{{ t('不可行') }}</text>
-        </view>
-        <text class="muted va-hint">{{ t(v.hint) }}</text>
-        <template v-if="v.ok">
-          <text class="muted va-meta">
-            ≈{{ v.plan.estimatedCalories }} kcal
-            <text v-if="v.plan.calorieFill != null">{{ t(' · 达到{base}的 {n}%', { base: v.plan.calorieFillBase === 'target' ? t('目标') : t('上限'), n: v.plan.calorieFill }) }}</text>
-            {{ t(' · {n} 道', { n: v.plan.items.length }) }}
-          </text>
-          <view class="va-items">
-            <text v-for="it in v.plan.items" :key="it.dishId" class="va-item">
-              {{ it.quantity > 1 ? it.quantity + '×' + dn(it.name) : dn(it.name) }}
-            </text>
+    <view class="lk-body">
+      <!-- 第 1 组：预算 + 目标 + 热量区间（决定推荐结果的三项） -->
+      <view class="card">
+        <text class="section-title">{{ t('预算与目标') }}</text>
+        <view class="field">
+          <text class="label">{{ t('单人预算（元）*') }}</text>
+          <input class="input" type="digit" v-model="budget" :placeholder="t('例如 80')" />
+          <!-- 问卷 29 份里 86% 的人均消费落在 ¥50–120，这三档就是照那个结果定的 -->
+          <view class="chips">
+            <text
+              v-for="b in budgetPresets"
+              :key="b.value"
+              class="chip-sm"
+              :class="{ 'chip-sm-on': budget === String(b.value) }"
+              @tap="budget = String(b.value)" aria-role="button"
+            >{{ b.label }}</text>
           </view>
+        </view>
+        <!-- 健康目标：问卷第 3 题第 21 条要的就是这个（按减重 / 控糖 / 轻食分组给套餐）。
+             库里没有糖分、蛋白质、钠这些字段，只有 18 个标签 + 热量，
+             所以这三档只做「一个默认热量区间 + 一个标签排除集」，界面上必须说清是推断。 -->
+        <view class="field">
+          <text class="label">{{ t('健康目标（可选）') }}</text>
+          <view class="chips">
+            <text
+              v-for="g in goalOptions"
+              :key="g.key"
+              class="chip-sm"
+              :class="{ 'chip-sm-on': goal === g.key }"
+              @tap="pickGoal(g)" aria-role="button"
+            >{{ t(g.label) }}</text>
+          </view>
+          <text class="soft tip" v-if="goalHint">{{ goalHint }}</text>
+        </view>
+        <view class="field field-last">
+          <text class="label">{{ t('热量区间（可选）') }}</text>
+          <view class="range-row">
+            <input class="input range-in" type="digit" v-model="calorieMin" :placeholder="t('下限')" />
+            <text class="range-dash">–</text>
+            <input class="input range-in" type="digit" v-model="calorieMax" :placeholder="t('上限')" />
+            <text class="muted range-unit">kcal</text>
+          </view>
+          <view class="chips">
+            <text
+              v-for="p in calPresets"
+              :key="p.label"
+              class="chip-sm"
+              :class="{ 'chip-sm-on': calorieMin === String(p.min) && calorieMax === String(p.max) }"
+              @tap="pickRange(p)" aria-role="button"
+            >{{ t(p.label) }}</text>
+            <text class="chip-sm" @tap="clearRange" aria-role="button">{{ t('不限') }}</text>
+          </view>
+          <!-- 长说明默认收起：这一段有 80 多个字，摊开会把这张卡撑到半屏 -->
+          <view class="row between tip-head" @tap="showCalTip = !showCalTip" aria-role="button">
+            <text class="muted">{{ t('热量区间怎么填？') }}</text>
+            <text class="fold-arrow" :class="{ up: showCalTip }">⌄</text>
+          </view>
+          <text class="soft tip" v-if="showCalTip">
+            {{ t('只填上限也行。下限留空时，系统会拿上限的 80% 作为「至少要吃够」的目标，然后在上限以内尽量往上凑；两框都填就按你填的来。下限填得比上限大时会直接报错，不会偷偷改你的数。') }}
+          </text>
+        </view>
+      </view>
+
+      <!-- 第 2 组：儿童模式 + 两个动作按钮。主按钮大、次按钮小，主次一眼分清 -->
+      <view class="card">
+        <view class="row between" @tap="kidMode = !kidMode" aria-role="button">
+          <view class="flex1">
+            <text class="label" style="margin-bottom: 0">{{ t('儿童套餐模式') }}</text>
+            <text class="cell-note">{{ t('不选生食与苦味，甜味优先，每样一份') }}</text>
+          </view>
+          <view class="sw" :class="{ 'sw-on': kidMode }"><view class="sw-dot"></view></view>
+        </view>
+        <text class="soft tip" style="margin-top: 16rpx">
+          {{ t('开了之后：不选生食与苦味的菜、甜味的菜优先，每样只点一份。孩子的辣度和份量我们没有字段，这两项不做判断。') }}
+        </text>
+
+        <button class="btn btn-primary btn-lg" :class="{ 'anim-pulse': loading }" :disabled="loading" @tap="generate">
+          {{ loading ? t('计算中…') : t('生成推荐组合') }}
+        </button>
+        <view v-if="loading" class="btn btn-ghost btn-sm-block anim-pulse" aria-role="button">
+          {{ t('正在算三套…') }}
+        </view>
+        <view v-else class="btn btn-ghost btn-sm-block" @tap="compare" aria-role="button">
+          {{ t('一次看三套（省钱 / 均衡 / 吃饱）') }}
+        </view>
+        <text class="muted tip tip-center">{{ t('会先排除你的忌口 / 过敏标签，再按喜欢口味排序，尽量贴近预算。') }}</text>
+      </view>
+
+      <view v-if="error" class="card err-card"><text class="err-txt">{{ error }}</text></view>
+
+      <!-- 三套对比：只在内存里算，点「用这套」才真正落库 -->
+      <view v-if="variants" class="card">
+        <view class="row between">
+          <text class="section-title">{{ t('三套方案') }}</text>
+          <text class="muted" @tap="variants = null" style="padding: 8rpx 12rpx" aria-role="button">{{ t('收起 ✕') }}</text>
+        </view>
+        <text class="muted tip" style="margin-bottom: 12rpx">
+          {{ t('同一个预算和热量区间，三种点法。都还没保存，选一套再生成。') }}
+        </text>
+        <!-- 实测发现：不填热量上限时三套会算出同一个结果，因为三种策略的差别全在「热量目标」上。
+             这里如实提示，并给一个一键补区间的按钮，而不是假装三套不一样。 -->
+        <view v-if="variantSpread === 'same'" class="same-note">
+          <text class="muted same-text">
+            {{ t('这次三套算出来是一样的 —— 三种策略的差别全在「热量目标」上，没填上限时它们就退化成同一种点法。填个区间再比一次就能看出区别。') }}
+          </text>
+          <text class="same-btn" @tap="fillRangeAndCompare" aria-role="button">{{ t('用「正常 500–700」再比') }}</text>
+        </view>
+        <view v-for="v in variants" :key="v.key" class="va-card anim-pop" :class="{ 'va-off': !v.ok }">
+          <view class="row between">
+            <text class="va-title">{{ t(v.label) }}</text>
+            <text v-if="v.ok" class="va-price"><text class="price-unit">¥</text>{{ fmtMoney(v.plan.estimatedPrice) }}</text>
+            <text v-else class="muted">{{ t('不可行') }}</text>
+          </view>
+          <text class="muted va-hint">{{ t(v.hint) }}</text>
+          <template v-if="v.ok">
+            <text class="muted va-meta">
+              ≈{{ v.plan.estimatedCalories }} kcal
+              <text v-if="v.plan.calorieFill != null">{{ t(' · 达到{base}的 {n}%', { base: v.plan.calorieFillBase === 'target' ? t('目标') : t('上限'), n: v.plan.calorieFill }) }}</text>
+              {{ t(' · {n} 道', { n: v.plan.items.length }) }}
+            </text>
+            <view class="va-items">
+              <text v-for="it in v.plan.items" :key="it.dishId" class="va-item">
+                {{ it.quantity > 1 ? it.quantity + '×' + dn(it.name) : dn(it.name) }}
+              </text>
+            </view>
           <button class="btn btn-ghost va-btn" @tap="useVariant(v)">{{ t('用这套') }}</button>
         </template>
         <text v-else class="muted va-meta">{{ t(v.error) }}</text>
       </view>
-    </view>
+      </view>
 
-    <view v-if="plan" class="card anim-card">
-      <view class="row between">
-        <text class="section-title">{{ t('推荐结果') }}</text>
-        <text class="muted">{{ t('剩余预算 ¥{x}', { x: fmtMoney(plan.remaining) }) }}</text>
-      </view>
-      <view class="totals">
-        <view class="total">
-          <text class="total-num">¥{{ fmtMoney(plan.estimatedPrice) }}</text>
-          <text class="muted">{{ t('预计总价') }}</text>
+      <view v-if="plan" class="card anim-card">
+        <view class="row between">
+          <text class="section-title">{{ t('推荐结果') }}</text>
+          <text class="muted">{{ t('剩余预算 ¥{x}', { x: fmtMoney(plan.remaining) }) }}</text>
         </view>
-        <view class="total">
-          <text class="total-num">≈{{ plan.estimatedCalories }}</text>
-          <text class="muted">{{ t('预计热量 kcal') }}</text>
+        <view class="totals">
+          <view class="total">
+            <text class="total-num price"><text class="price-unit">¥</text>{{ fmtMoney(plan.estimatedPrice) }}</text>
+            <text class="muted">{{ t('预计总价') }}</text>
+          </view>
+          <view class="total">
+            <text class="total-num">≈{{ plan.estimatedCalories }}</text>
+            <text class="muted">{{ t('预计热量 kcal') }}</text>
+          </view>
         </view>
-      </view>
       <!-- 达标率：以前填了上限也常常只凑到两三成，这行直接把它摊开给用户看 -->
       <view v-if="plan.calorieLimit" class="fill">
         <view class="fill-bar">
@@ -212,6 +230,7 @@
           <text class="clear-all-link" @tap="clearAllHistory" aria-role="button">{{ t('清空历史计划（{n} 条）', { n: historyTotal }) }}</text>
         </view>
       </view>
+      </view>
     </view>
   </view>
 </template>
@@ -246,6 +265,8 @@ const budget = ref('80')
 const calorieMin = ref('')
 const calorieMax = ref('')
 const kidMode = ref(false)
+// 热量区间的长说明默认收起：80 多个字摊开会把这张卡撑到半屏
+const showCalTip = ref(false)
 
 // 预算快捷档：2026-11-13 的问卷（29 份）里人均消费是 ¥50–79 占 51.72%、
 // ¥80–120 占 34.48%、Over ¥120 占 13.79%，Below ¥50 一个人都没有。
@@ -512,33 +533,48 @@ onShareTimeline(() => ({
 </script>
 
 <style scoped>
-.field { margin-bottom: 24rpx; }
-.label { display: block; font-size: 24rpx; color: #55607a; margin-bottom: 10rpx; }
-.tip { display: block; margin-top: 18rpx; line-height: 1.6; }
+.field { margin-bottom: 26rpx; }
+.field-last { margin-bottom: 0; }
+.label { display: block; font-size: 26rpx; font-weight: 600; color: #14213d; margin-bottom: 12rpx; }
+.tip { display: block; margin-top: 16rpx; line-height: 1.6; }
+.tip-center { text-align: center; }
+/* 折叠说明的入口行 */
+.tip-head { margin-top: 18rpx; }
+.fold-arrow { font-size: 30rpx; line-height: 1; color: #a9b2c6; transition: transform 0.2s ease; }
+.fold-arrow.up { transform: rotate(180deg); }
+.cell-note { display: block; margin-top: 6rpx; font-size: 24rpx; color: #6b7488; line-height: 1.5; }
+
+/* 主按钮放大、次按钮缩小：原来两个一样大，看不出哪个是主操作 */
+.btn-lg { height: 96rpx; font-size: 30rpx; margin-top: 28rpx; }
+.btn-sm-block { height: 72rpx; font-size: 26rpx; margin-top: 16rpx; }
+
+.err-card { background: #fdf2f2; border: 2rpx solid #f5c4c4; }
+.err-txt { color: #a8443f; font-size: 26rpx; line-height: 1.6; }
+
 .totals { display: flex; margin: 8rpx 0 16rpx; }
-.total { flex: 1; text-align: center; background: #f4f6fa; border-radius: 16rpx; padding: 20rpx; margin-right: 16rpx; }
+.total { flex: 1; text-align: center; background: #f4f6fa; border-radius: 20rpx; padding: 24rpx 20rpx; margin-right: 16rpx; }
 .total:last-child { margin-right: 0; }
-.total-num { display: block; font-size: 40rpx; font-weight: 700; color: #1b3fa0; }
-.item-row { display: flex; align-items: center; padding: 18rpx 0; border-bottom: 1rpx solid #eef1f7; }
+.total-num { display: block; font-size: 40rpx; font-weight: 800; color: #14213d; }
+.item-row { display: flex; align-items: center; padding: 20rpx 0; border-bottom: 1rpx solid #f1f3f8; }
 .item-row:last-child { border-bottom: none; }
 .item-row-img { padding: 20rpx 0; }
-.item-thumb { width: 132rpx; height: 132rpx; border-radius: 16rpx; margin-right: 20rpx; flex-shrink: 0; background: #eef1f7; }
-.item-thumb-empty { display: flex; align-items: center; justify-content: center; border: 1rpx dashed #dfe3e8; }
+.item-thumb { width: 132rpx; height: 132rpx; border-radius: 20rpx; margin-right: 20rpx; flex-shrink: 0; background: #eef1f7; }
+.item-thumb-empty { display: flex; align-items: center; justify-content: center; border: 1rpx dashed #d6dbe6; }
 .item-thumb-txt { font-size: 20rpx; }
-.img-toggle { display: flex; align-items: center; justify-content: center; margin-top: 20rpx; padding: 16rpx 0; border-top: 1rpx solid #eef1f7; }
-.img-toggle-txt { font-size: 25rpx; color: #1b3fa0; }
+.img-toggle { display: flex; align-items: center; justify-content: center; margin-top: 20rpx; padding: 18rpx 0; border-top: 1rpx solid #f1f3f8; }
+.img-toggle-txt { font-size: 25rpx; color: #1b3fa0; font-weight: 600; }
 .img-toggle-arrow { margin-left: 10rpx; font-size: 26rpx; color: #1b3fa0; line-height: 1; transition: transform 0.18s ease; }
 .img-toggle-arrow.up { transform: rotate(180deg); }
-.price { color: #1b3fa0; font-weight: 600; }
-.clear-link { color: #1b3fa0; font-size: 24rpx; }
-.del-link { font-size: 24rpx; color: #c0392f; padding: 8rpx 0 8rpx 20rpx; }
-.clear-all { margin-top: 20rpx; padding-top: 20rpx; border-top: 1rpx solid #eef1f7; }
+.price { color: #d9363e; font-weight: 700; }
+.clear-link { color: #1b3fa0; font-size: 24rpx; font-weight: 600; }
+.del-link { font-size: 24rpx; color: #a8443f; padding: 8rpx 0 8rpx 20rpx; }
+.clear-all { margin-top: 20rpx; padding-top: 20rpx; border-top: 1rpx solid #f1f3f8; }
 .clear-hint { display: block; font-size: 23rpx; color: #6b7488; line-height: 1.6; }
-.clear-all-link { display: block; margin-top: 12rpx; font-size: 24rpx; color: #c0392f; }
+.clear-all-link { display: block; margin-top: 12rpx; font-size: 24rpx; color: #a8443f; }
 .h-title { display: block; font-size: 27rpx; font-weight: 600; }
 .h-sub { display: block; margin-top: 6rpx; }
 .load-more { text-align: center; padding: 16rpx 0 8rpx; }
-.more-link { color: #1b3fa0; font-size: 26rpx; }
+.more-link { color: #1b3fa0; font-size: 26rpx; font-weight: 600; }
 .hist-folded { display: block; margin-top: 6rpx; font-size: 23rpx; }
 .hist-head-right { align-items: center; }
 .hist-arrow { margin-left: 18rpx; font-size: 28rpx; color: #9aa2b4; }
@@ -552,51 +588,52 @@ onShareTimeline(() => ({
 /* 区间快捷选择 */
 .chips { display: flex; flex-wrap: wrap; margin-top: 16rpx; }
 .chip-sm {
-  font-size: 23rpx; color: #55607a; background: #eef1f7;
-  border-radius: 999rpx; padding: 8rpx 20rpx; margin: 0 12rpx 12rpx 0;
+  font-size: 24rpx; color: #55607a; background: #eef1f7;
+  border-radius: 999rpx; padding: 10rpx 22rpx; margin: 0 12rpx 12rpx 0;
 }
-.chip-sm-on { background: #eef2fb; color: #1b3fa0; font-weight: 600; }
+.chip-sm-on { background: linear-gradient(135deg, #2448b0, #12286b); color: #fff; font-weight: 600; box-shadow: 0 4rpx 12rpx rgba(27, 63, 160, 0.24); }
 
 /* 热量达标率 */
 .fill { margin: 4rpx 0 18rpx; }
-.fill-bar { height: 12rpx; background: #eef1f7; border-radius: 999rpx; overflow: hidden; }
-.fill-in { height: 100%; background: #1b3fa0; border-radius: 999rpx; transition: width .3s ease; }
+.fill-bar { height: 14rpx; background: #eef1f7; border-radius: 999rpx; overflow: hidden; }
+.fill-in { height: 100%; background: linear-gradient(90deg, #f2c14e, #1b3fa0); border-radius: 999rpx; transition: width .3s ease; }
 .fill-text { display: block; margin-top: 12rpx; font-size: 23rpx; }
 .fill-warn { display: block; margin-top: 8rpx; font-size: 23rpx; color: #8a5228; }
 
 /* 三套方案对比 */
 .va-card {
-  border: 1rpx solid #e6e2d8; border-radius: 16rpx;
-  padding: 20rpx; margin-bottom: 16rpx;
+  border: 2rpx solid #e1e5ee; border-radius: 24rpx;
+  padding: 24rpx; margin-bottom: 16rpx; background: #ffffff;
 }
+.va-card:first-child { border-color: #f0d49a; background: #fffdf7; }
 /* 三套算出同一个结果时的提示（不填热量上限就会这样） */
 .same-note {
-  background: #fdf6ec; border: 1rpx solid #f0dcc0; border-radius: 12rpx;
-  padding: 16rpx 18rpx; margin-bottom: 14rpx;
+  background: #fdf6ec; border: 2rpx solid #f0dcc0; border-radius: 20rpx;
+  padding: 18rpx 20rpx; margin-bottom: 16rpx;
 }
 .same-text { display: block; font-size: 23rpx; line-height: 1.55; color: #8a6a3b; }
 .same-btn {
-  display: inline-block; margin-top: 10rpx; font-size: 23rpx;
-  color: #1b3fa0; text-decoration: underline;
+  display: inline-block; margin-top: 12rpx; font-size: 24rpx; font-weight: 600;
+  color: #1b3fa0;
 }
 .va-off { opacity: .55; }
-.va-title { font-weight: 600; font-size: 30rpx; }
-.va-price { font-weight: 600; font-size: 30rpx; color: #1b3fa0; }
+.va-title { font-weight: 700; font-size: 30rpx; color: #14213d; }
+.va-price { font-weight: 800; font-size: 32rpx; color: #d9363e; }
 .va-hint { display: block; font-size: 23rpx; margin-top: 4rpx; }
 .va-meta { display: block; font-size: 23rpx; margin-top: 10rpx; }
 .va-items { display: flex; flex-wrap: wrap; margin-top: 6rpx; }
 .va-item {
-  font-size: 23rpx; color: #454b54; background: #f5f3ec;
-  border-radius: 8rpx; padding: 4rpx 14rpx; margin: 6rpx 10rpx 0 0;
+  font-size: 23rpx; color: #55607a; background: #f4f6fa;
+  border-radius: 999rpx; padding: 6rpx 16rpx; margin: 8rpx 10rpx 0 0;
 }
 .va-btn { margin-top: 18rpx; }
 
 /* 结果卡上的健康目标说明：把「按什么排的」摊开，而不是让用户以为这是营养学判定 */
 .goal-box {
-  background: #f4f6fa; border: 1rpx solid #e6e4dd; border-radius: 12rpx;
-  padding: 16rpx 18rpx; margin-top: 20rpx;
+  background: #f4f6fa; border-radius: 20rpx;
+  padding: 18rpx 22rpx; margin-top: 20rpx;
 }
-.goal-title { display: block; font-size: 25rpx; font-weight: 600; color: #2f333a; }
+.goal-title { display: block; font-size: 25rpx; font-weight: 700; color: #14213d; }
 .goal-note { display: block; font-size: 24rpx; line-height: 1.55; margin-top: 6rpx; }
 .goal-warn { display: block; font-size: 24rpx; line-height: 1.55; margin-top: 8rpx; color: #8a5228; }
 
@@ -604,12 +641,14 @@ onShareTimeline(() => ({
 .sw {
   width: 92rpx; height: 52rpx; border-radius: 999rpx;
   background: #d6dbe6; position: relative; transition: background .2s ease;
+  flex-shrink: 0; margin-left: 20rpx;
 }
 .sw-on { background: #1b3fa0; }
 .sw-dot {
   position: absolute; top: 4rpx; left: 4rpx;
   width: 44rpx; height: 44rpx; border-radius: 50%;
   background: #fff; transition: transform .2s ease;
+  box-shadow: 0 2rpx 6rpx rgba(18, 40, 107, 0.18);
 }
 .sw-on .sw-dot { transform: translateX(40rpx); }
 </style>

@@ -1,19 +1,29 @@
 <template>
   <view class="page" :class="{ 'no-anim': noAnim }">
-    <view class="card anim-card">
+    <!-- 页头：管理后台是「别的页面不会来」的地方，深蓝条 + 金色「＋ 新增」把主操作提到最上面 -->
+    <view class="lk-head">
       <view class="row between">
-        <text class="section-title">{{ t('菜品管理（{n}）', { n: dishes.length }) }}</text>
-        <view class="btn btn-sm btn-primary" @tap="openForm()" aria-role="button">{{ t('＋ 新增') }}</view>
+        <text class="lk-head-title">{{ t('管理后台') }}</text>
+        <view class="head-add" @tap="openForm()" aria-role="button">{{ t('＋ 新增') }}</view>
       </view>
+      <text class="lk-head-sub">{{ t('菜品管理（{n}）', { n: dishes.length }) }}</text>
+    </view>
+
+    <view class="lk-body">
+    <view class="card anim-card">
       <view class="anim-list">
         <view v-for="d in dishes" :key="d.id" class="admin-row">
           <image v-if="d.image" :src="BASE_URL + d.image" mode="aspectFill" class="dish-thumb" />
-          <view class="flex1">
-            <text class="dish-name">{{ d.name }}</text>
-            <text class="muted row-sub">¥{{ d.price }} · {{ d.calories != null ? d.calories + ' kcal' : t('热量未录入') }} · {{ t(STATUS_LABEL[d.status]) }}</text>
+          <view v-else class="dish-thumb dish-thumb-none"><text class="dish-thumb-txt">🍣</text></view>
+          <view class="flex1 admin-main">
+            <view class="row admin-title-row">
+              <text class="dish-name">{{ d.name }}</text>
+              <text :class="['st-pill', 'st-' + d.status]">{{ t(STATUS_LABEL[d.status]) }}</text>
+            </view>
+            <text class="muted row-sub">¥{{ d.price }} · {{ d.calories != null ? d.calories + ' kcal' : t('热量未录入') }}</text>
           </view>
-          <text class="link" @tap="openForm(d)" aria-role="button">{{ t('编辑') }}</text>
-          <text class="link danger" @tap="removeDish(d)" aria-role="button">{{ t('删除') }}</text>
+          <view class="row-btn" @tap="openForm(d)" aria-role="button">{{ t('编辑') }}</view>
+          <view class="row-btn row-btn-danger" @tap="removeDish(d)" aria-role="button">{{ t('删除') }}</view>
         </view>
       </view>
     </view>
@@ -22,11 +32,11 @@
       <text class="section-title">{{ t('分类 / 标签') }}</text>
       <view class="row">
         <input class="input flex1" v-model="newCategory" :placeholder="t('新分类名')" />
-        <view class="btn btn-sm btn-primary" style="margin-left: 12rpx" @tap="addCategory" aria-role="button">{{ t('添加') }}</view>
+        <view class="btn btn-sm btn-primary add-btn" @tap="addCategory" aria-role="button">{{ t('添加') }}</view>
       </view>
-      <view class="row" style="margin-top: 12rpx">
+      <view class="row add-row">
         <input class="input flex1" v-model="newTag" :placeholder="t('新标签名（食材/口味）')" />
-        <view class="btn btn-sm btn-primary" style="margin-left: 12rpx" @tap="addTag" aria-role="button">{{ t('添加') }}</view>
+        <view class="btn btn-sm btn-primary add-btn" @tap="addTag" aria-role="button">{{ t('添加') }}</view>
       </view>
     </view>
 
@@ -35,33 +45,38 @@
       <view class="row">
         <input class="input flex1" v-model="badgeName" :placeholder="t('勋章名称，如 天妇罗达人')" />
       </view>
-      <view class="row" style="margin-top: 12rpx">
-        <picker :range="tagNames" @change="onBadgeTagChange">
-          <view class="input" style="margin-right: 12rpx">{{ t('目标：{n}', { n: badgeTagName }) }}</view>
+      <view class="row add-row">
+        <picker :range="tagNames" @change="onBadgeTagChange" style="flex: 1; margin-right: 12rpx">
+          <view class="input picker-in">{{ t('目标：{n}', { n: badgeTagName }) }}</view>
         </picker>
-        <input class="input" style="width: 160rpx" type="number" v-model="badgeCount" :placeholder="t('次数')" />
-        <view class="btn btn-sm btn-primary" style="margin-left: 12rpx" @tap="addBadgeRule" aria-role="button">{{ t('添加') }}</view>
+        <input class="input count-in" type="number" v-model="badgeCount" :placeholder="t('次数')" />
+        <view class="btn btn-sm btn-primary add-btn" @tap="addBadgeRule" aria-role="button">{{ t('添加') }}</view>
       </view>
       <view class="divider"></view>
       <view class="anim-list">
-        <view v-for="b in badgeRules" :key="b.id" class="admin-row">
-          <view class="flex1">
+        <view v-for="b in badgeRules" :key="b.id" class="admin-row badge-row">
+          <view class="flex1 admin-main">
             <text class="dish-name">{{ badgeLabel(b.name) }}</text>
             <text class="muted row-sub">{{ b.type === 'unlock' ? t('首尝解锁') : t('累计') + ' · ' + t('需要 {n} 次', { n: b.required_count }) }}</text>
+            <text class="muted badge-desc">{{ badgeDesc(b.description) }}</text>
           </view>
-          <text class="muted">{{ badgeDesc(b.description) }}</text>
         </view>
       </view>
+    </view>
     </view>
 
     <view v-if="showForm" class="mask" @tap="showForm = false" aria-role="button">
       <view class="sheet anim-pop" @tap.stop aria-role="button">
-        <text class="title">{{ form.id ? t('编辑菜品') : t('新增菜品') }}</text>
+        <view class="sheet-grip"></view>
+        <view class="row between sheet-head">
+          <text class="title">{{ form.id ? t('编辑菜品') : t('新增菜品') }}</text>
+          <view class="sheet-close" @tap="showForm = false" aria-role="button">✕</view>
+        </view>
         <view class="field"><text class="label">{{ t('菜名') }}</text><input class="input" v-model="form.name" /></view>
         <view class="field">
           <text class="label">{{ t('分类') }}</text>
           <picker :range="categoryNames" @change="onCategoryChange">
-            <view class="input">{{ categoryName(form.categoryId) }}</view>
+            <view class="input picker-in">{{ categoryName(form.categoryId) }}</view>
           </picker>
         </view>
         <view class="row">
@@ -77,7 +92,7 @@
         <view class="field">
           <text class="label">{{ t('状态') }}</text>
           <picker :range="statusLabels" @change="onStatusChange">
-            <view class="input">{{ t(STATUS_LABEL[form.status]) }}</view>
+            <view class="input picker-in">{{ t(STATUS_LABEL[form.status]) }}</view>
           </picker>
         </view>
         <view class="field" v-if="form.status === 'pending'">
@@ -95,9 +110,9 @@
             >{{ tagLabel(t.name) }}</text>
           </view>
         </view>
-        <view class="row" style="margin-top: 20rpx">
-          <view class="btn btn-ghost" style="flex: 1; margin-right: 16rpx" @tap="showForm = false" aria-role="button">{{ t('取消') }}</view>
-          <view class="btn btn-primary" style="flex: 1" @tap="submitForm" aria-role="button">{{ t('保存') }}</view>
+        <view class="row sheet-actions">
+          <view class="btn btn-ghost sheet-secondary" @tap="showForm = false" aria-role="button">{{ t('取消') }}</view>
+          <view class="btn btn-primary sheet-primary" @tap="submitForm" aria-role="button">{{ t('保存') }}</view>
         </view>
       </view>
     </view>
@@ -302,16 +317,106 @@ onShareTimeline(() => ({
 </script>
 
 <style scoped>
-.admin-row { display: flex; align-items: center; padding: 18rpx 0; border-bottom: 1rpx solid #eef1f7; }
+/* 页头里的「＋ 新增」：金色胶囊，深蓝底上最显眼的一个动作 */
+.head-add {
+  font-size: 26rpx;
+  font-weight: 700;
+  color: #4a3208;
+  background: linear-gradient(135deg, #f7d58b, #e0a93b);
+  border-radius: 999rpx;
+  padding: 10rpx 28rpx;
+  box-shadow: 0 6rpx 16rpx rgba(18, 40, 107, 0.28);
+  flex-shrink: 0;
+}
+
+.admin-row { display: flex; align-items: center; padding: 22rpx 0; border-bottom: 1rpx solid #f1f3f8; }
 .admin-row:last-child { border-bottom: none; }
-.dish-thumb { width: 96rpx; height: 96rpx; border-radius: 12rpx; margin-right: 20rpx; flex-shrink: 0; background: #eef1f7; }
-.dish-name { font-size: 28rpx; font-weight: 600; }
-.row-sub { display: block; margin-top: 4rpx; }
-.link { color: #1b3fa0; font-size: 26rpx; margin-left: 20rpx; }
-.danger { color: #c0392f; }
-.field { margin-bottom: 20rpx; }
-.label { display: block; font-size: 24rpx; color: #55607a; margin-bottom: 10rpx; }
-.tag-on { background: #1b3fa0; color: #fff; }
-.mask { position: fixed; left: 0; top: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.4); display: flex; align-items: flex-end; z-index: 99; }
-.sheet { width: 100%; background: #fff; border-radius: 28rpx 28rpx 0 0; padding: 32rpx 32rpx calc(32rpx + env(safe-area-inset-bottom)); box-sizing: border-box; max-height: 90vh; overflow-y: auto; }
+.admin-main { min-width: 0; }
+.dish-thumb { width: 104rpx; height: 104rpx; border-radius: 18rpx; margin-right: 20rpx; flex-shrink: 0; background: #f4f6fa; }
+.dish-thumb-none { display: flex; align-items: center; justify-content: center; }
+.dish-thumb-txt { font-size: 44rpx; }
+.admin-title-row { align-items: center; }
+/* 菜名：最多两行，第三行省略。原来的单行 ellipsis 会把「三文鱼寿」后面截掉 */
+.dish-name {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #14213d;
+  flex: 1;
+  min-width: 0;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.row-sub { display: block; margin-top: 6rpx; }
+/* 状态单独做成胶囊：原来和价格挤在一行，被两个按钮一压就折行 */
+.st-pill {
+  flex-shrink: 0;
+  font-size: 22rpx;
+  border-radius: 999rpx;
+  padding: 2rpx 14rpx;
+  margin-left: 12rpx;
+}
+.st-on_sale { background: #eaf7ee; color: #1f7a33; }
+.st-pending { background: #fff4e6; color: #b4460a; }
+.st-off_sale { background: #eef1f7; color: #6b7488; }
+
+/* 行内动作：描边小按钮。原来两个蓝色/红色文字链接紧挨着，一眼分不清哪个危险。
+   宽度写死，避免 H5 里 <view> 默认 block 把整行撑满 */
+.row-btn {
+  flex-shrink: 0;
+  width: 96rpx;
+  text-align: center;
+  font-size: 24rpx;
+  color: #1b3fa0;
+  border: 2rpx solid #c3d0f2;
+  background: #f4f7fd;
+  border-radius: 999rpx;
+  padding: 8rpx 0;
+  margin-left: 10rpx;
+}
+.row-btn-danger { color: #a8443f; border-color: #f0c9c9; background: #fdf6f6; }
+
+.badge-row { align-items: flex-start; }
+.badge-desc { display: block; margin-top: 8rpx; font-size: 23rpx; line-height: 1.6; }
+
+.field { margin-bottom: 24rpx; }
+.field:last-child { margin-bottom: 0; }
+.label { display: block; font-size: 26rpx; font-weight: 600; color: #14213d; margin-bottom: 12rpx; }
+.add-row { margin-top: 16rpx; }
+.add-btn { margin-left: 12rpx; flex-shrink: 0; }
+.count-in { width: 160rpx; flex-shrink: 0; text-align: center; }
+/* picker 伪装成输入框：补上右侧箭头，不然看不出能点 */
+.picker-in { position: relative; }
+.picker-in::after {
+  content: '▾';
+  position: absolute; right: 24rpx; top: 50%;
+  transform: translateY(-50%);
+  font-size: 24rpx; color: #9aa2b4;
+}
+
+.tags { display: flex; flex-wrap: wrap; }
+.tags > .tag { margin: 0 12rpx 12rpx 0; }
+.tag-on { background: linear-gradient(135deg, #2448b0, #12286b); color: #fff; font-weight: 600; box-shadow: 0 4rpx 12rpx rgba(27, 63, 160, 0.22); }
+
+.mask {
+  position: fixed; left: 0; top: 0; right: 0; bottom: 0;
+  background: rgba(10, 16, 34, 0.5); display: flex; align-items: flex-end; z-index: 99;
+}
+.sheet {
+  width: 100%; background: #fff; border-radius: 32rpx 32rpx 0 0;
+  padding: 20rpx 32rpx calc(32rpx + env(safe-area-inset-bottom));
+  box-sizing: border-box; max-height: 88vh; overflow-y: auto;
+}
+.sheet-grip { width: 72rpx; height: 8rpx; border-radius: 999rpx; background: #d6dbe6; margin: 0 auto 20rpx; }
+.sheet-head { margin-bottom: 24rpx; }
+.sheet-close {
+  width: 56rpx; height: 56rpx; border-radius: 50%; background: #f4f6fa;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 26rpx; color: #6b7488; flex-shrink: 0;
+}
+.sheet-actions { margin-top: 28rpx; }
+.sheet-secondary { flex: 1; margin-right: 16rpx; }
+.sheet-primary { flex: 2; }
 </style>

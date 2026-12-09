@@ -1,89 +1,104 @@
 <template>
   <view class="page" :class="{ 'no-anim': noAnim }">
-    <!-- 顶部搜索 -->
-    <view class="card search-card anim-card">
-      <view class="row">
-        <input
-          class="input flex1"
-          v-model="search"
-          :placeholder="t('搜菜名 / 食材，如 三文鱼、tuna、鮭魚')"
-          confirm-type="search"
-          @confirm="reload"
-        />
-        <view class="btn btn-sm btn-primary search-btn" @tap="reload" aria-role="button">{{ t('搜索') }}</view>
-        <!-- 语言开关：原来只有首页有，用户在菜单页想切语言找不到入口 -->
-        <lang-switch />
-      </view>
-      <view class="row between stats">
-        <text class="muted">{{ scopeText }}</text>
-        <text v-if="search" class="clear-link" @tap="clearSearch" aria-role="button">{{ t('清除') }}</text>
-      </view>
+    <!-- 页头：深蓝细条 + 标题 + 当前范围。搜索卡压在页头上，露出浮起层次 -->
+    <view class="lk-head">
+      <text class="lk-head-title">{{ t('七地区世界菜单') }}</text>
+      <text class="lk-head-sub">{{ scopeText }}</text>
     </view>
 
-    <!-- 地区切换 -->
-    <scroll-view scroll-x class="chips" :show-scrollbar="false">
-      <view :class="['chip', region === 'ALL' ? 'active' : '']" @tap="setRegion('ALL')" aria-role="button">
-        {{ t('全部 {n}', { n: total }) }}
-      </view>
-      <view
-        v-for="r in regions"
-        :key="r.code"
-        :class="['chip', region === r.code ? 'active' : '']"
-        @tap="setRegion(r.code)" aria-role="button"
-      >{{ regionLabel(r.code, r.name) }} {{ r.count }}</view>
-    </scroll-view>
-
-    <!-- 分类 -->
-    <scroll-view scroll-x class="chips" :show-scrollbar="false">
-      <view :class="['chip', 'chip-sm', category === '' ? 'active' : '']" @tap="setCategory('')" aria-role="button">{{ t('全部分类') }}</view>
-      <view
-        v-for="c in categories"
-        :key="c.name"
-        :class="['chip', 'chip-sm', category === c.name ? 'active' : '']"
-        @tap="setCategory(c.name)" aria-role="button"
-      >{{ c.label || catLabel(c.name) }} {{ c.count }}</view>
-    </scroll-view>
-
-    <view v-if="loading" class="empty">{{ t('加载中…') }}</view>
-    <view v-else-if="!dishes.length" class="empty">{{ t('没有找到菜品') }}</view>
-
-    <!-- 菜品网格：.grid 本身就是 flex 布局，直接叠 .anim-list（它的 > view 阶梯延迟照常生效） -->
-    <view v-else class="grid anim-list">
-      <view v-for="d in dishes" :key="d.id" class="dish" @tap="openDish(d)" aria-role="button">
-        <view class="thumb-box">
-          <image v-if="d.image" :src="BASE_URL + d.image" mode="aspectFill" class="thumb" lazy-load />
-          <view v-else class="thumb thumb-none">
-            <text class="thumb-none-txt">{{ regionLabel(d.region_code, d.region) }}</text>
-            <text class="thumb-none-sub">{{ t('无单品图') }}</text>
-          </view>
-          <view class="region-badge">{{ regionLabel(d.region_code, d.region) }}</view>
+    <view class="lk-body">
+      <!-- 顶部搜索 -->
+      <view class="card search-card anim-card">
+        <view class="row">
+          <input
+            class="input flex1"
+            v-model="search"
+            :placeholder="t('搜菜名 / 食材，如 三文鱼、tuna、鮭魚')"
+            confirm-type="search"
+            @confirm="reload"
+          />
+          <view class="btn btn-sm btn-primary search-btn" @tap="reload" aria-role="button">{{ t('搜索') }}</view>
+          <!-- 语言开关：原来只有首页有，用户在菜单页想切语言找不到入口 -->
+          <lang-switch />
         </view>
-        <view class="dish-body">
-          <text class="dish-name">{{ dnWorld(d).main }}</text>
-          <text v-if="dnWorld(d).sub" class="dish-zh">{{ dnWorld(d).sub }}</text>
-          <view class="row between dish-foot">
-            <text class="price">{{ d.price_display }}</text>
-            <text class="cny">≈¥{{ d.price_cny }}</text>
-          </view>
-          <text class="cat-txt">{{ catLabel(d.category) }}</text>
+        <view v-if="search" class="row between stats">
+          <text class="muted">{{ t('搜索：{q}', { q: search }) }}</text>
+          <text class="clear-link" @tap="clearSearch" aria-role="button">{{ t('清除') }}</text>
         </view>
       </view>
-    </view>
 
-    <!-- 分页加载 -->
-    <view v-if="dishes.length" class="load-more">
-      <text v-if="loadingMore" class="muted">{{ t('加载中…') }}</text>
-      <text v-else-if="hasMore" class="more-link" @tap="loadMore" aria-role="button">{{ t('加载更多（{a}/{b}）', { a: dishes.length, b: matched }) }}</text>
-      <text v-else class="muted">{{ t('已全部加载 {n} 道', { n: dishes.length }) }}</text>
+      <!-- 地区切换 -->
+      <scroll-view scroll-x class="chips" :show-scrollbar="false">
+        <view :class="['chip', region === 'ALL' ? 'active' : '']" @tap="setRegion('ALL')" aria-role="button">
+          {{ t('全部 {n}', { n: total }) }}
+        </view>
+        <view
+          v-for="r in regions"
+          :key="r.code"
+          :class="['chip', region === r.code ? 'active' : '']"
+          @tap="setRegion(r.code)" aria-role="button"
+        >{{ regionLabel(r.code, r.name) }} {{ r.count }}</view>
+      </scroll-view>
+
+      <!-- 分类 -->
+      <scroll-view scroll-x class="chips" :show-scrollbar="false">
+        <view :class="['chip', 'chip-sm', category === '' ? 'active' : '']" @tap="setCategory('')" aria-role="button">{{ t('全部分类') }}</view>
+        <view
+          v-for="c in categories"
+          :key="c.name"
+          :class="['chip', 'chip-sm', category === c.name ? 'active' : '']"
+          @tap="setCategory(c.name)" aria-role="button"
+        >{{ c.label || catLabel(c.name) }} {{ c.count }}</view>
+      </scroll-view>
+
+      <view v-if="loading" class="empty">{{ t('加载中…') }}</view>
+      <view v-else-if="!dishes.length" class="empty-state">
+        <view class="empty-ico">🌏</view>
+        <text class="empty-txt">{{ t('没有找到菜品') }}</text>
+        <text class="empty-sub">{{ t('换个地区，或者把关键词删掉') }}</text>
+      </view>
+
+      <!-- 菜品网格：.grid 本身就是 flex 布局，直接叠 .anim-list（它的 > view 阶梯延迟照常生效） -->
+      <view v-else class="grid anim-list">
+        <view v-for="d in dishes" :key="d.id" class="dish" @tap="openDish(d)" aria-role="button">
+          <view class="thumb-box">
+            <image v-if="d.image" :src="BASE_URL + d.image" mode="aspectFill" class="thumb" lazy-load />
+            <view v-else class="thumb thumb-none">
+              <text class="thumb-none-txt">{{ regionLabel(d.region_code, d.region) }}</text>
+              <text class="thumb-none-sub">{{ t('无单品图') }}</text>
+            </view>
+            <view class="region-badge">{{ regionLabel(d.region_code, d.region) }}</view>
+          </view>
+          <view class="dish-body">
+            <text class="dish-name">{{ dnWorld(d).main }}</text>
+            <text v-if="dnWorld(d).sub" class="dish-zh">{{ dnWorld(d).sub }}</text>
+            <!-- 价格行：当地币种在上（红色大数字），折合人民币在下（灰小字）。
+                 原来两个挤在同一行，双列窄卡里换行很乱 -->
+            <view class="price-row">
+              <text class="price"><text class="price-unit">¥</text>{{ d.price_cny }}</text>
+              <text class="cny">{{ d.price_display }}</text>
+            </view>
+            <text class="cat-txt">{{ catLabel(d.category) }}</text>
+          </view>
+        </view>
+      </view>
+
+      <!-- 分页加载 -->
+      <view v-if="dishes.length" class="load-more">
+        <text v-if="loadingMore" class="muted">{{ t('加载中…') }}</text>
+        <text v-else-if="hasMore" class="more-link" @tap="loadMore" aria-role="button">{{ t('加载更多（{a}/{b}）', { a: dishes.length, b: matched }) }}</text>
+        <text v-else class="muted">{{ t('已全部加载 {n} 道', { n: dishes.length }) }}</text>
+      </view>
     </view>
 
     <!-- 详情 -->
     <view v-if="detail" class="mask" @tap="detail = null" aria-role="button">
       <view class="sheet anim-pop" @tap.stop aria-role="button">
+        <view class="sheet-grip"></view>
         <image v-if="detail.image" :src="BASE_URL + detail.image" mode="aspectFit" class="detail-img" />
         <view class="row between">
           <text class="title">{{ dnWorld(detail).main }}</text>
-          <text class="muted" @tap="detail = null" aria-role="button">{{ t('关闭 ✕') }}</text>
+          <text class="sheet-close" @tap="detail = null" aria-role="button">✕</text>
         </view>
         <text v-if="dnWorld(detail).sub" class="detail-zh">{{ dnWorld(detail).sub }}</text>
         <view class="detail-meta">
@@ -96,22 +111,24 @@
             <text class="dp-label">{{ t('当地售价') }}</text>
           </view>
           <view class="dp-item">
-            <text class="dp-num">¥{{ detail.price_cny }}</text>
+            <text class="dp-num price"><text class="price-unit">¥</text>{{ detail.price_cny }}</text>
             <text class="dp-label">{{ t('折合人民币') }}</text>
           </view>
         </view>
 
-        <view v-if="detail.ingredients" class="kv">
-          <text class="kv-k">{{ t('食材') }}</text>
-          <text class="kv-v">{{ labelOf(detail.ingredients, ING_ZH) }}</text>
-        </view>
-        <view v-if="detail.forms" class="kv">
-          <text class="kv-k">{{ t('形态') }}</text>
-          <text class="kv-v">{{ labelOf(detail.forms, FORM_ZH) }}</text>
-        </view>
-        <view v-if="detail.flavors" class="kv">
-          <text class="kv-k">{{ t('风味') }}</text>
-          <text class="kv-v">{{ labelOf(detail.flavors, FLAVOR_ZH) }}</text>
+        <view v-if="detail.ingredients || detail.forms || detail.flavors" class="soft kv-box">
+          <view v-if="detail.ingredients" class="kv">
+            <text class="kv-k">{{ t('食材') }}</text>
+            <text class="kv-v">{{ labelOf(detail.ingredients, ING_ZH) }}</text>
+          </view>
+          <view v-if="detail.forms" class="kv">
+            <text class="kv-k">{{ t('形态') }}</text>
+            <text class="kv-v">{{ labelOf(detail.forms, FORM_ZH) }}</text>
+          </view>
+          <view v-if="detail.flavors" class="kv">
+            <text class="kv-k">{{ t('风味') }}</text>
+            <text class="kv-v">{{ labelOf(detail.flavors, FLAVOR_ZH) }}</text>
+          </view>
         </view>
 
         <view v-if="siblings.length" class="sib-box">
@@ -397,12 +414,12 @@ onShareTimeline(() => ({
 </script>
 
 <style scoped>
-.search-card { padding-bottom: 18rpx; }
+.search-card { padding-bottom: 26rpx; }
 .search-btn { margin-left: 16rpx; flex-shrink: 0; }
 /* 语言开关和搜索按钮之间的呼吸位 */
 .row > .lang-btn { margin-left: 16rpx; }
 .stats { margin-top: 14rpx; }
-.clear-link { color: #1b3fa0; font-size: 24rpx; }
+.clear-link { color: #1b3fa0; font-size: 24rpx; font-weight: 600; }
 
 .chips { white-space: nowrap; margin: 4rpx 0 12rpx; }
 .chip {
@@ -415,66 +432,79 @@ onShareTimeline(() => ({
 
 .grid { display: flex; flex-wrap: wrap; justify-content: space-between; }
 .dish {
-  width: 48.6%; background: #fff; border-radius: 18rpx; overflow: hidden;
-  margin-bottom: 18rpx; box-shadow: 0 2rpx 12rpx rgba(18, 40, 107, 0.06);
+  width: 48.6%; background: #fff; border-radius: 30rpx; overflow: hidden;
+  margin-bottom: 20rpx; box-shadow: 0 10rpx 30rpx rgba(18, 40, 107, 0.07);
 }
-.thumb-box { position: relative; width: 100%; height: 220rpx; background: #f4f6fa; }
-.thumb { width: 100%; height: 220rpx; display: block; }
+.thumb-box { position: relative; width: 100%; height: 260rpx; background: #f4f6fa; }
+.thumb { width: 100%; height: 260rpx; display: block; }
 .thumb-none { display: flex; flex-direction: column; align-items: center; justify-content: center; background: #eef1f7; }
 .thumb-none-txt { font-size: 26rpx; color: #6b7488; font-weight: 600; }
-.thumb-none-sub { font-size: 24rpx; color: #6b7488; margin-top: 6rpx; }
+.thumb-none-sub { font-size: 24rpx; color: #9aa2b4; margin-top: 6rpx; }
+/* 地区徽章：深蓝实底 + 白字，比半透明黑底干净 */
 .region-badge {
-  position: absolute; left: 10rpx; top: 10rpx; padding: 4rpx 14rpx;
-  border-radius: 999rpx; background: rgba(18, 40, 107, 0.62); color: #fff; font-size: 22rpx;
+  position: absolute; left: 14rpx; top: 14rpx; padding: 6rpx 18rpx;
+  border-radius: 999rpx; background: #1b3fa0; color: #fff; font-size: 22rpx; font-weight: 600;
+  box-shadow: 0 4rpx 12rpx rgba(18, 40, 107, 0.3);
 }
-.dish-body { padding: 14rpx 16rpx 18rpx; }
+.dish-body { padding: 18rpx 20rpx 22rpx; }
 .dish-name {
-  display: block; font-size: 26rpx; font-weight: 600; color: #14213d; line-height: 1.35;
-  height: 70rpx; overflow: hidden;
+  display: block; font-size: 28rpx; font-weight: 700; color: #14213d; line-height: 1.35;
+  height: 76rpx; overflow: hidden;
 }
 .dish-zh {
-  display: block; font-size: 24rpx; color: #1b3fa0; margin-top: 2rpx;
+  display: block; font-size: 23rpx; color: #6b7488; margin-top: 4rpx;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
-.dish-foot { margin-top: 10rpx; }
-.price { font-size: 26rpx; font-weight: 700; color: #1b3fa0; }
-.cny { font-size: 24rpx; color: #6b7488; }
-.cat-txt { display: block; font-size: 24rpx; color: #6b7488; margin-top: 6rpx; }
+/* 价格行：折合人民币是红色大数字（用户真正会拿去比的那个），当地币种是灰小字 */
+.price-row { display: flex; align-items: baseline; margin-top: 12rpx; }
+.cny { font-size: 22rpx; color: #9aa2b4; margin-left: 12rpx; }
+.cat-txt { display: block; font-size: 22rpx; color: #9aa2b4; margin-top: 8rpx; }
 
 .load-more { text-align: center; padding: 24rpx 0 40rpx; }
-.more-link { color: #1b3fa0; font-size: 26rpx; }
+.more-link { color: #1b3fa0; font-size: 26rpx; font-weight: 600; }
 
 .mask {
   position: fixed; left: 0; top: 0; right: 0; bottom: 0;
-  background: rgba(0, 0, 0, 0.45); display: flex; align-items: flex-end; z-index: 9999;
+  background: rgba(10, 16, 34, 0.5); display: flex; align-items: flex-end; z-index: 9999;
 }
 .sheet {
-  width: 100%; background: #fff; border-radius: 28rpx 28rpx 0 0;
-  padding: 32rpx 32rpx calc(40rpx + env(safe-area-inset-bottom));
+  width: 100%; background: #fff; border-radius: 32rpx 32rpx 0 0;
+  padding: 20rpx 32rpx calc(40rpx + env(safe-area-inset-bottom));
   box-sizing: border-box; max-height: 82vh; overflow-y: auto;
 }
-.detail-img {
-  width: 460rpx; height: 340rpx; max-width: 100%; display: block; margin: 0 auto 20rpx;
-  border-radius: 18rpx; background: #f4f6fa;
+.sheet-grip {
+  width: 72rpx; height: 8rpx; border-radius: 999rpx; background: #d6dbe6;
+  margin: 0 auto 20rpx;
 }
-.detail-zh { display: block; font-size: 26rpx; color: #1b3fa0; margin-top: 6rpx; }
+.sheet-close {
+  width: 56rpx; height: 56rpx; border-radius: 50%; background: #f4f6fa;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 26rpx; color: #6b7488; flex-shrink: 0;
+}
+.detail-img {
+  width: 460rpx; height: 340rpx; max-width: 100%; display: block; margin: 0 auto 24rpx;
+  border-radius: 24rpx; background: #f4f6fa;
+}
+.detail-zh { display: block; font-size: 26rpx; color: #6b7488; margin-top: 6rpx; }
 .detail-meta { margin: 16rpx 0; }
 .tag-region { background: #fff0f0; color: #c92a2a; }
-.detail-price { display: flex; background: #f4f6fa; border-radius: 16rpx; padding: 22rpx 0; margin: 10rpx 0 20rpx; }
+.detail-price { display: flex; background: #f4f6fa; border-radius: 20rpx; padding: 24rpx 0; margin: 10rpx 0 20rpx; }
 .dp-item { flex: 1; display: flex; flex-direction: column; align-items: center; }
-.dp-num { font-size: 32rpx; font-weight: 700; color: #14213d; }
+.dp-item + .dp-item { border-left: 1rpx solid #e6eaf2; }
+.dp-num { font-size: 34rpx; font-weight: 800; color: #14213d; }
 .dp-label { font-size: 24rpx; color: #6b7488; margin-top: 6rpx; }
-.kv { display: flex; margin-bottom: 10rpx; }
+.kv-box { margin-bottom: 4rpx; }
+.kv { display: flex; padding: 8rpx 0; }
 .kv-k { width: 90rpx; font-size: 24rpx; color: #6b7488; flex-shrink: 0; }
 .kv-v { flex: 1; font-size: 24rpx; color: #55607a; }
 .sib-box { margin-top: 20rpx; padding-top: 20rpx; border-top: 1rpx solid #eaeef4; }
-.sib-title { display: block; font-size: 24rpx; font-weight: 600; margin-bottom: 12rpx; }
-.sib-row { display: flex; align-items: center; padding: 10rpx 0; border-bottom: 1rpx dashed #eef1f7; }
+.sib-title { display: block; font-size: 24rpx; font-weight: 700; color: #14213d; margin-bottom: 12rpx; }
+.sib-row { display: flex; align-items: center; padding: 12rpx 0; border-bottom: 1rpx dashed #eef1f7; }
 .sib-region { width: 100rpx; font-size: 24rpx; color: #6b7488; flex-shrink: 0; }
 .sib-self { color: #1b3fa0; font-weight: 700; }
 .sib-name { flex: 1; font-size: 23rpx; color: #55607a; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-.sib-price { font-size: 24rpx; color: #55607a; margin: 0 16rpx; }
-.sib-cny { font-size: 24rpx; font-weight: 700; color: #1b3fa0; width: 90rpx; text-align: right; }
+.sib-price { font-size: 24rpx; color: #6b7488; margin: 0 16rpx; }
+.sib-cny { font-size: 24rpx; font-weight: 700; color: #d9363e; width: 90rpx; text-align: right; }
 .sib-flag { font-size: 22rpx; color: #1b3fa0; border: 1rpx solid #c3d0f2; border-radius: 6rpx; padding: 0 8rpx; margin-left: 8rpx; }
 .sib-flag-diff { color: #6b7488; border-color: #e2e5ea; }
 </style>

@@ -213,4 +213,124 @@ page {
   font-size: 22rpx;
   font-weight: 600;
 }
+
+/* ——— 通用页面头（各内页顶部）———
+   深蓝细条 + 金色竖条标题，和首页 banner 的语言统一。
+   页头下面第一张卡用负 margin 往上压，露出一截白边，形成「浮起」层次。 */
+.lk-head {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(160deg, #2448b0 0%, #1b3fa0 42%, #12286b 100%);
+  padding: 30rpx 32rpx 76rpx;
+  color: #ffffff;
+}
+.lk-head::after {
+  content: '';
+  position: absolute;
+  right: -60rpx;
+  top: -110rpx;
+  width: 260rpx;
+  height: 260rpx;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(242, 193, 78, 0.3) 0%, rgba(242, 193, 78, 0) 70%);
+  pointer-events: none;
+}
+.lk-head-title {
+  display: block;
+  font-size: 40rpx;
+  font-weight: 800;
+  letter-spacing: 1rpx;
+}
+.lk-head-sub {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: rgba(255, 255, 255, 0.72);
+}
+/* 页头里的分段控制器：半透明白底，当前项实心白 */
+.lk-seg {
+  display: flex;
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 999rpx;
+  padding: 6rpx;
+}
+.lk-seg-item {
+  flex: 1;
+  text-align: center;
+  padding: 16rpx 0;
+  border-radius: 999rpx;
+  font-size: 26rpx;
+  color: rgba(255, 255, 255, 0.7);
+}
+.lk-seg-item.on {
+  background: #ffffff;
+  color: #1b3fa0;
+  font-weight: 700;
+  box-shadow: 0 4rpx 12rpx rgba(18, 40, 107, 0.22);
+}
+/* 压在页头上的浮起面板 */
+.lk-body {
+  position: relative;
+  z-index: 1;
+  margin-top: -44rpx;
+  padding: 0 24rpx 32rpx;
+}
+
+/* ——— 空状态：图标 + 主文案 + 副文案 + 可选动作 ——— */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 72rpx 40rpx 80rpx;
+  text-align: center;
+}
+.empty-ico {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 50%;
+  background: #eef2fb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 52rpx;
+  margin-bottom: 20rpx;
+}
+.empty-txt {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #55607a;
+}
+.empty-sub {
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  color: #9aa2b4;
+  line-height: 1.6;
+}
+
+/* ——— 列表行：左内容右箭头 ——— */
+.cell {
+  display: flex;
+  align-items: center;
+  padding: 26rpx 0;
+  border-bottom: 1rpx solid #f1f3f8;
+}
+.cell:last-child { border-bottom: none; }
+.cell-label { flex: 1; font-size: 28rpx; }
+.cell-value { font-size: 26rpx; color: #6b7488; margin-right: 10rpx; }
+.cell-arrow { font-size: 28rpx; color: #c3cad8; line-height: 1; }
+
+/* ——— 价格：瑞幸那种红色大数字 ——— */
+.price {
+  font-size: 30rpx;
+  font-weight: 700;
+  color: #d9363e;
+}
+.price-unit { font-size: 22rpx; font-weight: 600; margin-right: 2rpx; }
+
+/* ——— 卡片内嵌的小灰块（详情里的 kv、提示条） ——— */
+.soft {
+  background: #f4f6fa;
+  border-radius: 20rpx;
+  padding: 20rpx 24rpx;
+}
 </style>

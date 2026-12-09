@@ -1,27 +1,31 @@
 <template>
   <view class="page" :class="{ 'no-anim': noAnim }" v-if="meal">
-    <view class="card anim-card">
+    <!-- 页头：日期 + 状态胶囊；实付/自评做进深蓝条里，不用再开一张卡 -->
+    <view class="lk-head">
       <view class="row between">
-        <text class="title">{{ fmtDate(meal.eaten_at) }}</text>
+        <text class="lk-head-title">{{ fmtDate(meal.eaten_at) }}</text>
         <text :class="['pill', 'st-' + meal.status]">{{ statusLabel }}</text>
       </view>
-      <view class="muted" style="margin-top: 10rpx">
-        {{ t('实付 ¥{x} · 自评 {s}', { x: fmtMoney(meal.actual_paid), s: stars(meal.rating) }) }}
-      </view>
-      <text v-if="meal.comment" style="display: block; margin-top: 14rpx">{{ meal.comment }}</text>
+      <text class="lk-head-sub">{{ t('实付 ¥{x} · 自评 {s}', { x: fmtMoney(meal.actual_paid), s: stars(meal.rating) }) }}</text>
       <view v-if="isVoid" class="void-note">
         <text class="void-note-txt">{{ t('这顿已作废，不计入图鉴进度与勋章统计，评级仅供参考。') }}</text>
       </view>
+    </view>
+
+    <view class="lk-body">
+    <view v-if="meal.comment" class="card anim-card">
+      <text class="section-title">{{ t('短评') }}</text>
+      <text class="comment-txt">{{ meal.comment }}</text>
     </view>
 
     <view class="card anim-card">
       <text class="section-title">{{ t('菜品明细') }}</text>
       <view class="anim-list">
         <view v-for="it in meal.items" :key="it.id" class="item-row">
-          <text class="flex1">{{ dn(it.dish_name) }}</text>
-          <text class="muted" style="margin: 0 16rpx">x{{ it.quantity }}</text>
-          <text>¥{{ fmtMoney(it.unit_price) }}</text>
-          <text class="muted" style="margin-left: 16rpx">{{ it.unit_calories != null ? it.unit_calories + ' kcal' : '—' }}</text>
+          <text class="flex1 item-name">{{ dn(it.dish_name) }}</text>
+          <text class="item-qty">x{{ it.quantity }}</text>
+          <text class="price">¥{{ fmtMoney(it.unit_price) }}</text>
+          <text class="item-kcal">{{ it.unit_calories != null ? it.unit_calories + ' kcal' : '—' }}</text>
         </view>
       </view>
     </view>
@@ -29,11 +33,9 @@
     <view v-if="meal.evaluation" class="card anim-card" :class="{ 'card-dim': isVoid }">
       <view class="row between">
         <text class="section-title">{{ t('系统评级') }}<text v-if="isVoid" class="muted">{{ t('（已作废）') }}</text></text>
+        <text v-if="showTier" class="muted score-txt">{{ t('{n} 分', { n: meal.evaluation.score }) }}</text>
       </view>
-      <view v-if="showTier" class="row between">
-        <text class="tier" :style="{ color: isVoid ? '#6b7488' : tierColor(evalTierKey) }">{{ evalTierLabel }}</text>
-        <text class="muted">{{ t('{n} 分', { n: meal.evaluation.score }) }}</text>
-      </view>
+      <text v-if="showTier" class="tier" :style="{ color: isVoid ? '#6b7488' : tierColor(evalTierKey) }">{{ evalTierLabel }}</text>
       <view v-else class="tier-off-tip">
         {{ t('你关掉了系统评级，档位与分数不显示。下面的预算 / 热量 / 口味匹配是这顿饭的事实，照常显示。') }}
       </view>
@@ -56,8 +58,8 @@
           @tap="preview"
         />
       </view>
-      <text class="muted" style="display: block; margin-top: 8rpx">{{ t('这些照片只有你自己能看到。长按可以删除。') }}</text>
-      <view class="row wrap" style="margin-top: 12rpx">
+      <text class="muted photo-note">{{ t('这些照片只有你自己能看到。长按可以删除。') }}</text>
+      <view class="row wrap">
         <text
           v-for="u in meal.uploads"
           :key="'del-' + u.id"
@@ -67,9 +69,10 @@
       </view>
     </view>
 
-    <view v-if="meal.status === 'draft'" class="row" style="margin-top: 20rpx">
-      <view class="btn btn-primary" style="flex: 1; margin-right: 16rpx" @tap="confirmIt" aria-role="button">{{ t('确认用餐') }}</view>
-      <view class="btn btn-ghost" style="flex: 1" @tap="voidIt" aria-role="button">{{ t('作废') }}</view>
+    <!-- 草稿态的两个动作：主按钮 2/3 宽作废 1/3 宽。原来一样大，看不出哪个是主操作 -->
+    <view v-if="meal.status === 'draft'" class="row draft-actions">
+      <view class="btn btn-primary draft-primary" @tap="confirmIt" aria-role="button">{{ t('确认用餐') }}</view>
+      <view class="btn btn-ghost draft-secondary" @tap="voidIt" aria-role="button">{{ t('作废') }}</view>
     </view>
 
     <!-- 审计 B3：用户要能把自己交出去的东西收回来 -->
@@ -80,8 +83,16 @@
       </text>
       <view class="btn btn-danger" @tap="delMeal" aria-role="button">{{ t('彻底删除') }}</view>
     </view>
+    </view>
   </view>
-  <view v-else class="empty">{{ loadError || t('加载中…') }}</view>
+  <view v-else class="page">
+    <view v-if="loadError" class="empty-state">
+      <view class="empty-ico">🔌</view>
+      <text class="empty-txt">{{ loadError }}</text>
+      <text class="empty-sub">{{ t('请先启动服务，然后重新进入') }}</text>
+    </view>
+    <view v-else class="empty">{{ t('加载中…') }}</view>
+  </view>
 </template>
 
 <script setup>
@@ -261,23 +272,47 @@ onShareTimeline(() => ({
 </script>
 
 <style scoped>
-.st-draft { background: #eef1f7; color: #55607a; }
-.st-confirmed { background: #e6f7ea; color: #1f7a33; }
-.st-void { background: #fdeaea; color: #c0392f; }
-.void-note { margin-top: 16rpx; padding: 14rpx 16rpx; background: #fdeaea; border-radius: 12rpx; }
-.void-note-txt { font-size: 24rpx; color: #c0392f; line-height: 1.6; }
+/* 页头里的状态胶囊：深蓝底上要反白，不然灰胶囊看不见 */
+.st-draft { background: rgba(255, 255, 255, 0.16); color: #ffffff; }
+.st-confirmed { background: linear-gradient(135deg, #f7d58b, #e0a93b); color: #4a3208; }
+.st-void { background: rgba(255, 255, 255, 0.16); color: #ffd0cc; }
+.void-note {
+  margin-top: 20rpx; padding: 16rpx 20rpx;
+  background: rgba(255, 255, 255, 0.12); border-radius: 18rpx;
+}
+.void-note-txt { font-size: 24rpx; color: rgba(255, 255, 255, 0.82); line-height: 1.6; }
+
 .card-dim { opacity: 0.75; }
-.item-row { display: flex; align-items: center; padding: 18rpx 0; border-bottom: 1rpx solid #eef1f7; }
+.comment-txt { display: block; font-size: 28rpx; line-height: 1.7; color: #14213d; }
+
+.item-row { display: flex; align-items: center; padding: 20rpx 0; border-bottom: 1rpx solid #f1f3f8; }
 .item-row:last-child { border-bottom: none; }
-.tier { font-size: 56rpx; font-weight: 800; }
+.item-name { font-size: 28rpx; color: #14213d; min-width: 0; }
+.item-qty { font-size: 26rpx; color: #6b7488; margin: 0 16rpx; flex-shrink: 0; }
+.item-kcal { font-size: 24rpx; color: #9aa2b4; margin-left: 16rpx; width: 150rpx; text-align: right; flex-shrink: 0; }
+
+.tier { display: block; font-size: 64rpx; font-weight: 800; margin: 8rpx 0 4rpx; }
+.score-txt { font-size: 26rpx; }
 /* 审计 B4：关掉评级后的替代表述。不用灰字小字，否则等于换个方式贬低同一个信息 */
-.tier-off-tip { font-size: 26rpx; color: #55607a; line-height: 1.7; }
-.basis { margin-top: 12rpx; }
+.tier-off-tip { font-size: 26rpx; color: #55607a; line-height: 1.7; margin-top: 12rpx; }
+.basis { margin-top: 16rpx; padding: 18rpx 22rpx; background: #f4f6fa; border-radius: 20rpx; }
 .basis-line { display: block; font-size: 26rpx; color: #55607a; line-height: 1.8; }
-.thumb { width: 180rpx; height: 180rpx; border-radius: 14rpx; margin: 0 16rpx 16rpx 0; background: #eef1f7; }
-.del-link { font-size: 24rpx; color: #c0392f; margin-right: 24rpx; padding: 8rpx 0; }
-.danger-zone { margin-top: 40rpx; padding: 24rpx; border: 1rpx solid #f3d3d3; border-radius: 16rpx; background: #fffafa; }
-.danger-title { font-size: 28rpx; font-weight: 600; color: #b23c38; display: block; }
-.danger-note { font-size: 24rpx; color: #6b7488; line-height: 1.7; display: block; margin: 10rpx 0 18rpx; }
-.btn-danger { background: #fdeaea; color: #b23c38; font-size: 28rpx; padding: 18rpx; border-radius: 12rpx; text-align: center; }
+
+.thumb { width: 180rpx; height: 180rpx; border-radius: 18rpx; margin: 0 16rpx 16rpx 0; background: #f4f6fa; }
+.photo-note { display: block; margin-top: 4rpx; }
+.del-link {
+  font-size: 24rpx; color: #a8443f; margin: 0 16rpx 12rpx 0;
+  border: 2rpx solid #f0c9c9; background: #fdf6f6;
+  border-radius: 999rpx; padding: 8rpx 24rpx;
+}
+
+/* 草稿态动作：主按钮 2/3 宽 */
+.draft-actions { margin-top: 24rpx; }
+.draft-primary { flex: 2; margin-right: 16rpx; }
+.draft-secondary { flex: 1; }
+
+.danger-zone { margin-top: 32rpx; padding: 28rpx; border: 2rpx solid #f3d3d3; border-radius: 24rpx; background: #fffafa; }
+.danger-title { font-size: 28rpx; font-weight: 700; color: #a8443f; display: block; }
+.danger-note { font-size: 24rpx; color: #6b7488; line-height: 1.7; display: block; margin: 12rpx 0 22rpx; }
+.btn-danger { background: #fdeaea; color: #a8443f; font-size: 28rpx; height: 80rpx; line-height: 80rpx; border-radius: 999rpx; text-align: center; font-weight: 600; }
 </style>

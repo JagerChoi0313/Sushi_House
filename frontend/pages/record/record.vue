@@ -1,15 +1,25 @@
 <template>
   <view class="page record-page" :class="{ 'no-anim': noAnim }">
-    <view class="card anim-card" v-if="plan">
-      <text class="muted">{{ t('来自推荐计划 · 预算 ¥{b}', { b: fmtMoney(plan.budget) }) }}<text v-if="plan.calorie_limit">{{ t(' · 热量上限 {n} kcal', { n: plan.calorie_limit }) }}</text></text>
+    <!-- 页头：标题 + 一句话说明；带计划进来时把预算/热量上限做成金色胶囊条 -->
+    <view class="lk-head">
+      <text class="lk-head-title">{{ t('餐后记录') }}</text>
+      <text class="lk-head-sub">{{ t('记下这一顿，图鉴进度自动涨') }}</text>
+      <view v-if="plan" class="lk-strip">
+        {{ t('来自推荐计划 · 预算 ¥{b}', { b: fmtMoney(plan.budget) }) }}<text v-if="plan.calorie_limit">{{ t(' · 热量上限 {n} kcal', { n: plan.calorie_limit }) }}</text>
+      </view>
     </view>
 
+    <view class="lk-body">
     <view class="card anim-card">
       <view class="row between">
         <text class="section-title">{{ t('本次菜品') }}</text>
-        <view class="btn btn-sm btn-ghost" @tap="openPicker" aria-role="button">{{ t('＋ 添加菜品') }}</view>
+        <view class="btn btn-sm btn-primary" @tap="openPicker" aria-role="button">{{ t('＋ 添加菜品') }}</view>
       </view>
-      <view v-if="!items.length" class="empty">{{ t('还没有菜品，点右上角添加，或用下方拍照识别') }}</view>
+      <view v-if="!items.length" class="empty-state empty-state-sm">
+        <view class="empty-ico">🍣</view>
+        <text class="empty-txt">{{ t('还没有菜品') }}</text>
+        <text class="empty-sub">{{ t('点右上角添加，或用下方拍照识别') }}</text>
+      </view>
       <view class="anim-list">
         <view v-for="(it, idx) in items" :key="idx" class="item">
           <view class="flex1">
@@ -122,7 +132,7 @@
       <view class="field">
         <text class="label">{{ t('自评（1-5 星）') }}</text>
         <view class="stars">
-          <text v-for="i in 5" :key="i" class="star" @tap="rating = i" aria-role="button">{{ i <= rating ? '★' : '☆' }}</text>
+          <text v-for="i in 5" :key="i" :class="['star', i <= rating ? '' : 'star-off']" @tap="rating = i" aria-role="button">{{ i <= rating ? '★' : '☆' }}</text>
         </view>
       </view>
       <view class="field">
@@ -134,17 +144,15 @@
     <view class="card anim-card">
       <text class="section-title">{{ t('照片识别（演示）') }}</text>
       <text class="muted">{{ t('上传账单或菜品照片后，系统会加入一份草稿，你可以自由修改。') }}</text>
-      <text class="muted" style="display: block; margin-top: 10rpx; color: #8a5228">
-        {{ t('当前版本尚未接入真实 OCR：草稿是从在售菜品里随机取的示例数据，不是从照片里读出来的。') }}
-      </text>
+      <view class="soft demo-warn">
+        <text class="demo-warn-txt">{{ t('当前版本尚未接入真实 OCR：草稿是从在售菜品里随机取的示例数据，不是从照片里读出来的。') }}</text>
+      </view>
       <view class="row" style="margin-top: 20rpx">
         <view class="btn btn-sm btn-ghost" @tap="pickImage('bill')" aria-role="button">{{ t('上传账单照片') }}</view>
         <view class="btn btn-sm btn-ghost" style="margin-left: 16rpx" @tap="pickImage('dish')" aria-role="button">{{ t('上传菜品照片') }}</view>
       </view>
       <text v-if="uploadIds.length" class="muted" style="display: block; margin-top: 14rpx">{{ t('已上传 {n} 张图片', { n: uploadIds.length }) }}</text>
-      <text v-if="demoUsed" class="muted" style="display: block; margin-top: 10rpx; color: #8a5228">
-        {{ t('已加入的菜品标记为 source=mock —— 演示数据，请逐条核对或删除。') }}
-      </text>
+      <text v-if="demoUsed" class="muted demo-note">{{ t('已加入的菜品标记为 source=mock —— 演示数据，请逐条核对或删除。') }}</text>
     </view>
 
     <!-- 评级结果卡：保存成功后才有，用 anim-pop 做「结果弹出」，与上面的表单卡区分开 -->
@@ -163,10 +171,11 @@
       </view>
       <button class="btn btn-primary" style="margin-top: 20rpx" @tap="goHistory">{{ t('查看用餐历史') }}</button>
     </view>
+    </view>
 
     <view class="footer">
-      <view class="btn btn-ghost" style="flex: 1; margin-right: 16rpx" @tap="saveDraft" aria-role="button">{{ t('保存草稿') }}</view>
-      <view class="btn btn-primary" style="flex: 1" :class="{ disabled: confirmed }" @tap="confirmMeal" aria-role="button">
+      <view class="btn btn-ghost footer-secondary" @tap="saveDraft" aria-role="button">{{ t('保存草稿') }}</view>
+      <view class="btn btn-primary footer-primary" :class="{ disabled: confirmed }" @tap="confirmMeal" aria-role="button">
         {{ confirmed ? t('已确认') : t('确认用餐') }}
       </view>
     </view>
@@ -174,9 +183,10 @@
     <!-- 菜品选择：改用可搜索弹层，替代原先把 270 道菜塞进 picker 的做法 -->
     <view v-if="pickerOpen" class="mask" @tap="pickerOpen = false" aria-role="button">
       <view class="sheet anim-pop" @tap.stop aria-role="button">
-        <view class="row between">
+        <view class="sheet-grip"></view>
+        <view class="row between sheet-head">
           <text class="section-title">{{ t('选择菜品（{n}）', { n: pickerList.length }) }}</text>
-          <text class="muted" @tap="pickerOpen = false" aria-role="button">{{ t('关闭 ✕') }}</text>
+          <view class="sheet-close" @tap="pickerOpen = false" aria-role="button">✕</view>
         </view>
         <input
           class="input"
@@ -185,23 +195,28 @@
           confirm-type="search"
           style="margin-bottom: 16rpx"
         />
-        <scroll-view scroll-y class="picker-list" @scrolltolower="loadMorePicker">
-          <view v-if="!pickerList.length" class="empty">{{ t('没有匹配的菜品') }}</view>
-          <view v-for="d in pickerList" :key="d.id" class="picker-row" @tap="pickDish(d)" aria-role="button">
-            <image v-if="d.image" :src="BASE_URL + d.image" mode="aspectFill" class="picker-thumb" lazy-load />
-            <view class="flex1">
-              <view class="row">
-                <text class="item-name">{{ dn(d.name) }}</text>
-                <text
-                  v-if="dishHitsOf(d).length"
-                  :class="['risk-tag', dishHitsOf(d)[0].kind === 'allergy' ? 'risk-danger' : 'risk-warn']"
-                >{{ dishHitsOf(d).map((h) => tagLabel(h.name)).join('/') }}</text>
-              </view>
-              <text class="muted item-sub">¥{{ fmtMoney(d.price) }}<text v-if="d.calories != null"> · {{ d.calories }} kcal</text></text>
+          <scroll-view scroll-y class="picker-list" @scrolltolower="loadMorePicker">
+            <view v-if="!pickerList.length" class="empty-state empty-state-sm">
+              <view class="empty-ico">🔍</view>
+              <text class="empty-txt">{{ t('没有匹配的菜品') }}</text>
+              <text class="empty-sub">{{ t('换个关键词试试') }}</text>
             </view>
-            <text class="add-txt">＋</text>
-          </view>
-        </scroll-view>
+            <view v-for="d in pickerList" :key="d.id" class="picker-row" @tap="pickDish(d)" aria-role="button">
+              <image v-if="d.image" :src="BASE_URL + d.image" mode="aspectFill" class="picker-thumb" lazy-load />
+              <view v-else class="picker-thumb picker-thumb-none"><text class="picker-thumb-txt">🍣</text></view>
+              <view class="flex1">
+                <view class="row">
+                  <text class="item-name">{{ dn(d.name) }}</text>
+                  <text
+                    v-if="dishHitsOf(d).length"
+                    :class="['risk-tag', dishHitsOf(d)[0].kind === 'allergy' ? 'risk-danger' : 'risk-warn']"
+                  >{{ dishHitsOf(d).map((h) => tagLabel(h.name)).join('/') }}</text>
+                </view>
+                <text class="muted item-sub">¥{{ fmtMoney(d.price) }}<text v-if="d.calories != null"> · {{ d.calories }} kcal</text></text>
+              </view>
+              <text class="add-txt">＋</text>
+            </view>
+          </scroll-view>
       </view>
     </view>
   </view>
@@ -576,71 +591,117 @@ onShareTimeline(() => ({
 </script>
 
 <style scoped>
-.record-page { padding-bottom: 180rpx; }
-.field { margin-bottom: 24rpx; }
-.label { display: block; font-size: 24rpx; color: #55607a; margin-bottom: 10rpx; }
-.item { display: flex; align-items: center; padding: 20rpx 0; border-bottom: 1rpx solid #eef1f7; }
-.item-name { font-size: 28rpx; font-weight: 500; }
-.item-sub { display: block; margin-top: 4rpx; }
+.record-page { padding-bottom: 0; }
+.lk-strip { margin-top: 22rpx; margin-bottom: 0; }
+.empty-state-sm { padding: 40rpx 20rpx 44rpx; }
+.empty-state-sm .empty-ico { width: 96rpx; height: 96rpx; font-size: 44rpx; margin-bottom: 14rpx; }
+
+.field { margin-bottom: 26rpx; }
+.field:last-child { margin-bottom: 0; }
+.label { display: block; font-size: 26rpx; font-weight: 600; color: #14213d; margin-bottom: 12rpx; }
+.field-tip { display: block; margin-top: 10rpx; font-size: 24rpx; line-height: 1.6; }
+
+.item { display: flex; align-items: center; padding: 22rpx 0; border-bottom: 1rpx solid #f1f3f8; }
+.item:last-child { border-bottom: none; }
+.item-name { font-size: 28rpx; font-weight: 600; color: #14213d; }
+.item-sub { display: block; margin-top: 6rpx; }
 .qty { display: flex; align-items: center; margin: 0 20rpx; }
 .qty-btn {
-  width: 52rpx; height: 52rpx; border-radius: 50%; background: #eef1f7;
+  width: 56rpx; height: 56rpx; border-radius: 50%; background: #eef1f7;
   display: flex; align-items: center; justify-content: center; font-size: 30rpx; color: #55607a;
 }
-.qty-num { min-width: 52rpx; text-align: center; font-size: 28rpx; }
-.del { color: #c0392f; font-size: 24rpx; }
-.price { color: #1b3fa0; font-weight: 600; }
+.qty-num { min-width: 56rpx; text-align: center; font-size: 28rpx; font-weight: 600; }
+/* 删除做成描边小按钮：原来那个红色「删除」文字太像误触的装饰 */
+.del {
+  flex-shrink: 0;
+  font-size: 24rpx;
+  color: #a8443f;
+  border: 2rpx solid #f0c9c9;
+  background: #fdf6f6;
+  border-radius: 999rpx;
+  padding: 8rpx 24rpx;
+}
+.price { color: #d9363e; font-weight: 700; }
+
 .stars { display: flex; }
-.star { font-size: 52rpx; color: #c47f00; margin-right: 12rpx; }
+.star { font-size: 56rpx; color: #c47f00; margin-right: 14rpx; line-height: 1; }
+.star-off { color: #d6dbe6; }
+
+/* 演示功能说明：原来是一行内联橙字，夹在灰字中间读不清重点 */
+.demo-warn { margin-top: 14rpx; background: #fff8e8; border: 2rpx solid #f0e0b8; }
+.demo-warn-txt { display: block; font-size: 24rpx; line-height: 1.6; color: #8a6410; }
+.demo-note { display: block; margin-top: 12rpx; font-size: 24rpx; color: #8a6410; line-height: 1.6; }
+
 .result-card { text-align: center; }
 .tier { display: block; font-size: 72rpx; font-weight: 800; margin: 12rpx 0; }
 .basis { margin-top: 16rpx; }
 .basis-line { display: block; font-size: 26rpx; color: #55607a; line-height: 1.8; }
-.new-badges { margin-top: 18rpx; }
+.new-badges { margin-top: 18rpx; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; }
+.new-badges .tag { margin: 6rpx 8rpx 0; }
+
+/* 底部动作条：主按钮 2/3 宽、次按钮 1/3 宽。原来两个一样大，看不出哪个是主操作 */
 .footer {
   position: fixed; left: 0; right: 0; bottom: 0;
   background: #fff; padding: 20rpx 24rpx calc(20rpx + env(safe-area-inset-bottom));
-  display: flex; box-shadow: 0 -2rpx 12rpx rgba(18, 40, 107, 0.06); z-index: 20;
+  display: flex; box-shadow: 0 -4rpx 20rpx rgba(18, 40, 107, 0.08); z-index: 20;
 }
+.footer-secondary { flex: 1; margin-right: 16rpx; }
+.footer-primary { flex: 2; }
+
 .mask {
   position: fixed; left: 0; top: 0; right: 0; bottom: 0;
-  background: rgba(0, 0, 0, 0.45); display: flex; align-items: flex-end; z-index: 9999;
+  background: rgba(10, 16, 34, 0.5); display: flex; align-items: flex-end; z-index: 9999;
 }
 .sheet {
-  width: 100%; background: #fff; border-radius: 28rpx 28rpx 0 0;
-  padding: 32rpx 32rpx calc(32rpx + env(safe-area-inset-bottom));
-  box-sizing: border-box; max-height: 80vh; display: flex; flex-direction: column;
+  width: 100%; background: #fff; border-radius: 32rpx 32rpx 0 0;
+  padding: 20rpx 32rpx calc(32rpx + env(safe-area-inset-bottom));
+  box-sizing: border-box; max-height: 82vh; display: flex; flex-direction: column;
+}
+.sheet-grip { width: 72rpx; height: 8rpx; border-radius: 999rpx; background: #d6dbe6; margin: 0 auto 20rpx; }
+.sheet-close {
+  width: 56rpx; height: 56rpx; border-radius: 50%; background: #f4f6fa;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 26rpx; color: #6b7488; flex-shrink: 0;
 }
 .picker-list { max-height: 60vh; }
-.picker-row { display: flex; align-items: center; padding: 16rpx 0; border-bottom: 1rpx solid #eef1f7; }
-.picker-thumb { width: 96rpx; height: 96rpx; border-radius: 12rpx; margin-right: 20rpx; background: #eef1f7; }
-.add-txt { color: #1b3fa0; font-size: 40rpx; font-weight: 700; padding: 0 10rpx; }
+.picker-row { display: flex; align-items: center; padding: 18rpx 0; border-bottom: 1rpx solid #f1f3f8; }
+.picker-row:last-child { border-bottom: none; }
+.picker-thumb { width: 104rpx; height: 104rpx; border-radius: 18rpx; margin-right: 20rpx; background: #f4f6fa; flex-shrink: 0; }
+.picker-thumb-none { display: flex; align-items: center; justify-content: center; }
+.picker-thumb-txt { font-size: 44rpx; }
+.sheet-head { margin-bottom: 18rpx; }
+.add-txt {
+  color: #fff; font-size: 32rpx; font-weight: 700;
+  width: 56rpx; height: 56rpx; border-radius: 50%;
+  background: linear-gradient(135deg, #2448b0, #12286b);
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
 
 /* 点单提示：过敏/忌口 */
-.tip-card { border-left: 6rpx solid #eef1f7; }
-.tip-badge { font-size: 24rpx; padding: 4rpx 14rpx; border-radius: 999rpx; }
-.tip-danger { background: #fdeaea; color: #c0392f; }
+.tip-card { border-left: 6rpx solid #e1e5ee; }
+.tip-badge { font-size: 24rpx; font-weight: 600; padding: 6rpx 18rpx; border-radius: 999rpx; }
+.tip-danger { background: #fdeaea; color: #a8443f; }
 .tip-warn { background: #fff4e6; color: #b4460a; }
 .tip-ok { background: #eaf7ee; color: #1f7a33; }
-.tip-list { margin-top: 14rpx; }
-.tip-row { display: flex; align-items: flex-start; margin-bottom: 8rpx; }
+.tip-list { margin-top: 16rpx; }
+.tip-row { display: flex; align-items: flex-start; margin-bottom: 10rpx; }
 .tip-dot { font-size: 24rpx; line-height: 1.7; margin-right: 10rpx; }
 .dot-danger { color: #c0392f; }
 .dot-warn { color: #b4460a; }
-.tip-text { flex: 1; font-size: 26rpx; color: #333; line-height: 1.7; }
-.tip-none { display: block; margin-top: 12rpx; }
+.tip-text { flex: 1; font-size: 26rpx; color: #14213d; line-height: 1.7; }
+.tip-none { display: block; margin-top: 14rpx; }
 .risk-tag {
-  font-size: 24rpx; padding: 2rpx 10rpx; border-radius: 6rpx;
-  margin-left: 12rpx; line-height: 1.6;
+  font-size: 24rpx; padding: 2rpx 12rpx; border-radius: 999rpx;
+  margin-left: 12rpx; line-height: 1.6; flex-shrink: 0;
 }
-.risk-danger { background: #fdeaea; color: #c0392f; border: 1rpx solid #f5b5b2; }
-.risk-warn { background: #fff4e6; color: #b4460a; border: 1rpx solid #f7c99b; }
-.allergen-box { margin-top: 18rpx; padding-top: 16rpx; border-top: 1rpx solid #eef1f7; }
-.allergen-title { display: block; font-size: 24rpx; color: #55607a; margin-bottom: 12rpx; }
+.risk-danger { background: #fdeaea; color: #a8443f; border: 2rpx solid #f5c4c4; }
+.risk-warn { background: #fff4e6; color: #b4460a; border: 2rpx solid #f7d9b5; }
+.allergen-box { margin-top: 20rpx; padding: 20rpx 24rpx; background: #fdf2f2; border-radius: 20rpx; }
+.allergen-title { display: block; font-size: 24rpx; font-weight: 600; color: #a8443f; margin-bottom: 14rpx; }
 .tag-wrap { display: flex; flex-wrap: wrap; }
-.tag-allergen { background: #eef1f7; color: #55607a; margin: 0 12rpx 12rpx 0; }
+.tag-allergen { background: #fff; color: #a8443f; margin: 0 12rpx 12rpx 0; }
 .allergen-note { display: block; margin-top: 6rpx; font-size: 24rpx; line-height: 1.6; }
-.plan-gap { margin-top: 12rpx; }
+.plan-gap { margin-top: 18rpx; padding: 16rpx 20rpx; background: #f4f6fa; border-radius: 20rpx; }
 .gap-line { display: block; font-size: 26rpx; line-height: 1.8; }
 .gap-ok { color: #1f7a33; }
 
@@ -648,9 +709,8 @@ onShareTimeline(() => ({
 .stepper { display: flex; align-items: center; }
 .step-btn {
   width: 64rpx; height: 64rpx; line-height: 64rpx; text-align: center;
-  border-radius: 12rpx; background: #eef1f7; color: #454b54; font-size: 34rpx;
+  border-radius: 50%; background: #eef1f7; color: #55607a; font-size: 34rpx;
 }
-.step-num { min-width: 120rpx; text-align: center; font-size: 30rpx; }
+.step-num { min-width: 120rpx; text-align: center; font-size: 30rpx; font-weight: 600; }
 .step-off { opacity: .4; }
-.field-tip { display: block; margin-top: 8rpx; font-size: 24rpx; line-height: 1.6; }
 </style>
