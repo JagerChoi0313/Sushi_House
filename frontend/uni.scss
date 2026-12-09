@@ -1,5 +1,14 @@
-/* uni-app 全局 SCSS 变量 */
-$sushi-red: #2d6ef7;
+/* uni-app 全局 SCSS 变量 —— 瑞幸风格 token */
+$lk-blue: #1b3fa0;        /* 主色（导航栏 / tabBar 选中 / 按钮） */
+$lk-blue-deep: #12286b;   /* 深蓝（渐变终点 / 文字阴影） */
+$lk-blue-soft: #eef2fb;   /* 浅蓝底（选中态 / chip 底） */
+$lk-gold: #e0a93b;        /* 金色点缀 */
+$lk-gold-soft: #f7d58b;   /* 浅金（渐变起点） */
+$lk-ink: #14213d;         /* 正文 */
+$lk-sub: #6b7488;         /* 次级文字 */
+$lk-bg: #f1f3f8;          /* 页面底色 */
+$lk-line: #eaeef4;        /* 分隔线 */
+$sushi-red: #1b3fa0;
 $sushi-green: #2f9e44;
-$sushi-gray: #8a8f99;
-$sushi-bg: #f5f6f8;
+$sushi-gray: #6b7488;
+$sushi-bg: #f1f3f8;

@@ -21,7 +21,19 @@ process.env.NODE_ENV = 'development'
 const server = await createServer({
   configFile: dir + '/vite.config.js',
   root: dir,
-  server: { port, host: '0.0.0.0', strictPort: true },
+  server: {
+    port,
+    host: '0.0.0.0',
+    strictPort: true,
+    // common/config.js 里 H5 的 BASE_URL 是空串（同源），后端在 13000。
+    // 纯 vite dev server 没有反代，/api 会被 vite 当静态资源 404。
+    // 这里补上，和 _serve.mjs 的反代行为保持一致。
+    proxy: {
+      '/api': { target: 'http://127.0.0.1:13000', changeOrigin: true },
+      '/uploads': { target: 'http://127.0.0.1:13000', changeOrigin: true },
+      '/worldimg': { target: 'http://127.0.0.1:13000', changeOrigin: true },
+    },
+  },
 })
 await server.listen()
 server.printUrls()

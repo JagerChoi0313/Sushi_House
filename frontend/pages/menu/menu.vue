@@ -304,34 +304,34 @@ onShareTimeline(() => ({
 .chips { white-space: nowrap; margin: 20rpx 0 10rpx; }
 .chip {
   display: inline-block; padding: 10rpx 24rpx; margin: 0 12rpx 8rpx 0;
-  border-radius: 999rpx; background: #f1f2f5; color: #5b6470; font-size: 24rpx;
+  border-radius: 999rpx; background: #eef1f7; color: #55607a; font-size: 24rpx;
 }
-.chip.active { background: #2d6ef7; color: #fff; }
+.chip.active { background: linear-gradient(135deg, #2448b0, #12286b); color: #fff;  box-shadow: 0 6rpx 16rpx rgba(27, 63, 160, 0.26); }
 .chip-sm { padding: 8rpx 20rpx; font-size: 24rpx; }
 .chip-excluded { background: #fdeaea; color: #c0392f; }
-.allergen-filter { margin-top: 8rpx; padding-top: 16rpx; border-top: 1rpx solid #f1f2f5; }
-.clear-link { color: #2563a8; font-size: 24rpx; }
+.allergen-filter { margin-top: 8rpx; padding-top: 16rpx; border-top: 1rpx solid #eef1f7; }
+.clear-link { color: #1b3fa0; font-size: 24rpx; }
 .list-head { padding: 0 8rpx 12rpx; }
 .dish-thumb {
   width: 160rpx; height: 160rpx; border-radius: 16rpx; margin-right: 20rpx;
-  flex-shrink: 0; background: #f1f2f5;
+  flex-shrink: 0; background: #eef1f7;
 }
 .detail-img {
   width: 440rpx; height: 440rpx; max-width: 100%; display: block; margin: 0 auto 20rpx;
-  border-radius: 18rpx; background: #f1f2f5;
+  border-radius: 18rpx; background: #eef1f7;
 }
 .dish-meta { margin-top: 8rpx; }
-.approx { color: #6b7280; }
-.infer-note { margin: 4rpx 0 16rpx; padding: 16rpx; background: #f7f7f5; border: 1rpx solid #e6e4dd; border-radius: 12rpx; }
-.infer-note-txt { font-size: 24rpx; color: #6b7280; line-height: 1.7; }
+.approx { color: #6b7488; }
+.infer-note { margin: 4rpx 0 16rpx; padding: 16rpx; background: #f4f6fa; border: 1rpx solid #e6e4dd; border-radius: 12rpx; }
+.infer-note-txt { font-size: 24rpx; color: #6b7488; line-height: 1.7; }
 .tags { margin-top: 12rpx; }
 .tag-flavor { background: #fff4e6; color: #a83a0b; }
 .pill { margin-left: 4rpx; }
 .st-on_sale { background: #e6f7ea; color: #1f7a33; }
 .st-pending { background: #fff4e6; color: #b4460a; }
-.st-off_sale { background: #f1f2f5; color: #5b6470; }
+.st-off_sale { background: #eef1f7; color: #55607a; }
 .load-more { text-align: center; padding: 16rpx 0 40rpx; }
-.more-link { color: #2563a8; font-size: 26rpx; }
+.more-link { color: #1b3fa0; font-size: 26rpx; }
 .mask {
   position: fixed; left: 0; top: 0; right: 0; bottom: 0;
   background: rgba(0, 0, 0, 0.4); display: flex; align-items: flex-end; z-index: 9999;

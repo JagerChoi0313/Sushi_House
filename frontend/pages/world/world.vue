@@ -402,47 +402,47 @@ onShareTimeline(() => ({
 /* 语言开关和搜索按钮之间的呼吸位 */
 .row > .lang-btn { margin-left: 16rpx; }
 .stats { margin-top: 14rpx; }
-.clear-link { color: #2563a8; font-size: 24rpx; }
+.clear-link { color: #1b3fa0; font-size: 24rpx; }
 
 .chips { white-space: nowrap; margin: 4rpx 0 12rpx; }
 .chip {
   display: inline-block; padding: 12rpx 26rpx; margin: 0 12rpx 8rpx 0;
-  border-radius: 999rpx; background: #ffffff; color: #5b6470; font-size: 25rpx;
-  box-shadow: 0 2rpx 8rpx rgba(20, 24, 40, 0.05);
+  border-radius: 999rpx; background: #ffffff; color: #55607a; font-size: 25rpx;
+  box-shadow: 0 2rpx 8rpx rgba(18, 40, 107, 0.05);
 }
-.chip.active { background: #2d6ef7; color: #fff; box-shadow: 0 4rpx 12rpx rgba(45, 110, 247, 0.28); }
+.chip.active { background: linear-gradient(135deg, #2448b0, #12286b); color: #fff; box-shadow: 0 4rpx 12rpx rgba(27, 63, 160, 0.28); }
 .chip-sm { padding: 8rpx 20rpx; font-size: 24rpx; }
 
 .grid { display: flex; flex-wrap: wrap; justify-content: space-between; }
 .dish {
   width: 48.6%; background: #fff; border-radius: 18rpx; overflow: hidden;
-  margin-bottom: 18rpx; box-shadow: 0 2rpx 12rpx rgba(20, 24, 40, 0.06);
+  margin-bottom: 18rpx; box-shadow: 0 2rpx 12rpx rgba(18, 40, 107, 0.06);
 }
-.thumb-box { position: relative; width: 100%; height: 220rpx; background: #f7f8fa; }
+.thumb-box { position: relative; width: 100%; height: 220rpx; background: #f4f6fa; }
 .thumb { width: 100%; height: 220rpx; display: block; }
-.thumb-none { display: flex; flex-direction: column; align-items: center; justify-content: center; background: #f2f3f6; }
-.thumb-none-txt { font-size: 26rpx; color: #6b7280; font-weight: 600; }
-.thumb-none-sub { font-size: 24rpx; color: #6b7280; margin-top: 6rpx; }
+.thumb-none { display: flex; flex-direction: column; align-items: center; justify-content: center; background: #eef1f7; }
+.thumb-none-txt { font-size: 26rpx; color: #6b7488; font-weight: 600; }
+.thumb-none-sub { font-size: 24rpx; color: #6b7488; margin-top: 6rpx; }
 .region-badge {
   position: absolute; left: 10rpx; top: 10rpx; padding: 4rpx 14rpx;
-  border-radius: 999rpx; background: rgba(20, 24, 40, 0.62); color: #fff; font-size: 22rpx;
+  border-radius: 999rpx; background: rgba(18, 40, 107, 0.62); color: #fff; font-size: 22rpx;
 }
 .dish-body { padding: 14rpx 16rpx 18rpx; }
 .dish-name {
-  display: block; font-size: 26rpx; font-weight: 600; color: #1f2329; line-height: 1.35;
+  display: block; font-size: 26rpx; font-weight: 600; color: #14213d; line-height: 1.35;
   height: 70rpx; overflow: hidden;
 }
 .dish-zh {
-  display: block; font-size: 24rpx; color: #2563a8; margin-top: 2rpx;
+  display: block; font-size: 24rpx; color: #1b3fa0; margin-top: 2rpx;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .dish-foot { margin-top: 10rpx; }
-.price { font-size: 26rpx; font-weight: 700; color: #2d6ef7; }
-.cny { font-size: 24rpx; color: #6b7280; }
-.cat-txt { display: block; font-size: 24rpx; color: #6b7280; margin-top: 6rpx; }
+.price { font-size: 26rpx; font-weight: 700; color: #1b3fa0; }
+.cny { font-size: 24rpx; color: #6b7488; }
+.cat-txt { display: block; font-size: 24rpx; color: #6b7488; margin-top: 6rpx; }
 
 .load-more { text-align: center; padding: 24rpx 0 40rpx; }
-.more-link { color: #2563a8; font-size: 26rpx; }
+.more-link { color: #1b3fa0; font-size: 26rpx; }
 
 .mask {
   position: fixed; left: 0; top: 0; right: 0; bottom: 0;
@@ -455,26 +455,26 @@ onShareTimeline(() => ({
 }
 .detail-img {
   width: 460rpx; height: 340rpx; max-width: 100%; display: block; margin: 0 auto 20rpx;
-  border-radius: 18rpx; background: #f7f8fa;
+  border-radius: 18rpx; background: #f4f6fa;
 }
-.detail-zh { display: block; font-size: 26rpx; color: #2563a8; margin-top: 6rpx; }
+.detail-zh { display: block; font-size: 26rpx; color: #1b3fa0; margin-top: 6rpx; }
 .detail-meta { margin: 16rpx 0; }
 .tag-region { background: #fff0f0; color: #c92a2a; }
-.detail-price { display: flex; background: #f7f8fa; border-radius: 16rpx; padding: 22rpx 0; margin: 10rpx 0 20rpx; }
+.detail-price { display: flex; background: #f4f6fa; border-radius: 16rpx; padding: 22rpx 0; margin: 10rpx 0 20rpx; }
 .dp-item { flex: 1; display: flex; flex-direction: column; align-items: center; }
-.dp-num { font-size: 32rpx; font-weight: 700; color: #1f2329; }
-.dp-label { font-size: 24rpx; color: #6b7280; margin-top: 6rpx; }
+.dp-num { font-size: 32rpx; font-weight: 700; color: #14213d; }
+.dp-label { font-size: 24rpx; color: #6b7488; margin-top: 6rpx; }
 .kv { display: flex; margin-bottom: 10rpx; }
-.kv-k { width: 90rpx; font-size: 24rpx; color: #6b7280; flex-shrink: 0; }
-.kv-v { flex: 1; font-size: 24rpx; color: #3b4350; }
-.sib-box { margin-top: 20rpx; padding-top: 20rpx; border-top: 1rpx solid #eef0f3; }
+.kv-k { width: 90rpx; font-size: 24rpx; color: #6b7488; flex-shrink: 0; }
+.kv-v { flex: 1; font-size: 24rpx; color: #55607a; }
+.sib-box { margin-top: 20rpx; padding-top: 20rpx; border-top: 1rpx solid #eaeef4; }
 .sib-title { display: block; font-size: 24rpx; font-weight: 600; margin-bottom: 12rpx; }
-.sib-row { display: flex; align-items: center; padding: 10rpx 0; border-bottom: 1rpx dashed #f1f2f5; }
-.sib-region { width: 100rpx; font-size: 24rpx; color: #6b7280; flex-shrink: 0; }
-.sib-self { color: #2d6ef7; font-weight: 700; }
-.sib-name { flex: 1; font-size: 23rpx; color: #3b4350; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-.sib-price { font-size: 24rpx; color: #5b6470; margin: 0 16rpx; }
-.sib-cny { font-size: 24rpx; font-weight: 700; color: #2d6ef7; width: 90rpx; text-align: right; }
-.sib-flag { font-size: 22rpx; color: #2d6ef7; border: 1rpx solid #c9d8ff; border-radius: 6rpx; padding: 0 8rpx; margin-left: 8rpx; }
-.sib-flag-diff { color: #6b7280; border-color: #e2e5ea; }
+.sib-row { display: flex; align-items: center; padding: 10rpx 0; border-bottom: 1rpx dashed #eef1f7; }
+.sib-region { width: 100rpx; font-size: 24rpx; color: #6b7488; flex-shrink: 0; }
+.sib-self { color: #1b3fa0; font-weight: 700; }
+.sib-name { flex: 1; font-size: 23rpx; color: #55607a; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.sib-price { font-size: 24rpx; color: #55607a; margin: 0 16rpx; }
+.sib-cny { font-size: 24rpx; font-weight: 700; color: #1b3fa0; width: 90rpx; text-align: right; }
+.sib-flag { font-size: 22rpx; color: #1b3fa0; border: 1rpx solid #c3d0f2; border-radius: 6rpx; padding: 0 8rpx; margin-left: 8rpx; }
+.sib-flag-diff { color: #6b7488; border-color: #e2e5ea; }
 </style>

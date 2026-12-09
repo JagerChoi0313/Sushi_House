@@ -75,8 +75,8 @@ const list = computed(() => {
   return arr
 })
 
-function tierBg(t) { return (TIER_COLOR[t] || '#6b7280') + '1a' }
-function tierFg(t) { return TIER_COLOR[t] || '#6b7280' }
+function tierBg(t) { return (TIER_COLOR[t] || '#6b7488') + '1a' }
+function tierFg(t) { return TIER_COLOR[t] || '#6b7488' }
 function tierLabel(k) { return t(TIER_LABEL[k] || k) }
 function go(id) { uni.navigateTo({ url: '/pages/mealDetail/mealDetail?id=' + id }) }
 
@@ -94,7 +94,7 @@ async function del(m) {
         (isVoidRow ? '' : t('如果只是不想让它计入统计，用详情页的「作废」就好。')),
       cancelText: t('取消'),
       confirmText: t('彻底删除'),
-        confirmColor: '#2d6ef7',
+        confirmColor: '#1b3fa0',
       success: (r) => resolve(r.confirm),
     })
   })
@@ -138,9 +138,9 @@ onShareTimeline(() => ({
 
 <style scoped>
 .date { font-size: 28rpx; font-weight: 600; }
-.draft { background: #f1f2f5; color: #5b6470; }
+.draft { background: #eef1f7; color: #55607a; }
 .void { background: #fdeaea; color: #c0392f; }
 .is-void { opacity: 0.62; }
-.clear-link { color: #2563a8; font-size: 24rpx; }
+.clear-link { color: #1b3fa0; font-size: 24rpx; }
 .del-link { font-size: 24rpx; color: #a8443f; padding: 8rpx 0; }
 </style>

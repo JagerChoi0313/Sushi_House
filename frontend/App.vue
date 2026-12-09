@@ -52,82 +52,163 @@ export default {
 .no-anim .anim-pulse,
 .no-anim .anim-list > view { animation: none !important; }
 
+/* ——— 瑞幸风格设计 token ———
+   深蓝主色 + 金色点缀 + 32rpx 大圆角 + 全胶囊按钮。
+   主色 #1b3fa0 / 深 #12286b，金 #e0a93b / 浅金 #f2c14e，
+   底色 #f1f3f8，正文 #14213d，次级 #6b7488。 */
 page {
-  background: #f5f6f8;
+  background: #f1f3f8;
   font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
-  color: #1f2329;
+  color: #14213d;
   font-size: 28rpx;
 }
 .page { padding: 24rpx; }
+
+/* 顶部深蓝 banner：与导航栏同色，视觉上连成一片 */
+.lk-hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(160deg, #2448b0 0%, #1b3fa0 42%, #12286b 100%);
+  color: #ffffff;
+  padding: 36rpx 32rpx 92rpx;
+}
+/* 右上角的金色光晕，给深蓝底一点呼吸感 */
+.lk-hero::after {
+  content: '';
+  position: absolute;
+  right: -80rpx;
+  top: -120rpx;
+  width: 320rpx;
+  height: 320rpx;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(242, 193, 78, 0.34) 0%, rgba(242, 193, 78, 0) 70%);
+  pointer-events: none;
+}
+/* 压在 banner 上的白色浮起面板 */
+.lk-sheet {
+  position: relative;
+  z-index: 1;
+  background: #f1f3f8;
+  border-radius: 40rpx 40rpx 0 0;
+  margin-top: -52rpx;
+  padding: 32rpx 24rpx 32rpx;
+  min-height: 60vh;
+  box-sizing: border-box;
+}
+/* 会员/优惠条：金色细条，luckin 的「券」位置 */
+.lk-strip {
+  display: flex;
+  align-items: center;
+  height: 84rpx;
+  padding: 0 28rpx;
+  border-radius: 999rpx;
+  background: linear-gradient(90deg, #f7d58b, #e0a93b);
+  color: #4a3208;
+  font-size: 26rpx;
+  font-weight: 600;
+  box-shadow: 0 8rpx 22rpx rgba(224, 169, 59, 0.3);
+}
+
 .card {
   background: #ffffff;
-  border-radius: 20rpx;
-  padding: 24rpx;
-  margin-bottom: 20rpx;
-  box-shadow: 0 2rpx 12rpx rgba(20, 24, 40, 0.04);
+  border-radius: 30rpx;
+  padding: 30rpx;
+  margin-bottom: 22rpx;
+  box-shadow: 0 10rpx 30rpx rgba(18, 40, 107, 0.07);
 }
 .row { display: flex; align-items: center; }
 .between { justify-content: space-between; }
 .wrap { flex-wrap: wrap; }
 .flex1 { flex: 1; }
 /* 审计 B5：次要文字原来 #8a8f99 在白底上只有 3.25:1，低于 WCAG AA 的 4.5:1。
-   换成 #6b7280（约 5.0:1）；字号从 24rpx 提到 26rpx，微信建议正文不小于 24rpx。 */
-.muted { color: #6b7280; font-size: 26rpx; }
-.title { font-size: 32rpx; font-weight: 600; }
-.section-title { font-size: 28rpx; font-weight: 600; margin: 6rpx 0 16rpx; }
+   换成 #6b7488（约 4.9:1）；字号从 24rpx 提到 26rpx，微信建议正文不小于 24rpx。 */
+.muted { color: #6b7488; font-size: 26rpx; }
+.title { font-size: 34rpx; font-weight: 700; }
+/* 小节标题：左侧一根金色竖条 */
+.section-title {
+  position: relative;
+  font-size: 30rpx;
+  font-weight: 700;
+  margin: 6rpx 0 20rpx;
+  padding-left: 20rpx;
+}
+.section-title::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 8rpx;
+  height: 28rpx;
+  margin-top: -14rpx;
+  border-radius: 4rpx;
+  background: linear-gradient(180deg, #f2c14e, #e0a93b);
+}
 .tag {
   display: inline-block;
-  padding: 4rpx 14rpx;
+  padding: 6rpx 18rpx;
   border-radius: 999rpx;
-  background: #f1f2f5;
-  color: #5b6470;
+  background: #eef1f7;
+  color: #55607a;
   font-size: 22rpx;
-  margin: 0 8rpx 8rpx 0;
+  margin: 0 10rpx 10rpx 0;
 }
 .btn {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 84rpx;
-  border-radius: 16rpx;
-  font-size: 28rpx;
-  font-weight: 500;
+  height: 88rpx;
+  border-radius: 999rpx;
+  font-size: 30rpx;
+  font-weight: 600;
 }
-.btn-primary { background: #2d6ef7; color: #ffffff; }
-.btn-ghost { background: #ffffff; border: 1rpx solid #e3e6eb; color: #1f2329; }
+.btn-primary {
+  background: linear-gradient(135deg, #2448b0, #12286b);
+  color: #ffffff;
+  box-shadow: 0 10rpx 24rpx rgba(27, 63, 160, 0.28);
+}
+.btn-ghost {
+  background: #ffffff;
+  border: 2rpx solid #e1e5ee;
+  color: #14213d;
+}
+.btn-gold {
+  background: linear-gradient(135deg, #f7d58b, #e0a93b);
+  color: #4a3208;
+  box-shadow: 0 10rpx 24rpx rgba(224, 169, 59, 0.3);
+}
 .btn-sm {
-  height: 60rpx;
+  height: 64rpx;
   font-size: 24rpx;
-  padding: 0 24rpx;
-  border-radius: 12rpx;
+  padding: 0 30rpx;
+  border-radius: 999rpx;
   display: inline-flex;
   align-items: center;
   justify-content: center;
 }
 .btn[disabled] { opacity: 0.55; }
 .input {
-  background: #f7f8fa;
-  border-radius: 14rpx;
-  padding: 0 24rpx;
+  background: #f4f6fa;
+  border-radius: 20rpx;
+  padding: 0 26rpx;
   font-size: 28rpx;
-  height: 88rpx;
+  height: 92rpx;
   box-sizing: border-box;
 }
 .input-area {
-  background: #f7f8fa;
-  border-radius: 14rpx;
-  padding: 20rpx 24rpx;
+  background: #f4f6fa;
+  border-radius: 20rpx;
+  padding: 22rpx 26rpx;
   font-size: 28rpx;
   width: 100%;
   box-sizing: border-box;
 }
-.divider { height: 1rpx; background: #eef0f3; margin: 20rpx 0; }
+.divider { height: 1rpx; background: #eaeef4; margin: 22rpx 0; }
 /* 审计 B5：#9aa0a8 在白底只有 2.64:1。空状态也要读得清。 */
-.empty { text-align: center; color: #6b7280; padding: 60rpx 0; font-size: 26rpx; }
+.empty { text-align: center; color: #6b7488; padding: 60rpx 0; font-size: 26rpx; }
 .pill {
   display: inline-flex;
   align-items: center;
-  padding: 4rpx 16rpx;
+  padding: 6rpx 18rpx;
   border-radius: 999rpx;
   font-size: 22rpx;
   font-weight: 600;

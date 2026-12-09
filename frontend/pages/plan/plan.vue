@@ -455,7 +455,7 @@ async function delHistory(h) {
       content: t('预算 ¥{a} · {b}。删了找不回来，但用餐记录不受影响。', { a: fmtMoney(h.budget), b: fmtDate(h.created_at) }),
       cancelText: t('取消'),
       confirmText: t('删除'),
-        confirmColor: '#2d6ef7',
+        confirmColor: '#1b3fa0',
       success: (r) => resolve(r.confirm),
     })
   })
@@ -477,7 +477,7 @@ async function clearAllHistory() {
       content: t('会删掉 {n} 条计划。被用餐记录引用过的会保留，用餐记录本身一条都不会动。', { n: historyTotal.value }),
       cancelText: t('取消'),
       confirmText: t('清空'),
-        confirmColor: '#2d6ef7',
+        confirmColor: '#1b3fa0',
       success: (r) => resolve(r.confirm),
     })
   })
@@ -513,54 +513,54 @@ onShareTimeline(() => ({
 
 <style scoped>
 .field { margin-bottom: 24rpx; }
-.label { display: block; font-size: 24rpx; color: #5b6470; margin-bottom: 10rpx; }
+.label { display: block; font-size: 24rpx; color: #55607a; margin-bottom: 10rpx; }
 .tip { display: block; margin-top: 18rpx; line-height: 1.6; }
 .totals { display: flex; margin: 8rpx 0 16rpx; }
-.total { flex: 1; text-align: center; background: #f7f8fa; border-radius: 16rpx; padding: 20rpx; margin-right: 16rpx; }
+.total { flex: 1; text-align: center; background: #f4f6fa; border-radius: 16rpx; padding: 20rpx; margin-right: 16rpx; }
 .total:last-child { margin-right: 0; }
-.total-num { display: block; font-size: 40rpx; font-weight: 700; color: #2d6ef7; }
-.item-row { display: flex; align-items: center; padding: 18rpx 0; border-bottom: 1rpx solid #f1f2f5; }
+.total-num { display: block; font-size: 40rpx; font-weight: 700; color: #1b3fa0; }
+.item-row { display: flex; align-items: center; padding: 18rpx 0; border-bottom: 1rpx solid #eef1f7; }
 .item-row:last-child { border-bottom: none; }
 .item-row-img { padding: 20rpx 0; }
-.item-thumb { width: 132rpx; height: 132rpx; border-radius: 16rpx; margin-right: 20rpx; flex-shrink: 0; background: #f1f2f5; }
+.item-thumb { width: 132rpx; height: 132rpx; border-radius: 16rpx; margin-right: 20rpx; flex-shrink: 0; background: #eef1f7; }
 .item-thumb-empty { display: flex; align-items: center; justify-content: center; border: 1rpx dashed #dfe3e8; }
 .item-thumb-txt { font-size: 20rpx; }
-.img-toggle { display: flex; align-items: center; justify-content: center; margin-top: 20rpx; padding: 16rpx 0; border-top: 1rpx solid #f1f2f5; }
-.img-toggle-txt { font-size: 25rpx; color: #2563a8; }
-.img-toggle-arrow { margin-left: 10rpx; font-size: 26rpx; color: #2563a8; line-height: 1; transition: transform 0.18s ease; }
+.img-toggle { display: flex; align-items: center; justify-content: center; margin-top: 20rpx; padding: 16rpx 0; border-top: 1rpx solid #eef1f7; }
+.img-toggle-txt { font-size: 25rpx; color: #1b3fa0; }
+.img-toggle-arrow { margin-left: 10rpx; font-size: 26rpx; color: #1b3fa0; line-height: 1; transition: transform 0.18s ease; }
 .img-toggle-arrow.up { transform: rotate(180deg); }
-.price { color: #2d6ef7; font-weight: 600; }
-.clear-link { color: #2563a8; font-size: 24rpx; }
+.price { color: #1b3fa0; font-weight: 600; }
+.clear-link { color: #1b3fa0; font-size: 24rpx; }
 .del-link { font-size: 24rpx; color: #c0392f; padding: 8rpx 0 8rpx 20rpx; }
-.clear-all { margin-top: 20rpx; padding-top: 20rpx; border-top: 1rpx solid #f1f2f5; }
-.clear-hint { display: block; font-size: 23rpx; color: #6b7280; line-height: 1.6; }
+.clear-all { margin-top: 20rpx; padding-top: 20rpx; border-top: 1rpx solid #eef1f7; }
+.clear-hint { display: block; font-size: 23rpx; color: #6b7488; line-height: 1.6; }
 .clear-all-link { display: block; margin-top: 12rpx; font-size: 24rpx; color: #c0392f; }
 .h-title { display: block; font-size: 27rpx; font-weight: 600; }
 .h-sub { display: block; margin-top: 6rpx; }
 .load-more { text-align: center; padding: 16rpx 0 8rpx; }
-.more-link { color: #2563a8; font-size: 26rpx; }
+.more-link { color: #1b3fa0; font-size: 26rpx; }
 .hist-folded { display: block; margin-top: 6rpx; font-size: 23rpx; }
 .hist-head-right { align-items: center; }
-.hist-arrow { margin-left: 18rpx; font-size: 28rpx; color: #8a8f99; }
+.hist-arrow { margin-left: 18rpx; font-size: 28rpx; color: #9aa2b4; }
 
 /* 热量区间输入 */
 .range-row { display: flex; align-items: center; }
 .range-in { flex: 1; text-align: center; }
-.range-dash { padding: 0 16rpx; color: #6b7280; }
+.range-dash { padding: 0 16rpx; color: #6b7488; }
 .range-unit { margin-left: 16rpx; font-size: 24rpx; }
 
 /* 区间快捷选择 */
 .chips { display: flex; flex-wrap: wrap; margin-top: 16rpx; }
 .chip-sm {
-  font-size: 23rpx; color: #5b6470; background: #f2f3f6;
+  font-size: 23rpx; color: #55607a; background: #eef1f7;
   border-radius: 999rpx; padding: 8rpx 20rpx; margin: 0 12rpx 12rpx 0;
 }
-.chip-sm-on { background: #e8efff; color: #2d6ef7; font-weight: 600; }
+.chip-sm-on { background: #eef2fb; color: #1b3fa0; font-weight: 600; }
 
 /* 热量达标率 */
 .fill { margin: 4rpx 0 18rpx; }
-.fill-bar { height: 12rpx; background: #f1f2f5; border-radius: 999rpx; overflow: hidden; }
-.fill-in { height: 100%; background: #2d6ef7; border-radius: 999rpx; transition: width .3s ease; }
+.fill-bar { height: 12rpx; background: #eef1f7; border-radius: 999rpx; overflow: hidden; }
+.fill-in { height: 100%; background: #1b3fa0; border-radius: 999rpx; transition: width .3s ease; }
 .fill-text { display: block; margin-top: 12rpx; font-size: 23rpx; }
 .fill-warn { display: block; margin-top: 8rpx; font-size: 23rpx; color: #8a5228; }
 
@@ -577,11 +577,11 @@ onShareTimeline(() => ({
 .same-text { display: block; font-size: 23rpx; line-height: 1.55; color: #8a6a3b; }
 .same-btn {
   display: inline-block; margin-top: 10rpx; font-size: 23rpx;
-  color: #2d6ef7; text-decoration: underline;
+  color: #1b3fa0; text-decoration: underline;
 }
 .va-off { opacity: .55; }
 .va-title { font-weight: 600; font-size: 30rpx; }
-.va-price { font-weight: 600; font-size: 30rpx; color: #2d6ef7; }
+.va-price { font-weight: 600; font-size: 30rpx; color: #1b3fa0; }
 .va-hint { display: block; font-size: 23rpx; margin-top: 4rpx; }
 .va-meta { display: block; font-size: 23rpx; margin-top: 10rpx; }
 .va-items { display: flex; flex-wrap: wrap; margin-top: 6rpx; }
@@ -593,7 +593,7 @@ onShareTimeline(() => ({
 
 /* 结果卡上的健康目标说明：把「按什么排的」摊开，而不是让用户以为这是营养学判定 */
 .goal-box {
-  background: #f7f7f5; border: 1rpx solid #e6e4dd; border-radius: 12rpx;
+  background: #f4f6fa; border: 1rpx solid #e6e4dd; border-radius: 12rpx;
   padding: 16rpx 18rpx; margin-top: 20rpx;
 }
 .goal-title { display: block; font-size: 25rpx; font-weight: 600; color: #2f333a; }
@@ -602,13 +602,13 @@ onShareTimeline(() => ({
 
 /* 儿童模式开关 */
 .sw {
-  width: 88rpx; height: 48rpx; border-radius: 999rpx;
-  background: #dcdfe6; position: relative; transition: background .2s ease;
+  width: 92rpx; height: 52rpx; border-radius: 999rpx;
+  background: #d6dbe6; position: relative; transition: background .2s ease;
 }
-.sw-on { background: #2d6ef7; }
+.sw-on { background: #1b3fa0; }
 .sw-dot {
   position: absolute; top: 4rpx; left: 4rpx;
-  width: 40rpx; height: 40rpx; border-radius: 50%;
+  width: 44rpx; height: 44rpx; border-radius: 50%;
   background: #fff; transition: transform .2s ease;
 }
 .sw-on .sw-dot { transform: translateX(40rpx); }

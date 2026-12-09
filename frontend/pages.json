@@ -13,10 +13,10 @@
     { "path": "pages/admin/admin", "style": { "navigationBarTitleText": "管理后台" } }
   ],
   "tabBar": {
-    "color": "#8a8f99",
-    "selectedColor": "#2d6ef7",
+    "color": "#9aa2b4",
+    "selectedColor": "#1b3fa0",
     "backgroundColor": "#ffffff",
-    "borderStyle": "black",
+    "borderStyle": "white",
     "list": [
       { "pagePath": "pages/index/index", "text": "首页", "iconPath": "static/tabbar/tab-index.png", "selectedIconPath": "static/tabbar/tab-index-on.png" },
       { "pagePath": "pages/menu/menu", "text": "菜单", "iconPath": "static/tabbar/tab-menu.png", "selectedIconPath": "static/tabbar/tab-menu-on.png" },
@@ -26,9 +26,9 @@
     ]
   },
   "globalStyle": {
-    "navigationBarTextStyle": "black",
+    "navigationBarTextStyle": "white",
     "navigationBarTitleText": "寿司管家点餐测评",
-    "navigationBarBackgroundColor": "#ffffff",
-    "backgroundColor": "#f5f6f8"
+    "navigationBarBackgroundColor": "#1b3fa0",
+    "backgroundColor": "#f1f3f8"
   }
 }

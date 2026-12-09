@@ -31,7 +31,7 @@
         <text class="section-title">{{ t('系统评级') }}<text v-if="isVoid" class="muted">{{ t('（已作废）') }}</text></text>
       </view>
       <view v-if="showTier" class="row between">
-        <text class="tier" :style="{ color: isVoid ? '#6b7280' : tierColor(evalTierKey) }">{{ evalTierLabel }}</text>
+        <text class="tier" :style="{ color: isVoid ? '#6b7488' : tierColor(evalTierKey) }">{{ evalTierLabel }}</text>
         <text class="muted">{{ t('{n} 分', { n: meal.evaluation.score }) }}</text>
       </view>
       <view v-else class="tier-off-tip">
@@ -149,7 +149,7 @@ const calorieText = computed(() => {
   return b.calorieMet ? t('达成 ✓') : t('超出')
 })
 
-function tierColor(t) { return TIER_COLOR[t] || '#6b7280' }
+function tierColor(t) { return TIER_COLOR[t] || '#6b7488' }
 
 async function load() {
   try {
@@ -201,7 +201,7 @@ async function delUpload(u) {
       content: t('照片会从服务器上删掉，删了找不回来。'),
       cancelText: t('取消'),
       confirmText: t('删除'),
-        confirmColor: '#2d6ef7',
+        confirmColor: '#1b3fa0',
       success: (r) => resolve(r.confirm),
     })
   })
@@ -223,7 +223,7 @@ async function delMeal() {
       content: t('明细、评级、图鉴进度都会一起回滚，删了找不回来。如果只是想让它不计入统计，用「作废」就好。'),
       cancelText: t('取消'),
       confirmText: t('彻底删除'),
-        confirmColor: '#2d6ef7',
+        confirmColor: '#1b3fa0',
       success: (r) => resolve(r.confirm),
     })
   })
@@ -261,23 +261,23 @@ onShareTimeline(() => ({
 </script>
 
 <style scoped>
-.st-draft { background: #f1f2f5; color: #5b6470; }
+.st-draft { background: #eef1f7; color: #55607a; }
 .st-confirmed { background: #e6f7ea; color: #1f7a33; }
 .st-void { background: #fdeaea; color: #c0392f; }
 .void-note { margin-top: 16rpx; padding: 14rpx 16rpx; background: #fdeaea; border-radius: 12rpx; }
 .void-note-txt { font-size: 24rpx; color: #c0392f; line-height: 1.6; }
 .card-dim { opacity: 0.75; }
-.item-row { display: flex; align-items: center; padding: 18rpx 0; border-bottom: 1rpx solid #f1f2f5; }
+.item-row { display: flex; align-items: center; padding: 18rpx 0; border-bottom: 1rpx solid #eef1f7; }
 .item-row:last-child { border-bottom: none; }
 .tier { font-size: 56rpx; font-weight: 800; }
 /* 审计 B4：关掉评级后的替代表述。不用灰字小字，否则等于换个方式贬低同一个信息 */
-.tier-off-tip { font-size: 26rpx; color: #5b6470; line-height: 1.7; }
+.tier-off-tip { font-size: 26rpx; color: #55607a; line-height: 1.7; }
 .basis { margin-top: 12rpx; }
-.basis-line { display: block; font-size: 26rpx; color: #5b6470; line-height: 1.8; }
-.thumb { width: 180rpx; height: 180rpx; border-radius: 14rpx; margin: 0 16rpx 16rpx 0; background: #f1f2f5; }
+.basis-line { display: block; font-size: 26rpx; color: #55607a; line-height: 1.8; }
+.thumb { width: 180rpx; height: 180rpx; border-radius: 14rpx; margin: 0 16rpx 16rpx 0; background: #eef1f7; }
 .del-link { font-size: 24rpx; color: #c0392f; margin-right: 24rpx; padding: 8rpx 0; }
 .danger-zone { margin-top: 40rpx; padding: 24rpx; border: 1rpx solid #f3d3d3; border-radius: 16rpx; background: #fffafa; }
 .danger-title { font-size: 28rpx; font-weight: 600; color: #b23c38; display: block; }
-.danger-note { font-size: 24rpx; color: #6b7280; line-height: 1.7; display: block; margin: 10rpx 0 18rpx; }
+.danger-note { font-size: 24rpx; color: #6b7488; line-height: 1.7; display: block; margin: 10rpx 0 18rpx; }
 .btn-danger { background: #fdeaea; color: #b23c38; font-size: 28rpx; padding: 18rpx; border-radius: 12rpx; text-align: center; }
 </style>

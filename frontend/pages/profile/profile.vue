@@ -1,33 +1,35 @@
 <template>
-  <view class="page" :class="{ 'no-anim': noAnim }">
-    <view class="card">
+  <view class="lk-page" :class="{ 'no-anim': noAnim }">
+    <!-- 深蓝 banner：头像 + 昵称 + 四项数据，与导航栏连成一片 -->
+    <view class="lk-hero">
       <view class="row">
         <view class="avatar">{{ avatarChar }}</view>
-        <view class="flex1" style="margin-left: 20rpx">
-          <text class="title">{{ user.nickname || user.username }}</text>
-          <text class="muted">@{{ user.username }} · {{ user.role === 'admin' ? t('管理员') : t('食客') }}</text>
+        <view class="flex1" style="margin-left: 22rpx">
+          <text class="nick">{{ user.nickname || user.username }}</text>
+          <text class="nick-sub">@{{ user.username }} · {{ user.role === 'admin' ? t('管理员') : t('食客') }}</text>
         </view>
       </view>
       <view class="row stats">
         <view class="stat" @tap="goHistory" aria-role="button">
           <text class="stat-num">{{ stats.mealCount }}</text>
-          <text class="muted">{{ t('用餐') }}</text>
+          <text class="stat-lb">{{ t('用餐') }}</text>
         </view>
         <view class="stat" @tap="goPlan" aria-role="button">
           <text class="stat-num">{{ stats.planCount }}</text>
-          <text class="muted">{{ t('计划') }}</text>
+          <text class="stat-lb">{{ t('计划') }}</text>
         </view>
         <view class="stat" @tap="goEncyclopedia" aria-role="button">
           <text class="stat-num">{{ stats.unlocked }}</text>
-          <text class="muted">{{ t('解锁') }}</text>
+          <text class="stat-lb">{{ t('解锁') }}</text>
         </view>
         <view class="stat" @tap="goEncyclopedia" aria-role="button">
           <text class="stat-num">{{ stats.badgeCount }}</text>
-          <text class="muted">{{ t('勋章') }}</text>
+          <text class="stat-lb">{{ t('勋章') }}</text>
         </view>
       </view>
     </view>
 
+    <view class="lk-sheet">
     <view class="card">
       <text class="section-title">{{ t('我的') }}</text>
       <view class="cell" @tap="goHistory" aria-role="button">
@@ -112,7 +114,7 @@
           </text>
         </view>
         <view :class="['sw', noAnim ? '' : 'sw-on']">
-          <view class="sw-dot" :style="{ transform: noAnim ? 'translateX(0)' : 'translateX(40rpx)' }"></view>
+          <view class="sw-dot" :style="{ transform: noAnim ? 'translateX(0)' : 'translateX(44rpx)' }"></view>
         </view>
       </view>
     </view>
@@ -127,12 +129,13 @@
           </text>
         </view>
         <view :class="['sw', showTier ? 'sw-on' : '']">
-          <view class="sw-dot" :style="{ transform: showTier ? 'translateX(40rpx)' : 'translateX(0)' }"></view>
+          <view class="sw-dot" :style="{ transform: showTier ? 'translateX(44rpx)' : 'translateX(0)' }"></view>
         </view>
       </view>
     </view>
 
     <view class="btn btn-ghost logout" @tap="logout" aria-role="button">{{ t('退出登录') }}</view>
+    </view>
   </view>
 </template>
 
@@ -296,46 +299,53 @@ onShareTimeline(() => ({
 </script>
 
 <style scoped>
+.lk-page { padding-bottom: 40rpx; }
 .avatar {
-  width: 100rpx; height: 100rpx; border-radius: 50%;
-  background: #2d6ef7; color: #fff; font-size: 44rpx; font-weight: 700;
+  width: 108rpx; height: 108rpx; border-radius: 50%;
+  background: linear-gradient(135deg, #f7d58b, #e0a93b);
+  color: #4a3208; font-size: 46rpx; font-weight: 800;
   display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 8rpx 22rpx rgba(224, 169, 59, 0.36);
 }
-.stats { margin-top: 26rpx; }
+.nick { display: block; font-size: 38rpx; font-weight: 800; color: #ffffff; }
+.nick-sub { display: block; margin-top: 8rpx; font-size: 24rpx; color: rgba(255, 255, 255, 0.72); }
+.stats { margin-top: 34rpx; }
 .stat { flex: 1; text-align: center; }
-.stat-num { display: block; font-size: 34rpx; font-weight: 700; }
-.cell { display: flex; align-items: center; padding: 22rpx 0; border-bottom: 1rpx solid #f1f2f5; }
+.stat-num { display: block; font-size: 40rpx; font-weight: 800; color: #ffffff; }
+.stat-lb { display: block; margin-top: 4rpx; font-size: 24rpx; color: rgba(255, 255, 255, 0.68); }
+.cell { display: flex; align-items: center; padding: 24rpx 0; border-bottom: 1rpx solid #eaeef4; }
 .cell:last-child { border-bottom: none; }
 .tag { cursor: pointer; }
 .pref-like { background: #e6f7ea; color: #1f7a33; }
-.pref-dislike { background: #f1f2f5; color: #5b6470; }
+.pref-dislike { background: #eef1f7; color: #55607a; }
 .pref-avoid { background: #fff4e6; color: #b4460a; }
 .pref-allergy { background: #fdeaea; color: #c0392f; }
 .logout { margin-top: 10rpx; }
 
-/* 语言切换 chip：选中实心红，未选中浅底描边。字号与 mute 文字对齐，不做成小字。 */
+/* 语言切换 chip：选中深蓝实心，未选中浅底描边。字号与 mute 文字对齐，不做成小字。 */
 .lang-row { display: flex; gap: 16rpx; margin-top: 18rpx; }
 .lang-chip {
-  padding: 12rpx 34rpx;
+  padding: 14rpx 38rpx;
   border-radius: 999rpx;
   font-size: 26rpx;
-  color: #3b4350;
-  background: #f7f7f5;
-  border: 1rpx solid #d8d8d2;
+  color: #55607a;
+  background: #f4f6fa;
+  border: 2rpx solid #e1e5ee;
   cursor: pointer;
 }
-.lang-on { background: #2d6ef7; color: #fff; border-color: #2d6ef7; }
+.lang-on { background: linear-gradient(135deg, #2448b0, #12286b); color: #fff; border-color: #1b3fa0; }
 
 /* 动效开关（与记录页的儿童模式开关同一套视觉） */
 .sw {
-  width: 88rpx; height: 48rpx; border-radius: 999rpx;
-  background: #dcdfe6; position: relative; transition: background .2s ease;
+  width: 92rpx; height: 52rpx; border-radius: 999rpx;
+  background: #d6dbe6; position: relative; transition: background .2s ease;
   flex-shrink: 0;
 }
-.sw-on { background: #2d6ef7; }
+.sw-on { background: #1b3fa0; }
 .sw-dot {
   position: absolute; top: 4rpx; left: 4rpx;
-  width: 40rpx; height: 40rpx; border-radius: 50%;
+  width: 44rpx; height: 44rpx; border-radius: 50%;
   background: #fff; transition: transform .2s ease;
+  box-shadow: 0 2rpx 6rpx rgba(18, 40, 107, 0.18);
 }
 </style>

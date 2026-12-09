@@ -302,16 +302,16 @@ onShareTimeline(() => ({
 </script>
 
 <style scoped>
-.admin-row { display: flex; align-items: center; padding: 18rpx 0; border-bottom: 1rpx solid #f1f2f5; }
+.admin-row { display: flex; align-items: center; padding: 18rpx 0; border-bottom: 1rpx solid #eef1f7; }
 .admin-row:last-child { border-bottom: none; }
-.dish-thumb { width: 96rpx; height: 96rpx; border-radius: 12rpx; margin-right: 20rpx; flex-shrink: 0; background: #f1f2f5; }
+.dish-thumb { width: 96rpx; height: 96rpx; border-radius: 12rpx; margin-right: 20rpx; flex-shrink: 0; background: #eef1f7; }
 .dish-name { font-size: 28rpx; font-weight: 600; }
 .row-sub { display: block; margin-top: 4rpx; }
-.link { color: #2563a8; font-size: 26rpx; margin-left: 20rpx; }
+.link { color: #1b3fa0; font-size: 26rpx; margin-left: 20rpx; }
 .danger { color: #c0392f; }
 .field { margin-bottom: 20rpx; }
-.label { display: block; font-size: 24rpx; color: #5b6470; margin-bottom: 10rpx; }
-.tag-on { background: #2d6ef7; color: #fff; }
+.label { display: block; font-size: 24rpx; color: #55607a; margin-bottom: 10rpx; }
+.tag-on { background: #1b3fa0; color: #fff; }
 .mask { position: fixed; left: 0; top: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.4); display: flex; align-items: flex-end; z-index: 99; }
 .sheet { width: 100%; background: #fff; border-radius: 28rpx 28rpx 0 0; padding: 32rpx 32rpx calc(32rpx + env(safe-area-inset-bottom)); box-sizing: border-box; max-height: 90vh; overflow-y: auto; }
 </style>

@@ -361,7 +361,7 @@ const planGap = computed(() => {
   }
 })
 
-function tierColor(t) { return TIER_COLOR[t] || '#6b7280' }
+function tierColor(t) { return TIER_COLOR[t] || '#6b7488' }
 function toast(t) { uni.showToast({ title: String(t || ''), icon: 'none' }) }
 
 // ——— 用餐人数与茶位费 ———
@@ -578,29 +578,29 @@ onShareTimeline(() => ({
 <style scoped>
 .record-page { padding-bottom: 180rpx; }
 .field { margin-bottom: 24rpx; }
-.label { display: block; font-size: 24rpx; color: #5b6470; margin-bottom: 10rpx; }
-.item { display: flex; align-items: center; padding: 20rpx 0; border-bottom: 1rpx solid #f1f2f5; }
+.label { display: block; font-size: 24rpx; color: #55607a; margin-bottom: 10rpx; }
+.item { display: flex; align-items: center; padding: 20rpx 0; border-bottom: 1rpx solid #eef1f7; }
 .item-name { font-size: 28rpx; font-weight: 500; }
 .item-sub { display: block; margin-top: 4rpx; }
 .qty { display: flex; align-items: center; margin: 0 20rpx; }
 .qty-btn {
-  width: 52rpx; height: 52rpx; border-radius: 50%; background: #f1f2f5;
-  display: flex; align-items: center; justify-content: center; font-size: 30rpx; color: #5b6470;
+  width: 52rpx; height: 52rpx; border-radius: 50%; background: #eef1f7;
+  display: flex; align-items: center; justify-content: center; font-size: 30rpx; color: #55607a;
 }
 .qty-num { min-width: 52rpx; text-align: center; font-size: 28rpx; }
 .del { color: #c0392f; font-size: 24rpx; }
-.price { color: #2d6ef7; font-weight: 600; }
+.price { color: #1b3fa0; font-weight: 600; }
 .stars { display: flex; }
 .star { font-size: 52rpx; color: #c47f00; margin-right: 12rpx; }
 .result-card { text-align: center; }
 .tier { display: block; font-size: 72rpx; font-weight: 800; margin: 12rpx 0; }
 .basis { margin-top: 16rpx; }
-.basis-line { display: block; font-size: 26rpx; color: #5b6470; line-height: 1.8; }
+.basis-line { display: block; font-size: 26rpx; color: #55607a; line-height: 1.8; }
 .new-badges { margin-top: 18rpx; }
 .footer {
   position: fixed; left: 0; right: 0; bottom: 0;
   background: #fff; padding: 20rpx 24rpx calc(20rpx + env(safe-area-inset-bottom));
-  display: flex; box-shadow: 0 -2rpx 12rpx rgba(0,0,0,0.05); z-index: 20;
+  display: flex; box-shadow: 0 -2rpx 12rpx rgba(18, 40, 107, 0.06); z-index: 20;
 }
 .mask {
   position: fixed; left: 0; top: 0; right: 0; bottom: 0;
@@ -612,12 +612,12 @@ onShareTimeline(() => ({
   box-sizing: border-box; max-height: 80vh; display: flex; flex-direction: column;
 }
 .picker-list { max-height: 60vh; }
-.picker-row { display: flex; align-items: center; padding: 16rpx 0; border-bottom: 1rpx solid #f1f2f5; }
-.picker-thumb { width: 96rpx; height: 96rpx; border-radius: 12rpx; margin-right: 20rpx; background: #f1f2f5; }
-.add-txt { color: #2d6ef7; font-size: 40rpx; font-weight: 700; padding: 0 10rpx; }
+.picker-row { display: flex; align-items: center; padding: 16rpx 0; border-bottom: 1rpx solid #eef1f7; }
+.picker-thumb { width: 96rpx; height: 96rpx; border-radius: 12rpx; margin-right: 20rpx; background: #eef1f7; }
+.add-txt { color: #1b3fa0; font-size: 40rpx; font-weight: 700; padding: 0 10rpx; }
 
 /* 点单提示：过敏/忌口 */
-.tip-card { border-left: 6rpx solid #f1f2f5; }
+.tip-card { border-left: 6rpx solid #eef1f7; }
 .tip-badge { font-size: 24rpx; padding: 4rpx 14rpx; border-radius: 999rpx; }
 .tip-danger { background: #fdeaea; color: #c0392f; }
 .tip-warn { background: #fff4e6; color: #b4460a; }
@@ -635,10 +635,10 @@ onShareTimeline(() => ({
 }
 .risk-danger { background: #fdeaea; color: #c0392f; border: 1rpx solid #f5b5b2; }
 .risk-warn { background: #fff4e6; color: #b4460a; border: 1rpx solid #f7c99b; }
-.allergen-box { margin-top: 18rpx; padding-top: 16rpx; border-top: 1rpx solid #f1f2f5; }
-.allergen-title { display: block; font-size: 24rpx; color: #5b6470; margin-bottom: 12rpx; }
+.allergen-box { margin-top: 18rpx; padding-top: 16rpx; border-top: 1rpx solid #eef1f7; }
+.allergen-title { display: block; font-size: 24rpx; color: #55607a; margin-bottom: 12rpx; }
 .tag-wrap { display: flex; flex-wrap: wrap; }
-.tag-allergen { background: #f1f2f5; color: #5b6470; margin: 0 12rpx 12rpx 0; }
+.tag-allergen { background: #eef1f7; color: #55607a; margin: 0 12rpx 12rpx 0; }
 .allergen-note { display: block; margin-top: 6rpx; font-size: 24rpx; line-height: 1.6; }
 .plan-gap { margin-top: 12rpx; }
 .gap-line { display: block; font-size: 26rpx; line-height: 1.8; }
@@ -648,7 +648,7 @@ onShareTimeline(() => ({
 .stepper { display: flex; align-items: center; }
 .step-btn {
   width: 64rpx; height: 64rpx; line-height: 64rpx; text-align: center;
-  border-radius: 12rpx; background: #f2f3f6; color: #454b54; font-size: 34rpx;
+  border-radius: 12rpx; background: #eef1f7; color: #454b54; font-size: 34rpx;
 }
 .step-num { min-width: 120rpx; text-align: center; font-size: 30rpx; }
 .step-off { opacity: .4; }

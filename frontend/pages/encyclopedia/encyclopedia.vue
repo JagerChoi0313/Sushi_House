@@ -194,25 +194,25 @@ onShareTimeline(() => ({
 </script>
 
 <style scoped>
-.tabs { flex: 1; display: flex; background: #f1f2f5; border-radius: 16rpx; padding: 6rpx; }
+.tabs { flex: 1; display: flex; background: #eef1f7; border-radius: 999rpx; padding: 6rpx; }
 /* 语言开关靠右，和 tabs 之间留 16rpx；tabs 自己 flex:1 吃掉剩下的宽度 */
 .enc-lang { margin-left: 16rpx; flex-shrink: 0; }
 .enc-head { margin-bottom: 24rpx; }
-.tab { flex: 1; text-align: center; padding: 20rpx 0; border-radius: 12rpx; font-size: 28rpx; color: #5b6470; }
-.tab.active { background: #fff; color: #2d6ef7; font-weight: 600; }
+.tab { flex: 1; text-align: center; padding: 20rpx 0; border-radius: 999rpx; font-size: 28rpx; color: #55607a; }
+.tab.active { background: #fff; color: #1b3fa0; font-weight: 600; }
 .filters { margin-bottom: 20rpx; }
 .chip {
   display: inline-block; padding: 10rpx 24rpx; margin: 0 12rpx 8rpx 0;
-  border-radius: 999rpx; background: #fff; color: #5b6470; font-size: 24rpx;
+  border-radius: 999rpx; background: #fff; color: #55607a; font-size: 24rpx;
 }
-.chip.active { background: #2d6ef7; color: #fff; }
+.chip.active { background: linear-gradient(135deg, #2448b0, #12286b); color: #fff;  box-shadow: 0 6rpx 16rpx rgba(27, 63, 160, 0.26); }
 .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16rpx; }
 .dish-cell {
   background: #fff; border-radius: 18rpx; padding: 20rpx 14rpx; text-align: center;
-  box-shadow: 0 2rpx 10rpx rgba(20, 24, 40, 0.04); display: flex; flex-direction: column; align-items: center;
+  box-shadow: 0 2rpx 10rpx rgba(18, 40, 107, 0.04); display: flex; flex-direction: column; align-items: center;
 }
 .dish-cell.locked { opacity: 0.55; }
-.dish-img { width: 140rpx; height: 140rpx; border-radius: 14rpx; margin-bottom: 10rpx; background: #f1f2f5; }
+.dish-img { width: 140rpx; height: 140rpx; border-radius: 14rpx; margin-bottom: 10rpx; background: #eef1f7; }
 .dish-img.dim { filter: grayscale(1); opacity: 0.7; }
 .dish-emoji { font-size: 40rpx; margin-bottom: 8rpx; }
 .dish-name { font-size: 24rpx; font-weight: 600; margin-bottom: 6rpx; }
@@ -220,8 +220,8 @@ onShareTimeline(() => ({
 .badge-icon { font-size: 52rpx; margin-right: 20rpx; }
 .badge-name { display: block; font-size: 28rpx; font-weight: 600; }
 .badge-desc { display: block; margin: 6rpx 0 12rpx; line-height: 1.5; }
-.progress { height: 10rpx; background: #f1f2f5; border-radius: 999rpx; overflow: hidden; margin-bottom: 8rpx; }
-.progress-bar { height: 100%; background: linear-gradient(90deg, #fdd410, #2d6ef7); }
+.progress { height: 10rpx; background: #eef1f7; border-radius: 999rpx; overflow: hidden; margin-bottom: 8rpx; }
+.progress-bar { height: 100%; background: linear-gradient(90deg, #f2c14e, #1b3fa0); }
 .load-more { text-align: center; padding: 16rpx 0 40rpx; }
-.more-link { color: #2563a8; font-size: 26rpx; }
+.more-link { color: #1b3fa0; font-size: 26rpx; }
 </style>
