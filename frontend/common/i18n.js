@@ -59,7 +59,7 @@ const DICT = {
   '{n} 分': '{n} pts',
   '{t} · {n} 分': '{t} · {n} pts',
 
-  // ── 首页 · 瑞幸版式新增 ──
+  // ── 首页 · 新版落地页新增 ──
   'Hey，{name}，来跟寿司打个招呼！': 'Hey, {name}, say hi to Sushi Mate!',
   'Sushi Mate · 圣诞季': 'Sushi Mate · Christmas',
   点寿司得限定徽章: 'Order sushi, earn a limited badge',

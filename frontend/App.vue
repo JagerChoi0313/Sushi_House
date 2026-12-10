@@ -52,7 +52,7 @@ export default {
 .no-anim .anim-pulse,
 .no-anim .anim-list > view { animation: none !important; }
 
-/* ——— 瑞幸风格设计 token ———
+/* ——— 新版设计语言 token（深蓝 + 金 + 白）———
    深蓝主色 + 金色点缀 + 32rpx 大圆角 + 全胶囊按钮。
    主色 #1b3fa0 / 深 #12286b，金 #e0a93b / 浅金 #f2c14e，
    底色 #f1f3f8，正文 #14213d，次级 #6b7488。 */
@@ -95,7 +95,7 @@ page {
   min-height: 60vh;
   box-sizing: border-box;
 }
-/* 会员/优惠条：金色细条，luckin 的「券」位置 */
+/* 会员/优惠条：金色细条，会员券位置 */
 .lk-strip {
   display: flex;
   align-items: center;
@@ -319,7 +319,7 @@ page {
 .cell-value { font-size: 26rpx; color: #6b7488; margin-right: 10rpx; }
 .cell-arrow { font-size: 28rpx; color: #c3cad8; line-height: 1; }
 
-/* ——— 价格：瑞幸那种红色大数字 ——— */
+/* ——— 价格：红色大数字，强调视觉重量 ——— */
 .price {
   font-size: 30rpx;
   font-weight: 700;
