@@ -1,4 +1,6 @@
 {
   "navigationBarTitleText": "寿司管家图鉴",
-  "usingComponents": {}
+  "usingComponents": {
+    "lang-switch": "../../components/lang-switch/lang-switch"
+  }
 }

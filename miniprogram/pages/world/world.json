@@ -1,4 +1,6 @@
 {
   "navigationBarTitleText": "七地区世界菜单",
-  "usingComponents": {}
+  "usingComponents": {
+    "lang-switch": "../../components/lang-switch/lang-switch"
+  }
 }

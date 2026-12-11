@@ -1,0 +1,1 @@
+<view class="{{['data-v-0dfbdd70', 'lang-btn', c]}}" bindtap="{{d}}" aria-role="button" aria-label="{{e}}"><view class="lang-slash data-v-0dfbdd70"></view><text class="{{['lang-a', 'data-v-0dfbdd70', a && 'on']}}">中</text><text class="{{['lang-b', 'data-v-0dfbdd70', b && 'on']}}">EN</text></view>

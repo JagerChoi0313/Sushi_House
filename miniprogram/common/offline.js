@@ -1,0 +1,1 @@
+"use strict";let e=null;exports.loadOffline=function(){return e||("undefined"==typeof document||"undefined"==typeof window?(e=Promise.resolve(null),e):(e=function(e){const n=document.baseURI||location.href;return new URL(e,n).href}("assets/offline-api.js").then(e=>e).catch(()=>null),e))};
