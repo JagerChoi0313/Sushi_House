@@ -9,12 +9,11 @@
  * 带变量的句子用 `{名字}` 占位：`t('共 {n} 条记录', { n: 12 })`。
  * 不拼字符串是必须的 —— 英文语序和中文不同，'共 ' + n + ' 条记录' 直译过去是病句。
  *
- * 只翻「界面文案」。菜名、地区名、店家名一律不翻：
- *   - 菜名来自数据库，翻了就对不上菜单也搜不到；
- *   - 世界菜单那 1525 条本来就同时给了当地名与中文名，再机器翻译一遍只会更乱。
+ * 此字典只管界面文案。菜名和内置数据的展示翻译分别由 dishNames.js 和 i18nData.js 处理；
+ * 搜索、存储和用户输入仍保留原文。
  */
 import { ref } from 'vue';
-import { onShow } from '@dcloudio/uni-app';
+import { onReady, onShow } from '@dcloudio/uni-app';
 
 export const LOCALES = [
   { key: 'zh', label: '中文' },
@@ -44,6 +43,7 @@ const DICT = {
   回看评级与花费: 'Review ratings & spending',
   图鉴勋章: 'Guide & badges',
   解锁更多寿司: 'Unlock more sushi',
+  解锁寿司: 'Unlock sushi',
   最近用餐: 'Recent meals',
   '全部 ›': 'All ›',
   '开始 ›': 'Start ›',
@@ -62,16 +62,16 @@ const DICT = {
   // ── 首页 · 新版落地页新增 ──
   'Hey，{name}，来跟寿司打个招呼！': 'Hey, {name}, say hi to Sushi Mate!',
   'Sushi Mate · 圣诞季': 'Sushi Mate · Christmas',
-  点寿司得限定徽章: 'Order sushi, earn a limited badge',
+  '点寿司 得限定徽章': 'Order sushi, earn a limited badge',
   '解锁 12 道新菜，勋章同步到账': 'Unlock 12 new dishes — badge credited instantly',
   '立即解锁 ›': 'Unlock now ›',
   暖冬新品: 'New for winter',
-  一碗拉面暖到心底: 'A bowl of ramen warms the soul',
+  '一碗拉面 暖到心底': 'Ramen to warm you up',
   '七地区 1525 道菜，比价再下单': '1,525 dishes across 7 regions — compare, then order',
   '去看看 ›': 'Take a look ›',
   预算挑战: 'Budget challenge',
   拍照记账: 'Snap to log',
-  拍张照自动记好账: 'Snap a photo, auto-log the meal',
+  '拍张照 自动记好账': 'Snap a photo to log your meal',
   'OCR 识别菜品，预算一目了然': 'OCR reads the dishes — your budget at a glance',
   '¥80 吃出一整桌': 'A whole table for ¥80',
   '按预算和热量自动搭一桌': 'Auto-build a table by budget & calories',
@@ -360,6 +360,7 @@ const DICT = {
   填入: 'Fill in',
   '自评（1-5 星）': 'Your rating (1-5 stars)',
   短评: 'Short note',
+  用户留言原文: 'Original note',
   '照片识别（演示）': 'Photo recognition (demo)',
   '上传账单或菜品照片后，系统会加入一份草稿，你可以自由修改。':
     'After you upload a bill or dish photo, a draft is added that you can edit freely.',
@@ -490,6 +491,33 @@ const DICT = {
   请填写账号密码: 'Enter your username and password',
   欢迎回来: 'Welcome back',
   操作失败: 'Something went wrong',
+  用户名已被注册: 'That username is already taken',
+  用户名或密码错误: 'Incorrect username or password',
+  '用户名需为 3-20 位字母/数字/下划线': 'Use 3–20 letters, digits or underscores for your username',
+  账号已被禁用: 'This account has been disabled',
+  原密码不正确: 'Incorrect current password',
+  未登录或登录已过期: 'Please sign in again',
+  需要管理员权限: 'Admin access is required',
+  无权访问该文件: 'You do not have access to this file',
+  文件不存在: 'File not found',
+  接口不存在: 'Endpoint not found',
+  未知地区: 'Unknown region',
+  上传记录不存在: 'Upload not found',
+  关联的计划不存在: 'The linked plan no longer exists',
+  计划不存在: 'Plan not found',
+  只有草稿可以修改: 'Only drafts can be edited',
+  缺少图片数据: 'Image data is missing',
+  '图片 base64 解析失败': 'Could not decode the image',
+  图片数据为空: 'The image is empty',
+  '图片过大（上限 15MB）': 'Image exceeds the 15 MB limit',
+  菜名不能为空: 'Enter a dish name',
+  菜品不存在: 'Dish not found',
+  分类名不能为空: 'Enter a category name',
+  分类不存在: 'Category not found',
+  标签名不能为空: 'Enter a tag name',
+  标签不存在: 'Tag not found',
+  勋章名称不能为空: 'Enter a badge name',
+  勋章规则不存在: 'Badge rule not found',
 
   // ── 管理后台 ──
   '＋ 新增': '＋ New',
@@ -659,10 +687,13 @@ export function toggleLocale() {
  */
 export function useLocale(title) {
   syncLocale();
-  applyChrome(title);
+  const refresh = () => applyChrome(title);
+  onReady(refresh);
   onShow(() => {
     syncLocale();
-    applyChrome(title);
+    lastTitle = title;
+    // 等框架完成切页后再刷新标题；如果已经转到别页，放弃旧的刷新。
+    setTimeout(() => { if (lastTitle === title) refresh(); }, 0);
   });
 }
 

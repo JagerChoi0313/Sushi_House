@@ -15,7 +15,8 @@
     <view class="lk-body">
     <view v-if="meal.comment" class="card anim-card">
       <text class="section-title">{{ t('短评') }}</text>
-      <text class="comment-txt">{{ meal.comment }}</text>
+      <text class="comment-txt">{{ commentText(meal.comment) }}</text>
+      <text v-if="commentIsOriginal(meal.comment)" class="muted comment-note">{{ t('用户留言原文') }}</text>
     </view>
 
     <view class="card anim-card">
@@ -100,10 +101,11 @@ import { computed, ref } from 'vue'
 import { onLoad } from '@dcloudio/uni-app'
 import { api } from '../../common/api.js'
 import { BASE_URL, authImgUrl, TIER_COLOR, TIER_LABEL } from '../../common/config.js'
-import { errMsg, fmtDate, fmtMoney, pct, stars, zh } from '../../common/util.js'
+import { errMsg, fmtDate, fmtMoney, pct, stars } from '../../common/util.js'
 import { showTier, syncShowTier } from '../../common/uiPrefs.js'
 import { t, useLocale } from '../../common/i18n.js'
-import { dn, dnWorld } from '../../common/dishNames.js'
+import { dn } from '../../common/dishNames.js'
+import { commentText, commentIsOriginal } from '../../common/i18nData.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
 useLocale('记录详情')
@@ -283,7 +285,8 @@ onShareTimeline(() => ({
 .void-note-txt { font-size: 24rpx; color: rgba(255, 255, 255, 0.82); line-height: 1.6; }
 
 .card-dim { opacity: 0.75; }
-.comment-txt { display: block; font-size: 28rpx; line-height: 1.7; color: #14213d; }
+.comment-txt { display: block; font-size: 28rpx; line-height: 1.7; color: #14213d; white-space: pre-wrap; word-break: break-word; }
+.comment-note { display: block; margin-top: 8rpx; }
 
 .item-row { display: flex; align-items: center; padding: 20rpx 0; border-bottom: 1rpx solid #f1f3f8; }
 .item-row:last-child { border-bottom: none; }

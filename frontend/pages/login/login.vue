@@ -50,6 +50,7 @@
 <script setup>
 import { ref } from 'vue'
 import { api } from '../../common/api.js'
+import { errMsg } from '../../common/util.js'
 import { t, useLocale } from '../../common/i18n.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
@@ -89,7 +90,7 @@ async function submit() {
     uni.showToast({ title: t('欢迎回来'), icon: 'success' })
     setTimeout(() => uni.reLaunch({ url: '/pages/index/index' }), 300)
   } catch (e) {
-    uni.showToast({ title: e.message || t('操作失败'), icon: 'none' })
+    uni.showToast({ title: errMsg(e), icon: 'none' })
   } finally {
     loading.value = false
   }

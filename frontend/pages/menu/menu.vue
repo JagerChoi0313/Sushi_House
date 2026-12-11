@@ -140,7 +140,7 @@
         <view class="tags">
           <text v-for="tg in detail.tags" :key="tg.id" class="tag">{{ tagLabel(tg.name) }}</text>
         </view>
-        <text class="muted">{{ detail.description || t('暂无描述') }}</text>
+        <text class="muted">{{ dishDescription(detail.description) || t('暂无描述') }}</text>
         <button class="btn btn-primary" style="margin-top: 24rpx" @tap="recordDish">{{ t('去记录这道菜') }}</button>
       </view>
     </view>
@@ -156,7 +156,7 @@ import { errMsg, zh } from '../../common/util.js'
 import { allergenLabel } from '../../common/allergens.js'
 import { t, locale, useLocale } from '../../common/i18n.js'
 import { dn, dnWorld } from '../../common/dishNames.js'
-import { catLabel, tagLabel, allergenEn } from '../../common/i18nData.js'
+import { catLabel, tagLabel, allergenEn, dishDescription } from '../../common/i18nData.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
 useLocale('寿司管家菜单')

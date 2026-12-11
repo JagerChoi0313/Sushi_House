@@ -26,6 +26,7 @@
         </swiper-item>
       </swiper>
       <view class="hero-wave"></view>
+      <view class="hero-lang"><lang-switch /></view>
     </view>
 
     <view class="lk-sheet">
@@ -132,7 +133,7 @@
               aria-role="button"
             >
               <image class="pop-img" :src="BASE_URL + d.image" mode="aspectFill" />
-              <text class="pop-name">{{ d.name }}</text>
+              <text class="pop-name">{{ dn(d.name) }}</text>
               <view class="row">
                 <text class="pop-price">¥{{ d.price }}</text>
                 <text v-if="d.calories" class="pop-kcal">{{ d.calories }} kcal</text>
@@ -188,7 +189,8 @@ import { api } from '../../common/api.js'
 import { BASE_URL, TIER_COLOR, TIER_LABEL } from '../../common/config.js'
 import { fmtDate } from '../../common/util.js'
 import { showTier, syncShowTier } from '../../common/uiPrefs.js'
-import { t, useLocale, locale, setLocale } from '../../common/i18n.js'
+import { t, useLocale } from '../../common/i18n.js'
+import { dn } from '../../common/dishNames.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
 useLocale('寿司管家点餐测评')
@@ -268,14 +270,6 @@ function tierLabel(k) { return t(TIER_LABEL[k] || k) }
 function tierBg(t) { return (TIER_COLOR[t] || '#6b7488') + '1a' }
 function tierFg(t) { return TIER_COLOR[t] || '#6b7488' }
 
-// 首页右上角的语言开关：点一下在中 / 英之间来回切。
-// 只写 storage 并触发 t() 重渲染，不发请求；标题与 tabBar 由 useLocale 的 onShow 兜住。
-function switchLang() {
-  const next = locale.value === 'zh' ? 'en' : 'zh'
-  setLocale(next)
-  uni.showToast({ title: next === 'en' ? 'Switched to English' : '已切回中文', icon: 'none' })
-}
-
 async function load() {
   try {
     const p = await api.get('/api/user/profile')
@@ -320,6 +314,7 @@ onShareTimeline(() => ({
 
 /* ——— ① 轮播 banner ——— */
 .hero-wrap { position: relative; }
+.hero-lang { position: absolute; z-index: 3; top: 20rpx; right: 24rpx; }
 .hero-swiper { width: 750rpx; height: 560rpx; }
 .slide { position: relative; width: 750rpx; height: 560rpx; }
 .slide-img { position: absolute; left: 0; top: 0; width: 750rpx; height: 560rpx; }

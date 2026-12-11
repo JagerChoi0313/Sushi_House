@@ -6,9 +6,62 @@
  *   · 本文件管「数据库枚举值」—— 分类名、地区名、标签名这些来自后端的有限集合。
  *
  * 为什么这些要翻：它们是**导航**（筛选 chip、分类 tab），不是菜单内容。
- * 菜单内容（菜名）不翻 —— 那是店里的实际品名，翻了就对不上菜单。
+ * 也管理演示短评和内置菜品说明；自定义内容保留原文，菜名由 dishNames.js 处理。
  */
 import { locale } from './i18n.js';
+
+const DEMO_COMMENTS_EN = new Map([
+  ['三文鱼很新鲜，性价比不错', 'The salmon was fresh and good value.'],
+  ['刺身厚切，吃得很满足', 'The thick-cut sashimi was really satisfying.'],
+]);
+
+export function commentText(comment) {
+  const text = comment || '';
+  return isEn() ? DEMO_COMMENTS_EN.get(text) ?? text : text;
+}
+
+export function commentIsOriginal(comment) {
+  return isEn() && !DEMO_COMMENTS_EN.has(comment) && /[\u3400-\u9fff\uf900-\ufaff]/.test(comment || '');
+}
+
+const DISH_DESCRIPTION_EN = new Map([
+  ['招牌三文鱼握寿司', 'Signature salmon nigiri'],
+  ['厚切金枪鱼握寿司', 'Thick-cut tuna nigiri'],
+  ['甜虾握寿司', 'Sweet shrimp nigiri'],
+  ['微甜玉子烧', 'Lightly sweet Japanese omelet'],
+  ['蒲烧鳗鱼', 'Grilled eel with sweet soy glaze'],
+  ['蟹肉棒', 'Crab stick'],
+  ['清爽黄瓜细卷', 'Refreshing thin cucumber roll'],
+  ['厚切三文鱼刺身', 'Thick-cut salmon sashimi'],
+  ['赤身金枪鱼刺身', 'Lean tuna sashimi'],
+  ['甜虾刺身', 'Sweet shrimp sashimi'],
+  ['酥脆炸虾天妇罗', 'Crispy shrimp tempura'],
+  ['时蔬天妇罗', 'Seasonal vegetable tempura'],
+  ['日式煎饺', 'Pan-fried Japanese gyoza'],
+  ['海苔味噌汤', 'Miso soup with nori'],
+  ['虾仁茶碗蒸', 'Japanese steamed egg custard with shrimp'],
+  ['宇治抹茶冰淇淋', 'Uji matcha ice cream'],
+  ['红豆大福', 'Red bean daifuku'],
+  ['宇治抹茶', 'Uji matcha'],
+  ['冰乌龙茶', 'Iced oolong tea'],
+  ['冰可乐', 'Iced cola'],
+  ['新品预热：炙烤三文鱼', 'Coming soon: seared salmon'],
+  ['已下架旧款', 'Discontinued item'],
+]);
+
+export function dishDescription(description) {
+  const text = description || '';
+  if (!isEn() || !text) return text;
+  const curated = DISH_DESCRIPTION_EN.get(text);
+  if (curated) return curated;
+  const imported = text.match(/^寿司郎官网 · (.+)（原价 (NT\$\d+(?:\.\d+)?)( · 期間限定)?）$/);
+  if (!imported) return text;
+  const category = imported[1].split(' / ').map((group) => {
+    const tier = group.match(/^握壽司(\d+)元$/);
+    return tier ? `NT$${tier[1]} nigiri` : catLabel(group);
+  }).join(' / ');
+  return `Sushiro official menu · ${category} (original price ${imported[2]}${imported[3] ? ' · Limited time' : ''})`;
+}
 
 /** 地区：code → 英文 */
 const REGION_EN = {
@@ -46,6 +99,9 @@ const CATEGORY_EN = {
   面类: 'Noodles',
   湯類: 'Soups',
   汤类: 'Soups',
+  '軍艦・卷類': 'Gunkan & rolls',
+  '甜點・飲料': 'Desserts & drinks',
+  '麵類・湯類': 'Noodles & soups',
   副餐類: 'Sides',
   副餐: 'Sides',
   甜點: 'Dessert',

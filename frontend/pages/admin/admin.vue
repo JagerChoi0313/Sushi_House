@@ -17,7 +17,7 @@
           <view v-else class="dish-thumb dish-thumb-none"><text class="dish-thumb-txt">🍣</text></view>
           <view class="flex1 admin-main">
             <view class="row admin-title-row">
-              <text class="dish-name">{{ d.name }}</text>
+              <text class="dish-name">{{ dn(d.name) }}</text>
               <text :class="['st-pill', 'st-' + d.status]">{{ t(STATUS_LABEL[d.status]) }}</text>
             </view>
             <text class="muted row-sub">¥{{ d.price }} · {{ d.calories != null ? d.calories + ' kcal' : t('热量未录入') }}</text>
@@ -126,6 +126,8 @@ import { api } from '../../common/api.js'
 import { STATUS_LABEL, BASE_URL } from '../../common/config.js'
 import { t, useLocale } from '../../common/i18n.js'
 import { badgeDesc, badgeLabel, catLabel, tagLabel } from '../../common/i18nData.js'
+import { errMsg } from '../../common/util.js'
+import { dn } from '../../common/dishNames.js'
 
 // 语言：切页时同步 storage 并重刷导航栏 / tabBar 文案
 useLocale('管理后台')
@@ -215,7 +217,7 @@ async function load() {
     allTags.value = t.tags || []
     badgeRules.value = b.badges || []
   } catch (e) {
-    toast(e.message)
+    toast(errMsg(e))
   }
 }
 
@@ -237,13 +239,13 @@ async function submitForm() {
     toast(t('已保存'))
     load()
   } catch (e) {
-    toast(e.message)
+    toast(errMsg(e))
   }
 }
 
 async function removeDish(d) {
   const ok = await new Promise((r) =>
-    uni.showModal({ title: t('删除菜品'), content: t('确定删除「{n}」？历史记录中的菜品会保留。', { n: d.name }), cancelText: t('取消'), confirmText: t('确定'),
+    uni.showModal({ title: t('删除菜品'), content: t('确定删除「{n}」？历史记录中的菜品会保留。', { n: dn(d.name) }), cancelText: t('取消'), confirmText: t('确定'),
       success: (res) => r(res.confirm) })
   )
   if (!ok) return
@@ -252,7 +254,7 @@ async function removeDish(d) {
     toast(t('已删除'))
     load()
   } catch (e) {
-    toast(e.message)
+    toast(errMsg(e))
   }
 }
 
@@ -264,7 +266,7 @@ async function addCategory() {
     toast(t('已添加'))
     load()
   } catch (e) {
-    toast(e.message)
+    toast(errMsg(e))
   }
 }
 
@@ -276,7 +278,7 @@ async function addTag() {
     toast(t('已添加'))
     load()
   } catch (e) {
-    toast(e.message)
+    toast(errMsg(e))
   }
 }
 
@@ -296,7 +298,7 @@ async function addBadgeRule() {
     toast(t('已添加'))
     load()
   } catch (e) {
-    toast(e.message)
+    toast(errMsg(e))
   }
 }
 
