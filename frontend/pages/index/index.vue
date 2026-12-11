@@ -30,9 +30,9 @@
     </view>
 
     <view class="lk-sheet">
-      <!-- ② 深色会员条：头像 + 问候 + 金色等级 -->
+      <!-- ② 深色会员条：寿司厨师 + 问候 + 金色等级 -->
       <view class="member anim-card" @tap="switchTab('/pages/profile/profile')" aria-role="button">
-        <view class="member-avatar">{{ avatarChar }}</view>
+        <view class="member-mascot"><home-mascot :reduced="noAnim" /></view>
         <view class="flex1">
           <text class="member-hello">{{ t('Hey，{name}，来跟寿司打个招呼！', { name: user.nickname || user.username || t('食客') }) }}</text>
           <view class="member-progress">
@@ -208,12 +208,6 @@ const progressPct = computed(() => {
   return Math.round((enc.value.unlocked / base) * 100)
 })
 
-// 头像取昵称首字；英文昵称取首字母大写，中文取第一个字
-const avatarChar = computed(() => {
-  const n = user.value.nickname || user.value.username || ''
-  return n ? n.trim()[0].toUpperCase() : 'S'
-})
-
 // 会员等级：按已确认用餐数算，和「我的」页的勋章体系解耦，只做展示
 const LV_NAMES = ['寿司新人', '握寿司学徒', '刺身达人', '金枪鱼猎手', '寿司管家']
 
@@ -293,7 +287,10 @@ async function load() {
   }
 }
 
-onShow(() => load())
+onShow(() => {
+  syncNoAnim()
+  load()
+})
 
 // #ifdef MP-WEIXIN
 import { onShareAppMessage, onShareTimeline } from '@dcloudio/uni-app'
@@ -366,13 +363,7 @@ onShareTimeline(() => ({
   padding: 22rpx 26rpx; margin-bottom: 22rpx;
   box-shadow: 0 12rpx 30rpx rgba(0, 0, 0, 0.18);
 }
-.member-avatar {
-  width: 76rpx; height: 76rpx; border-radius: 50%; flex-shrink: 0;
-  margin-right: 22rpx;
-  background: linear-gradient(135deg, #f7d58b, #e0a93b);
-  color: #4a3208; font-size: 32rpx; font-weight: 800;
-  display: flex; align-items: center; justify-content: center;
-}
+.member-mascot { flex-shrink: 0; margin-right: 12rpx; }
 .member-hello { display: block; font-size: 26rpx; color: #fff; font-weight: 600; }
 .member-progress {
   height: 8rpx; background: rgba(255, 255, 255, 0.16);
